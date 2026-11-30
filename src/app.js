@@ -350,7 +350,7 @@ function equivalentRow(chain, id, other) {
   return eqCache.get(key);
 }
 
-function realPrices() {
+function realPrices(rawCrafted = false) {
   const real = { ...(PRICES.items ?? {}) };
   for (const p of state.custom) {
     const entry = {};
@@ -377,11 +377,13 @@ function realPrices() {
   }
   // Crafted revend les articles Colruyt avec une marge : même article, prix Colruyt hors promo × marge.
   if (state.settings.crafted) {
+    // Corrigé par les commandes Crafted importées (prix payé / estimation), sauf pour mesurer cet écart.
+    const k = CRAFTED_MARKUP * (rawCrafted ? 1 : calibFactor(state.calib?.crafted));
     for (const [id, e] of Object.entries(real)) {
       const c = e?.colruyt;
       if (!c || e.crafted) continue;
       const base = c.promo && c.regular ? c.regular.price : c.price;
-      real[id] = { ...e, crafted: { price: Math.round(base * CRAFTED_MARKUP * 100) / 100, article: c.article, est: true, ...(c.fr === false ? { fr: false } : {}) } };
+      real[id] = { ...e, crafted: { price: Math.round(base * k * 100) / 100, article: c.article, est: true, ...(c.fr === false ? { fr: false } : {}) } };
     }
   }
   return real;
@@ -721,7 +723,7 @@ function receiptMatch(name, chain) {
 let lastReceiptText = ''; // pour le rapport de problème (si l'utilisateur le joint)
 let receipt = null; // { chain, items: [{ name, qty, price, total, match, use }], total }
 
-async function readReceipt(file) {
+async function readReceipt(files) {
   const box = document.createElement('div');
   box.className = 'modal';
   box.innerHTML = '<div class="modal-box"><p><b>Lecture du ticket…</b></p><div class="progress" style="background:var(--surface-2)"><span style="width:2%"></span></div><p class="small muted">Tout se passe sur ton téléphone. La première fois, le module de lecture (~10 Mo) se télécharge.</p></div>';
@@ -729,9 +731,15 @@ async function readReceipt(file) {
   const bar = box.querySelector('.progress span');
   try {
     await Promise.all([loadScript(TESSERACT), loadCatalog(), loadOtherCatalogs()]);
-    const { data } = await window.Tesseract.recognize(file, 'fra+nld', {
-      logger: (m) => { if (m.status === 'recognizing text') bar.style.width = `${Math.round(m.progress * 100)}%`; },
-    });
+    // Plusieurs captures d'une même commande : textes mis bout à bout (doublons retirés à la lecture).
+    const texts = [];
+    for (const [i, file] of files.entries()) {
+      const { data } = await window.Tesseract.recognize(file, 'fra+nld', {
+        logger: (m) => { if (m.status === 'recognizing text') bar.style.width = `${Math.round(((i + m.progress) / files.length) * 100)}%`; },
+      });
+      texts.push(data.text);
+    }
+    const data = { text: texts.join('\n') };
     lastReceiptText = data.text;
     const parsed = parseReceipt(data.text);
     if (!parsed.items.length) { toast('Ticket illisible : reprends la photo bien à plat, avec de la lumière'); return; }
@@ -791,15 +799,32 @@ function applyReceipt() {
     }
     // Prix corrigé pour ce magasin, ramené au format du produit de l'app.
     const rule = RULES[pid];
-    if (rule) {
-      const size = parseSizes(it.name).find((x) => x.unit === rule.size[1]);
+    // Crafted ne donne pas le format (« Everyday Fusilli ») : on le prend à l'article Colruyt qu'il revend.
+    // Parmi les articles Colruyt proches du nom, celui dont le prix colle (prix Crafted ≈ prix Colruyt × marge).
+    const twin = chain === 'crafted' && !parseSizes(it.name).length && CATALOG
+      ? searchCatalog(CATALOG.rows, it.name, 8).map((r) => ({ r, gap: Math.abs(Math.log(it.price / (r[ROW.price] * CRAFTED_MARKUP))) }))
+        .filter((x) => x.gap < Math.log(1.5)).sort((x, y) => x.gap - y.gap)[0]?.r ?? null
+      : null;
+    const noSize = chain === 'crafted' && !parseSizes(it.name).length && !twin; // format inconnu : pas de prix au kilo inventé
+    const sized = twin ? `${rowName(twin)} ${twin[ROW.content] ?? ''}` : it.name;
+    if (!rule && chain === 'crafted' && it.price > 0) {
+      // Article du catalogue (même article que chez Colruyt) : prix payé tel quel.
+      const own = { ...state.overrides };
+      delete own[pid];
+      const est = priceInfo(productById(pid), chain, baseChains(), own, realPrices(true));
+      if (est?.kind === 'estimate') { state.calib ??= {}; state.calib[chain] = addRatio(state.calib[chain], it.price / est.price, today); calibrated.add(chain); }
+      state.overrides[pid] = { ...(state.overrides[pid] ?? {}), [chain]: it.price };
+      corrected++;
+    }
+    if (rule && !noSize) {
+      const size = parseSizes(sized).find((x) => x.unit === rule.size[1]);
       const factor = size ? rule.size[0] / size.amount : (rule.size[1] === 'pc' && rule.size[0] === 1 ? 1 : null);
       if (factor && factor > 0.2 && factor < 5) {
         const paid = Math.round(it.price * factor * 100) / 100;
         // Calibrage : l'app n'avait qu'une estimation pour ce produit dans ce magasin.
         const own = { ...state.overrides };
         delete own[pid];
-        const est = priceInfo(productById(pid), chain, baseChains(), own, realPrices());
+        const est = priceInfo(productById(pid), chain, baseChains(), own, realPrices(true));
         if (est?.kind === 'estimate') { state.calib ??= {}; state.calib[chain] = addRatio(state.calib[chain], paid / est.price, today); calibrated.add(chain); }
         state.overrides[pid] = { ...(state.overrides[pid] ?? {}), [chain]: paid };
         corrected++;
@@ -2416,7 +2441,7 @@ function ago(age) {
 }
 
 function freshnessCard() {
-  const chainsShown = state.stores.length ? [...new Set(state.stores.map((st) => st.chain))] : Object.keys(CHAINS).filter((c) => !CHAINS[c].online);
+  const chainsShown = [...(state.stores.length ? [...new Set(state.stores.map((st) => st.chain))] : Object.keys(CHAINS).filter((c) => !CHAINS[c].online)), ...(state.settings.crafted ? ['crafted'] : [])];
   const robot = PRICES.updatedAt ? new Date(PRICES.updatedAt) : null;
   return `<div class="card">
     <div class="section-head"><h2>Fiabilité des prix</h2>${robot ? `<span class="tiny muted">robot : ${robot.toLocaleDateString('fr-BE', { day: 'numeric', month: 'short' })} ${robot.toLocaleTimeString('fr-BE', { hour: '2-digit', minute: '2-digit' })}</span>` : ''}</div>
@@ -2721,6 +2746,7 @@ function budgetCard() {
     </section>
     <div class="card">
       <label class="btn soft block" style="cursor:pointer">${icon('scan')} Scanner un ticket de caisse<input type="file" id="receipt-file" accept="image/*" capture="environment" hidden></label>
+      <label class="btn ghost block" style="cursor:pointer">${icon('scan')} Importer des captures d'une commande (Crafted…)<input type="file" id="receipt-shots" accept="image/*" multiple hidden></label>
       <label class="field"><span>Mon budget courses par mois</span><div class="row"><input type="number" min="0" step="10" inputmode="decimal" data-setting="monthBudget" data-num value="${esc(budget || '')}" placeholder="ex. 300" style="max-width:140px"> <b>€</b></div></label>
       <div class="bars" role="img" aria-label="Dépenses des 6 derniers mois">${months.map((m) => `<div class="bar"><span class="num tiny">${m.total ? `${Math.round(m.total)} €` : ''}</span><i style="height:${(m.total / max) * 75}%" class="${budget && m.total > budget ? 'over' : ''}"></i><span class="tiny muted">${esc(m.label)}</span></div>`).join('')}</div>
       <p class="tiny muted">Chaque « Courses faites » compte le montant payé (ou l'estimation). Économie = les mêmes articles au magasin le plus proche, moins le prix du plan.</p>
@@ -3451,7 +3477,8 @@ view.addEventListener('change', (e) => {
     toast('Enregistré');
     return;
   }
-  if (t.id === 'receipt-file' && t.files?.[0]) { readReceipt(t.files[0]); t.value = ''; return; }
+  if (t.id === 'receipt-file' && t.files?.[0]) { readReceipt([t.files[0]]); t.value = ''; return; }
+  if (t.id === 'receipt-shots' && t.files?.length) { readReceipt([...t.files].slice(0, 10)); t.value = ''; return; }
   if (t.id === 'smart-budget') {
     smartSettings().budget = Math.max(1, Number(String(t.value).replace(',', '.')) || 1);
     budgetChanged();

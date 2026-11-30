@@ -11,6 +11,7 @@ export function detectChain(text) {
   if (/\blidl\b/.test(t)) return 'lidl';
   if (/carrefour/.test(t)) return /express/.test(t) ? 'carrefourx' : 'carrefour';
   if (/albert ?heijn/.test(t)) return 'ah';
+  if (/crafted/.test(t)) return 'crafted';
   return null;
 }
 
@@ -23,6 +24,7 @@ const money = (s) => Number(s.replace(/\s/g, '').replace(',', '.'));
  */
 export function parseReceipt(text) {
   const lines = text.split(/\r?\n/).map((l) => l.replace(/[|]/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean);
+  if (lines.filter((l) => /^\d+\s*[xX×]\s+\S/.test(l)).length >= 2 && lines.some((l) => /^€\s?\d+[.,]\d{2}$/.test(l))) return parseAppOrder(lines);
   const items = [];
   let total = null;
   let pendingQty = null;
@@ -54,3 +56,37 @@ export function parseReceipt(text) {
   }
   return { items, total };
 }
+
+/**
+ * Commande vue dans une app (captures d'écran de Crafted) : « 1x Everyday Fusilli »
+ * (le nom peut continuer sur la ligne suivante), puis le prix seul « €0.63 » (prix d'un
+ * article), puis « +1 Crafted Points ». « Total » puis « €53.60 ». Un article vu sur deux
+ * captures qui se chevauchent n'est compté qu'une fois.
+ */
+function parseAppOrder(lines) {
+  const items = [];
+  const seen = new Set();
+  let total = null;
+  let cur = null;
+  let wantTotal = false;
+  for (const line of lines) {
+    const price = line.match(/^€\s?(\d+[.,]\d{2})$/) ?? line.match(/^(\d+[.,]\d{2})\s?€$/);
+    if (price) {
+      const v = money(price[1]);
+      if (wantTotal) { total = Math.max(total ?? 0, v); wantTotal = false; continue; }
+      if (cur && v > 0) {
+        const key = `${cur.qty}|${cur.name.toLowerCase()}|${v}`;
+        if (!seen.has(key)) { seen.add(key); items.push({ name: cur.name, qty: cur.qty, price: v, total: Math.round(v * cur.qty * 100) / 100 }); }
+      }
+      cur = null;
+      continue;
+    }
+    if (/^total\b/i.test(line)) { wantTotal = true; const t = line.match(/(\d+[.,]\d{2})/); if (t) { total = Math.max(total ?? 0, money(t[1])); wantTotal = false; } continue; }
+    const start = line.match(/^(\d+)\s*[xX×]\s+(.+)$/);
+    if (start) { cur = { qty: Number(start[1]), name: start[2].trim() }; continue; }
+    if (/points?|commande|articles|ajouter|panier/i.test(line)) continue;
+    if (cur && /[a-zà-ÿ]/i.test(line) && cur.name.length < 80) cur.name += ` ${line}`; // nom sur deux lignes
+  }
+  return { items, total };
+}
+

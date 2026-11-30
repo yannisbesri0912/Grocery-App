@@ -30,3 +30,13 @@ test('detectChain', () => {
   assert.equal(detectChain('ALDI Marché'), 'aldi');
   assert.equal(detectChain('Épicerie du coin'), null);
 });
+
+test('captures d\'une commande Crafted : nom sur deux lignes, prix seul, doublons des captures qui se chevauchent', async () => {
+  const { parseReceipt, detectChain } = await import('../src/receipt.js');
+  const t = 'Commande\n#3UCN3G\n1x Everyday Fusilli\n€0.63\n+1 Crafted Points\n1x Everyday\nMacaroni coupe\n€0.79\n2x Pizza Quatre\nFromages Boni\n€2.69\nTotal\n€53.60\nTout ajouter au panier\n1x Everyday Fusilli\n€0.63\nTotal\n€53.60';
+  assert.equal(detectChain(t), 'crafted');
+  const r = parseReceipt(t);
+  assert.deepEqual(r.items.map((i) => [i.name, i.qty, i.price, i.total]), [
+    ['Everyday Fusilli', 1, 0.63, 0.63], ['Everyday Macaroni coupe', 1, 0.79, 0.79], ['Pizza Quatre Fromages Boni', 2, 2.69, 5.38]]);
+  assert.equal(r.total, 53.6);
+});

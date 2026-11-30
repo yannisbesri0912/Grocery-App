@@ -25,7 +25,7 @@ branche `main` (publiée par `.github/workflows/pages.yml`).
 ## Lancer, tester
 
 ```bash
-npm ci && npm test                     # ~94 tests node:test (test/*.test.js), doivent tous passer
+npm ci && npm test                     # ~95 tests node:test (test/*.test.js), doivent tous passer
 python3 -m http.server 5175            # depuis la racine : l'app sur http://localhost:5175
 ```
 Tests navigateur : scripts Playwright jetables dans le scratchpad (`e2e*.cjs`, Chromium déjà
@@ -114,6 +114,10 @@ préférées, plats classiques / découverte, œufs, carte Delhaize Plus).
   (`CRAFTED_MARKUP` dans `src/data.js`, mesuré sur une commande) ; plan « livraison » gratuite,
   écran de commande avec « Copier » par produit (pas de site ni de lien produit : app seulement,
   `CRAFTED_APP` = lien App Store). Fruits et légumes cherchés par leur nom français.
+  Vrais prix appris : Budget → « Importer des captures d'une commande » (plusieurs images, OCR,
+  `parseAppOrder` dans `src/receipt.js`) : prix exacts par produit + marge corrigée
+  (`state.calib.crafted`). Les noms Crafted n'ont pas de format : on le prend à l'article
+  Colruyt dont le prix colle (± 50 % autour de prix × marge), sinon pas de correction.
 - Lidl et Carrefour Express : prix estimés. Lidl n'a ni API publique ni boutique en ligne
   alimentaire (lidl.be : ~175 articles en ligne, robots.txt interdit les listes) ; Open Prices
   presque vide pour Lidl BE. Piste proposée : retenir les vrais prix des tickets Lidl Plus scannés.
