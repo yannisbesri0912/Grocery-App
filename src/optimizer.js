@@ -44,7 +44,8 @@ export function priceInfo(product, chainId, chains, overrides = {}, real = {}, t
   let r = real[product.id]?.[chainId];
   // Promo terminée (prix d'hier, app hors ligne) : prix normal s'il est connu, sinon pas de vrai prix.
   if (r?.promo && r.until && r.until < today) r = r.regular ?? null;
-  if (r) return { price: r.price, kind: r.promo ? 'promo' : 'real', article: r.article, ...(r.fr === false ? { fr: false } : {}), url: r.url, promo: r.promo, until: r.until, deal: r.deal, ref: r.ref, pack: r.pack, alts: r.alts, eq: r.eq };
+  // est : prix déduit d'un autre magasin (Crafted = article Colruyt + marge), article connu.
+  if (r) return { price: r.price, kind: r.est ? 'estimate' : r.promo ? 'promo' : 'real', ...(r.est ? { est: true } : {}), article: r.article, ...(r.fr === false ? { fr: false } : {}), url: r.url, promo: r.promo, until: r.until, deal: r.deal, ref: r.ref, pack: r.pack, alts: r.alts, eq: r.eq };
   if (product.notIn?.includes(chainId)) return null;
   const chain = chains[chainId];
   if (!chain) return null;
@@ -265,7 +266,7 @@ export function optimize({
   }
 
   for (const d of delivery) {
-    if (excluded.has(d.id)) continue;
+    if (excluded.has(d.id) || (d.optIn && !settings[d.optIn])) continue;
     const seller = { id: d.id, chain: d.chain };
     const a = assign(lines, [seller], chains, overrides, real, settings, now);
     if (a.missing.length || a.goods < (d.minOrder ?? 0)) continue;
@@ -288,7 +289,7 @@ export function optimize({
       mode: d.pickupStore || d.pickupChain ? 'collect' : 'delivery',
       label: pickup ? `${d.name.replace(/\s*\(.*\)$/, '')} (retrait ${pickup.name})` : d.name,
       delivery: d,
-      stops: [{ store: pickup ?? { ...d, address: 'Livraison à domicile' }, lines: a.byStore[d.id] }],
+      stops: [{ store: pickup ?? { ...d, address: d.address ?? 'Livraison à domicile' }, lines: a.byStore[d.id] }],
       goods: a.goods,
       fees: d.fee ?? 0,
       travel,

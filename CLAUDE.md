@@ -25,7 +25,7 @@ branche `main` (publiée par `.github/workflows/pages.yml`).
 ## Lancer, tester
 
 ```bash
-npm ci && npm test                     # ~93 tests node:test (test/*.test.js), doivent tous passer
+npm ci && npm test                     # ~94 tests node:test (test/*.test.js), doivent tous passer
 python3 -m http.server 5175            # depuis la racine : l'app sur http://localhost:5175
 ```
 Tests navigateur : scripts Playwright jetables dans le scratchpad (`e2e*.cjs`, Chromium déjà
@@ -76,8 +76,8 @@ suivre avec les outils GitHub (`actions_list`, `get_job_logs`), puis
 
 ## Données (`data/`) et robots (`prices/`)
 
-- `prices.yml` (04:17 UTC, + 15:41 Colruyt seul) → `prices/run.mjs` : Colruyt (copie publique
-  BelgianNoise), Delhaize et Aldi (catalogues complets, `prices/catalogs.mjs`), promos PrijsProfeet ;
+- `prices.yml` (sur `ubuntu-24.04` : Playwright 1.56 refuse Ubuntu 26.04) (04:17 UTC, + 15:41 Colruyt seul) → `prices/run.mjs` : Colruyt (copie publique
+  BelgianNoise), Delhaize (API GraphQL du site, en-tête `X-Apollo-Operation-Name` obligatoire depuis nov. 2026) et Aldi (catalogues complets, `prices/catalogs.mjs`), promos PrijsProfeet ;
   écrit `prices.json`, `catalog-*.json`, `same.json`, `history.json`, `prices-report.md`.
   Une source qui reconnaît < 60 % de la veille garde ses anciens prix (avertissement Actions).
 - Recettes importées (CC BY-SA 4.0, voir `data/RECETTES-LICENCE.md`) :
@@ -109,6 +109,11 @@ préférées, plats classiques / découverte, œufs, carte Delhaize Plus).
 ## Pistes et limites connues
 
 - Nutri-Score absent pour Colruyt (pas publié) ; synchro du foyer entre téléphones (non fait).
+- Crafted (app de livraison des résidences étudiantes Upkot, où habite l'utilisateur) : option
+  « Crafted livre dans ma résidence » (Réglages). Revend des articles Colruyt ~36 % plus cher
+  (`CRAFTED_MARKUP` dans `src/data.js`, mesuré sur une commande) ; plan « livraison » gratuite,
+  écran de commande avec « Copier » par produit (pas de site ni de lien produit : app seulement,
+  `CRAFTED_APP` = lien App Store). Fruits et légumes cherchés par leur nom français.
 - Lidl et Carrefour Express : prix estimés. Lidl n'a ni API publique ni boutique en ligne
   alimentaire (lidl.be : ~175 articles en ligne, robots.txt interdit les listes) ; Open Prices
   presque vide pour Lidl BE. Piste proposée : retenir les vrais prix des tickets Lidl Plus scannés.

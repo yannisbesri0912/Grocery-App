@@ -1,4 +1,4 @@
-import { CHAINS, COLLECT, DELIVERY, CATEGORIES, PRODUCTS } from './data.js';
+import { CHAINS, COLLECT, DELIVERY, CATEGORIES, PRODUCTS, CRAFTED_MARKUP } from './data.js';
 import {
   MODES, DEFAULT_SETTINGS, optimize, priceInfo, mapsUrl, dueRecurring, learnFrequency, isOpen, haversineKm,
 } from './optimizer.js';
@@ -374,6 +374,15 @@ function realPrices() {
     const eggs = {};
     for (const c of CATALOG_CHAINS) { const e = eggsFor(c); if (e) eggs[c] = e; }
     real.oeufs = eggs;
+  }
+  // Crafted revend les articles Colruyt avec une marge : même article, prix Colruyt hors promo × marge.
+  if (state.settings.crafted) {
+    for (const [id, e] of Object.entries(real)) {
+      const c = e?.colruyt;
+      if (!c || e.crafted) continue;
+      const base = c.promo && c.regular ? c.regular.price : c.price;
+      real[id] = { ...e, crafted: { price: Math.round(base * CRAFTED_MARKUP * 100) / 100, article: c.article, est: true, ...(c.fr === false ? { fr: false } : {}) } };
+    }
   }
   return real;
 }
@@ -2178,6 +2187,8 @@ function viewPlan() {
         <b class="num">${eur(sub)}</b>
       </div>
       ${st.collect ? `<div class="row wrap"><span class="pill good">retrait${st.collect.fee ? ` · ${eur(st.collect.fee)} de frais` : ' gratuit'}${st.collect.minOrder ? ` · min. ${eur(st.collect.minOrder)}` : ''}</span></div>
+        <button class="btn primary block" data-action="order" data-id="${esc(st.id)}">${icon('cart')} Préparer ma commande ${icon('arrow')}</button>`
+        : st.order ? `<div class="row wrap"><span class="pill good">livraison gratuite</span></div>
         <button class="btn primary block" data-action="order" data-id="${esc(st.id)}">${icon('cart')} Préparer ma commande ${icon('arrow')}</button>` : ''}
       ${status ? `<div>${status}</div>` : ''}
       <p class="tiny muted">Dans l'ordre des rayons${st.chain === 'colruyt' ? ' du parcours Colruyt' : ''}.</p>
@@ -2248,6 +2259,8 @@ const packOf = (p) => p.name.match(/\(([^)]*\d[^)]*)\)\s*$/)?.[1] ?? '';
 function viewOrder(plan, stop) {
   const st = stop.store;
   const shop = SHOPS[st.chain];
+  const app = shop?.copyOnly; // commande dans une app (Crafted) : on copie chaque nom
+  const collect = st.collect ?? { name: st.name, minOrder: st.minOrder, url: st.url };
   const templates = state.settings.linkTemplates ?? {};
   const lines = stop.lines.map((l) => ({ ...l, link: orderLink(st.chain, l, templates), item: state.list.find((x) => x.id === l.product.id) }));
   // Ancien modèle de lien Collect&Go appris (il ne marchait pas : numéro interne du site).
@@ -2255,37 +2268,43 @@ function viewOrder(plan, stop) {
   const done = lines.filter((l) => l.item?.checked).length;
   const next = lines.find((l) => !l.item?.checked);
   const sub = stop.lines.reduce((a, l) => a + l.total, 0);
-  const min = st.collect.minOrder;
+  const min = collect.minOrder;
   return `
     <button class="btn ghost small" data-action="order-back">← Retour au plan</button>
     <section class="hero">
       <div class="row" style="gap:12px">${logo(st.chain, 'lg')}
-        <div class="grow stack" style="gap:2px"><span class="eyebrow">Commande ${esc(st.collect.name)}</span><span class="plan-name">${esc(st.placeName ?? st.name)}</span></div>
+        <div class="grow stack" style="gap:2px"><span class="eyebrow">Commande ${esc(collect.name)}</span><span class="plan-name">${esc(st.placeName ?? st.name)}</span></div>
         <b class="num">${eur(sub)}</b></div>
       <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${lines.length}" aria-valuenow="${done}"><span style="width:${lines.length ? (done / lines.length) * 100 : 0}%"></span></div>
       <span class="small">${done === lines.length ? 'Tout est dans ton panier 🎉' : `${done} sur ${lines.length} dans le panier`}</span>
     </section>
     <div class="card">
-      <ol class="how">
+      ${app ? `<ol class="how">
+        <li>Touche <b>Ouvrir Crafted</b> (sur iPhone, la page de l'App Store s'ouvre : touche « Ouvrir »).</li>
+        <li>Pour chaque produit : touche <b>Copier</b> ici, puis dans Crafted colle le nom dans la recherche et ajoute l'article indiqué. Reviens ici : la case est cochée.</li>
+        <li>Prix « ≈ » : prix Colruyt + environ 36 %, le prix exact est dans l'app.</li>
+        <li>À la fin, choisis ton créneau de livraison (au plus tard 3 h avant) et paie dans Crafted.</li>
+      </ol>
+      <a class="btn primary block" target="_blank" rel="noopener" href="${esc(shop.cart)}">${icon('cart')} Ouvrir Crafted</a>` : `<ol class="how">
         <li>Sur le site, connecte-toi et choisis <b>${esc(st.placeName ?? st.name)}</b> comme point de retrait (une seule fois). Tous les magasins ne font pas le retrait : sinon, prends le point de retrait le plus proche proposé par le site.</li>
         ${st.chain === 'colruyt'
           ? '<li>Touche <b>Ouvrir</b> : la recherche du produit s\'ouvre sur Collect&amp;Go. Choisis l\'article indiqué, ajoute-le au panier, puis reviens ici. La case se coche toute seule.</li>'
           : '<li>Touche <b>Ouvrir</b> : le produit s\'ouvre sur le site, ajoute-le au panier, puis reviens ici. La case se coche toute seule.</li>'}
         <li>« Estimé » : l'app n'a pas encore le vrai article. Prends le format visé (pas un pack de 12 ni une salade préparée) : le prix réel peut différer.</li>
         <li>À la fin, ouvre ton panier pour choisir le créneau et payer sur le site.</li>
-      </ol>
+      </ol>`}
       ${min && sub < min ? `<p class="small warn-text">Minimum de commande : ${eur(min)} (il manque ${eur(min - sub)}).</p>` : ''}
     </div>
     ${direct ? '<p class="small muted">Liens directs Collect&amp;Go activés. <button class="link" data-action="forget-link" data-chain="colruyt">Oublier</button></p>' : ''}
     <ul class="items order">${lines.map((l) => `<li class="${l.item?.checked ? 'done' : ''}${l === next ? ' next' : ''}">
         <input type="checkbox" class="check" data-action="check" data-id="${esc(l.product.id)}" ${l.item?.checked ? 'checked' : ''} aria-label="Dans le panier">
-        <span class="name">${(l.packs ?? l.qty) > 1 ? `<b>${l.packs ?? l.qty} ×</b> ` : ''}${esc(l.product.name)}<span class="sub">${l.info?.article && l.info.kind !== 'estimate'
+        <span class="name">${(l.packs ?? l.qty) > 1 ? `<b>${l.packs ?? l.qty} ×</b> ` : ''}${esc(l.product.name)}<span class="sub">${l.info?.article && (l.info.kind !== 'estimate' || l.info.est)
           ? `${l.packs ? `${l.packs} paquet${l.packs > 1 ? 's' : ''} : ` : ''}${l.info.eq ? 'équivalent : ' : ''}${esc(l.info.article)}${l.saving ? ` · <span class="deal">${esc(l.deal.txt)} −${eur(l.saving)}</span>` : ''}`
           : `Cherche « ${esc(l.link.query)} »${packOf(l.product) ? ` · format visé : <b>${esc(packOf(l.product))}</b>` : ''}`}</span></span>
         <span class="price-col"><b class="num">${l.info?.kind === 'estimate' ? '≈ ' : ''}${eur(l.total)}</b>${l.info?.kind === 'estimate' ? '<span class="tiny muted">estimé</span>' : ''}</span>
-        <a class="btn ${l === next ? 'primary' : 'soft'} small" target="_blank" rel="noopener" href="${esc(l.link.url)}" data-open="${esc(l.product.id)}"${shop?.copy && l.link.kind !== 'product' ? ` data-copy="${esc(l.link.query)}"` : ''}>${shop?.copy && l.link.kind !== 'product' ? 'Copier et ouvrir' : 'Ouvrir'}</a>
+        ${app ? `<button class="btn ${l === next ? 'primary' : 'soft'} small" data-action="copy-item" data-id="${esc(l.product.id)}" data-copy="${esc(l.link.query)}">Copier</button>` : `<a class="btn ${l === next ? 'primary' : 'soft'} small" target="_blank" rel="noopener" href="${esc(l.link.url)}" data-open="${esc(l.product.id)}"${shop?.copy && l.link.kind !== 'product' ? ` data-copy="${esc(l.link.query)}"` : ''}>${shop?.copy && l.link.kind !== 'product' ? 'Copier et ouvrir' : 'Ouvrir'}</a>`}
       </li>`).join('')}</ul>
-    <a class="btn primary lg block" target="_blank" rel="noopener" href="${esc(shop?.cart ?? st.collect.url)}">${icon('cart')} ${esc(shop?.cartLabel ?? `Commander chez ${CHAINS[st.chain].name}`)}</a>
+    <a class="btn primary lg block" target="_blank" rel="noopener" href="${esc(shop?.cart ?? collect.url)}">${icon('cart')} ${esc(shop?.cartLabel ?? `Commander chez ${CHAINS[st.chain].name}`)}</a>
     <p class="foot">Les quantités (« 2 × ») sont à régler sur le site. L'app ne voit pas ton compte : elle coche l'article quand tu l'ouvres, décoche-le s'il n'était pas disponible.</p>`;
 }
 
@@ -2397,7 +2416,7 @@ function ago(age) {
 }
 
 function freshnessCard() {
-  const chainsShown = state.stores.length ? [...new Set(state.stores.map((st) => st.chain))] : Object.keys(CHAINS);
+  const chainsShown = state.stores.length ? [...new Set(state.stores.map((st) => st.chain))] : Object.keys(CHAINS).filter((c) => !CHAINS[c].online);
   const robot = PRICES.updatedAt ? new Date(PRICES.updatedAt) : null;
   return `<div class="card">
     <div class="section-head"><h2>Fiabilité des prix</h2>${robot ? `<span class="tiny muted">robot : ${robot.toLocaleDateString('fr-BE', { day: 'numeric', month: 'short' })} ${robot.toLocaleTimeString('fr-BE', { hour: '2-digit', minute: '2-digit' })}</span>` : ''}</div>
@@ -2866,6 +2885,7 @@ function viewSettings() {
         <span class="tiny muted">Halal : ni porc ni alcool dans les recettes, et la viande va sur la liste du boucher halal (le supermarché ne garde que les articles marqués halal).</span></label>
       ${meatPrefsField()}
       ${discoveryField()}
+      <label class="row"><input type="checkbox" class="switch" data-crafted ${s.crafted ? 'checked' : ''}><span class="grow">Crafted livre dans ma résidence<br><span class="tiny muted">Livraison gratuite des articles Colruyt (environ 36 % plus chers qu'en magasin), commande dans l'app Crafted. Coché, Crafted apparaît dans le plan.</span></span></label>
       <label class="row"><input type="checkbox" class="switch" data-card="delhaize" ${s.cards?.delhaize ? 'checked' : ''}><span class="grow">J'ai la carte Delhaize Plus<br><span class="tiny muted">La plupart des promos Delhaize (1+1, 2e à -50 %, -10 % carte Plus…) la demandent : cochée, elles sont comptées.</span></span></label>
       <details><summary class="small muted">Niveaux de prix estimés par enseigne</summary>
         <div class="grid2" style="margin-top:10px">${Object.entries(ch).map(([k, c]) => `
@@ -3321,6 +3341,12 @@ document.addEventListener('click', async (e) => {
     orderStop = id;
     render();
     window.scrollTo({ top: 0 });
+  } else if (a === 'copy-item') {
+    // Commande dans une app (Crafted) : le nom est copié, la case cochée.
+    navigator.clipboard?.writeText(b.dataset.copy).then(() => toast(`« ${b.dataset.copy} » copié : colle-le dans la recherche de Crafted`), () => toast(b.dataset.copy));
+    const item = state.list.find((l) => l.id === id);
+    if (item && !item.checked) { item.checked = true; save(); }
+    render();
   } else if (a === 'order-back') {
     orderStop = null;
     render();
@@ -3402,6 +3428,12 @@ view.addEventListener('change', (e) => {
   if (t.dataset.until) {
     state.pantryUntil = { ...(state.pantryUntil ?? {}), [t.dataset.until]: t.value || undefined };
     if (!t.value) delete state.pantryUntil[t.dataset.until];
+    save();
+    deferRender();
+    return;
+  }
+  if ('crafted' in t.dataset) {
+    state.settings.crafted = t.checked;
     save();
     deferRender();
     return;

@@ -276,3 +276,25 @@ test('packsFor : jamais plus de 5 % d\'un paquet en moins', async () => {
     }
   }
 });
+
+test('Crafted : livraison gratuite seulement si cochée, prix Colruyt + marge, nom de l\'article copié', async () => {
+  const { optimize, priceInfo } = await import('../src/optimizer.js');
+  const { orderLink } = await import('../src/order.js');
+  const items = [{ id: 'pates', qty: 1 }, { id: 'bananes', qty: 1 }];
+  const real = {
+    pates: { colruyt: { price: 0.69, article: 'BONI penne rigate 500g' }, crafted: { price: 0.94, article: 'BONI penne rigate 500g', est: true } },
+    bananes: { colruyt: { price: 1.13, article: 'EVERYDAY bananes ±1kg' }, crafted: { price: 1.54, article: 'EVERYDAY bananes ±1kg', est: true } },
+  };
+  const run = (settings) => optimize({ items, products: PRODUCTS, stores: [], delivery: DELIVERY, chains: CHAINS, home: HOME, real, settings });
+  assert.ok(!run({}).some((p) => p.id === 'crafted'));
+  const plan = run({ crafted: true }).find((p) => p.id === 'crafted');
+  assert.ok(plan, 'plan Crafted proposé');
+  assert.equal(plan.fees, 0);
+  assert.equal(plan.travel.cost, 0);
+  assert.equal(plan.goods, 2.48);
+  const info = priceInfo(PRODUCTS.find((p) => p.id === 'pates'), 'crafted', CHAINS, {}, real);
+  assert.equal(info.kind, 'estimate');
+  const link = orderLink('crafted', { product: { id: 'pates', name: 'Pâtes (500 g)' }, info });
+  assert.equal(link.query, 'penne rigate');
+  assert.match(link.url, /apps\.apple\.com/);
+});

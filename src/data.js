@@ -12,7 +12,17 @@ export const CHAINS = {
   carrefour:  { name: 'Carrefour',         index: 110, color: '#004e9f', domain: 'carrefour.be' },
   carrefourx: { name: 'Carrefour Express', index: 126, color: '#004e9f', domain: 'carrefour.be' },
   ah:         { name: 'Albert Heijn',      index: 105, color: '#00a0e2', domain: 'ah.be' },
+  // Livraison seulement (pas de magasin) : voir DELIVERY et CRAFTED_MARKUP.
+  crafted:    { name: 'Crafted',           index: 136, color: '#2e7d4f', domain: 'craftedbelgium.com', online: true },
 };
+
+// Crafted (craftedbelgium.com) : livraison gratuite dans certaines résidences étudiantes de
+// Bruxelles (Upkot), deux fois par jour, commande dans son app. Il revend des articles Colruyt
+// (Boni, Everyday) environ 36 % plus cher : commande du 30 nov. 2026, fusilli 0,63 € (Colruyt
+// 0,45), macaroni 0,79 (0,59), penne 0,99 (0,69), gnocchi à poêler 2,99 (2,33), mozzarella
+// 0,89 (0,69), gouda tranches 3,99 (2,99), concombre 1,25 (0,89), bananes 1,79 (1,13).
+export const CRAFTED_MARKUP = 1.36;
+export const CRAFTED_APP = 'https://apps.apple.com/be/app/crafted-food-delivery/id6756836362?l=fr-FR';
 
 // Retrait en magasin (« Collect ») : chaque magasin de ces enseignes peut servir
 // de point de retrait. Valeurs par défaut, modifiables dans Réglages :
@@ -29,6 +39,11 @@ export const DELIVERY = [
   {
     id: 'delhaize-home', chain: 'delhaize', name: 'Delhaize livraison à domicile',
     fee: 6.95, minOrder: 50, url: 'https://www.delhaize.be/fr/shoponline',
+  },
+  {
+    // Seulement si « Crafted livre dans ma résidence » est coché dans Réglages.
+    id: 'crafted', chain: 'crafted', name: 'Crafted', optIn: 'crafted', order: true,
+    fee: 0, minOrder: 0, address: 'Livré dans ta résidence', url: 'https://apps.apple.com/be/app/crafted-food-delivery/id6756836362?l=fr-FR',
   },
 ];
 

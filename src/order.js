@@ -3,6 +3,7 @@
 // L'utilisateur l'ajoute lui-même au panier : aucun identifiant, aucun paiement
 // ne passe par l'app.
 import { RULES } from './match-rules.js';
+import { CRAFTED_APP } from './data.js';
 
 export const SHOPS = {
   delhaize: {
@@ -23,6 +24,17 @@ export const SHOPS = {
     cart: 'https://www.collectandgo.be/fr/home',
     cartLabel: 'Finaliser sur Collect&Go',
     short: true, // recherche courte : les noms mélangent parfois français et néerlandais
+  },
+  // Crafted : uniquement une app (pas de site ni de lien par produit). On copie le nom de
+  // l'article Colruyt qu'il revend ; on le colle dans la recherche de l'app.
+  crafted: {
+    origin: 'https://craftedbelgium.com',
+    search: () => CRAFTED_APP,
+    cart: CRAFTED_APP,
+    cartLabel: 'Ouvrir Crafted',
+    copyOnly: true,
+    short: true,
+    freshByName: true, // fruits et légumes : ses propres noms (« Tomates Fraîches »), pas ceux de Colruyt
   },
 };
 
@@ -108,7 +120,8 @@ export function orderLink(chain, line, templates = {}) {
     return { url: shop.product ? shop.product(url) : url, kind: 'product', query: info.article ?? line.product.name };
   }
   // Équivalent : son nom (en français) ; article d'une autre enseigne : son nom sans la marque maison ni le format.
-  const fromArticle = info.article && info.kind !== 'estimate' && (shop.articleSearch !== false || info.eq) && info.fr !== false ? searchText(info.article) : '';
+  const fresh = shop.freshByName && line.product.cat === 0;
+  const fromArticle = !fresh && info.article && (info.kind !== 'estimate' || info.est) && (shop.articleSearch !== false || info.eq) && info.fr !== false ? searchText(info.article) : '';
   const full = fromArticle || RULES[line.product.id]?.q || searchText(line.product.name.replace(/\s*\(.*\)$/, '')) || line.product.name;
   const query = shop.short ? shortQuery(full) : full;
   return { url: shop.search(query), kind: 'search', query };
