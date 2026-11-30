@@ -2176,7 +2176,8 @@ function viewPlan() {
   const meat = butcherCard();
   if (meat && !state.list.some((l) => halalOf(productById(l.id)) !== 'butcher')) return `<h1>Meilleur plan</h1>${meat}`;
   const allPlans = computePlans();
-  lastPlans = allPlans.filter((p) => modeOk(p, state.settings.planMode));
+  // Une livraison choisie dans Réglages (Crafted) reste proposée, quel que soit le mode.
+  lastPlans = allPlans.filter((p) => modeOk(p, state.settings.planMode) || p.delivery?.optIn);
   if (!lastPlans.length) {
     const why = state.settings.planMode === 'collect'
       ? 'Pas de Colruyt ni de Delhaize dans ton rayon : élargis-le dans Réglages.'
@@ -2228,7 +2229,9 @@ function viewPlan() {
     </div>`;
   }).join('');
 
-  const others = lastPlans.filter((p) => p !== plan).slice(0, 5);
+  // Les 5 options les moins chères, plus Crafted (cochée dans Réglages) même s'il est plus cher.
+  const top = lastPlans.filter((p) => p !== plan).slice(0, 5);
+  const others = [...top, ...lastPlans.filter((p) => p !== plan && p.delivery?.optIn && !top.includes(p))];
   return `
     <h1>Meilleur plan</h1>
     ${prefsBar()}
