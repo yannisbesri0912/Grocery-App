@@ -6,20 +6,22 @@ permissions:
   contents: write
 jobs:
   raw:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Sonde Crafted
-        run: node prices/probe-crafted.mjs
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Sonde Delhaize
+        run: node prices/probe-delhaize.mjs
       - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data-raw
-          git commit -m "Relevé brut (sonde Crafted)" || exit 0
+          git commit -m "Relevé brut (sonde Delhaize)" || exit 0
           git pull --rebase -q origin data-raw || true
           git push
