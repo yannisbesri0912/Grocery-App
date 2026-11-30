@@ -25,7 +25,9 @@ concurrency:
 
 jobs:
   prices:
-    runs-on: ubuntu-latest
+    # Ubuntu 24.04 fixé : « ubuntu-latest » est passé à 26.04, que Playwright 1.56 ne prend pas en
+    # charge (installation du navigateur refusée, relevé en échec depuis le 26 oct. 2026).
+    runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
       HAS_VPN: ${{ secrets.NORDVPN_USER != '' && secrets.NORDVPN_PASS != '' }}
