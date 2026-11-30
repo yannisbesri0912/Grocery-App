@@ -1,0 +1,338 @@
+{
+ "requests": [
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=GetFlashOfferBanner&variables={\"lang\":\"nl\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"52270366ff7f27cbedb2f5d68ec63dc3a3d19e7d6e14ed8dfed05e7f5a928d0d\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "9085a29559f3881ababdf75808f19674da4411f93ae7db937d23073298855826",
+    "x-apollo-operation-name": "GetFlashOfferBanner"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=ContentSellingProducts&variables={\"availableFromDays\":7,\"categories\":\"\",\"hideUnavailableProducts\":true,\"maxItemsToDisplay\":20,\"lang\":\"nl\",\"products\":\"F2021090600086430000,F2022061600101980000,F2007011600173700000,S2022032900616010099,F2019010200028600000,S2026022700940350099,S2026031600946030000,S1996041600136260000,S2021041200535530000,S2023010400670340000,S2019112100325810000,S2016090703668330000,S2025041700850180000,S1984050300051860000,S2023061600707980000,S1997032600000160000,S2020050500426250000,S2022010400226770000,S2024061900775360000,S2025071100879360000\",\"source\":\"PRODUCT\",\"fields\":\"PRODUCT_TILE\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"225c606ed148bb25cb20e0ce8813953d910fe11753802d23574ae78c35cd8cbf\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "14351a4bd7e70b8ff7da19e8cecb19f294fb0ea5f2bddbb66ef2afd2511c49cc",
+    "x-apollo-operation-name": "ContentSellingProducts"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=RecipeSearch&variables={\"recipeCodes\":\"R00072412\",\"lang\":\"nl\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"dbce9303325c9d063b1f2d8d070ea7859447ce0a9c68761f79aa6d881ff96929\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "45c29233ecd4af8f4a69c2654aa264ef808209336dea69115170356961c5d448",
+    "x-apollo-operation-name": "RecipeSearch"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=RecipeSearch&variables={\"recipeCodes\":\"R00072413\",\"lang\":\"nl\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"dbce9303325c9d063b1f2d8d070ea7859447ce0a9c68761f79aa6d881ff96929\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "45c29233ecd4af8f4a69c2654aa264ef808209336dea69115170356961c5d448",
+    "x-apollo-operation-name": "RecipeSearch"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=FullHeader&variables={\"lang\":\"nl\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"071789a7a9a9f4ec596ddeb155ebbbf6c98c5da05ca60d84088e4aa17efc008d\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "868e9d30854112dc7f26a80b745a68b8e41a6d07565be1c9934438f51b15a3ec",
+    "x-apollo-operation-name": "FullHeader"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=DeliveryTypes&variables={\"lang\":\"nl\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"9bda4e7603846fa15fb15be9ea259526fd5580126049ec4faa8cbcfca9c3c1dc\"}}",
+   "post": "",
+   "headers": {
+    "x-default-gql-refresh-token-disabled": "true",
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "bfdcf1d31939119fd437d33afa53706e97eee20e8da6b99958413a461f23bae5",
+    "x-apollo-operation-name": "DeliveryTypes"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=FullHeader&variables={\"lang\":\"fr\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"071789a7a9a9f4ec596ddeb155ebbbf6c98c5da05ca60d84088e4aa17efc008d\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "x-dtpc": "3$251461058_637h2vRBPGGJMTCVAGNWAPUURTDMDFABPSCTMM-0e0",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "traceparent": "00-1eb379dcbd0dad02c1786a0cd497df23-9cc6b613303b3acc-01",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "868e9d30854112dc7f26a80b745a68b8e41a6d07565be1c9934438f51b15a3ec",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;9cc6b613303b3acc;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;PHTGUPNILCVUDLHFCKLUFSENUMPRKSDF-0;1",
+    "x-apollo-operation-name": "FullHeader",
+    "x-default-gql-refresh-token-disabled": "true",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=GetCategoryProductSearch&variables={\"lang\":\"fr\",\"searchQuery\":\"\",\"category\":\"v2FRU\",\"pageNumber\":0,\"pageSize\":20,\"filterFlag\":true,\"fields\":\"PRODUCT_TILE\",\"plainChildCategories\":true}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"d8bff3916275ffeb6f51604d36d7a3aa2f9cd92847487a7f2e3bdf6bb2115cdd\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "x-dtpc": "3$251461058_637h3vMWVORFDTJMACGPGCHNKMGJTPPWHCBIAH-0e0",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "traceparent": "00-e460b3a342a3e4a2bb4f39b739cf3e30-1b73ba07196db68f-01",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "841bc048e809cf7f460d0473995516d39464c46b70952bd8b26235f881f571b5",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;1b73ba07196db68f;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;PHTGUPNILCVUDLHFCKLUFSENUMPRKSDF-0;1",
+    "x-apollo-operation-name": "GetCategoryProductSearch",
+    "x-default-gql-refresh-token-disabled": "true",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=DeliveryTypes&variables={\"lang\":\"fr\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"9bda4e7603846fa15fb15be9ea259526fd5580126049ec4faa8cbcfca9c3c1dc\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "x-dtpc": "3$251461058_637h5vPCRMTRVGJFABEAFDLWJHCTVSWKPCFSNP-0e0",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "traceparent": "00-118609d8898c892f32d84cdd7b8ed07b-4a0fa2e0894dba71-01",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "bfdcf1d31939119fd437d33afa53706e97eee20e8da6b99958413a461f23bae5",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;4a0fa2e0894dba71;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;FRIHAMFQFBGFPIORIPSALSJFQPFMGRWH-0;1",
+    "x-apollo-operation-name": "DeliveryTypes",
+    "x-default-gql-refresh-token-disabled": "true",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=GetSponsoredProductsV2&variables={\"productListName\":\"category_page\",\"source\":\"web\",\"lang\":\"fr\",\"maxProductsReturned\":12,\"searchQuery\":\":relevance\",\"numberOfPositions\":8,\"taxonomyId\":\"v2FRU\"}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"6ad9f95f0fdf8f65563ece045ac8613232641436b781bdee0389bfb98514f446\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "x-dtpc": "3$251461058_637h10vDTUKLAIQAFMAIDCSNJMHMLUJCHILORNO-0e0",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "traceparent": "00-b29cecf2d55a324ab82f2efa313dcd96-636283d844be100a-01",
+    "accept": "*/*",
+    "apollographql-client-version": "fb72c6a121b4bd3e1739407d8d15aa0a33186642",
+    "content-type": "application/json",
+    "apollographql-client-name": "be-dll-web-stores",
+    "x-apollo-operation-id": "ad7bab5c443a44728761e27a7719e9e6df5d2f7794fab9ca203ec868eeebcd15",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;636283d844be100a;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;IBUKWENPFUOGUPGRFFAKHNRMHFANCAUR-0;1",
+    "x-apollo-operation-name": "GetSponsoredProductsV2",
+    "x-default-gql-refresh-token-disabled": "true",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "mid": "",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=GetCategoryProductSearch&variables={\"lang\":\"fr\",\"searchQuery\":\"\",\"category\":\"v2FRU\",\"pageNumber\":0,\"pageSize\":20,\"filterFlag\":true,\"fields\":\"PRODUCT_TILE\",\"plainChildCategories\":true}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"d8bff3916275ffeb6f51604d36d7a3aa2f9cd92847487a7f2e3bdf6bb2115cdd\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "apollo-require-preflight": "true",
+    "traceparent": "00-e9b9af8a6185ceb79ca733fcba17d504-3d742a8920ffaef5-01",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "content-type": "application/json",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;3d742a8920ffaef5;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;BBMHOGTCBHAVPIUSAQJHWFKPLJWOCKAR-0;1"
+   }
+  },
+  {
+   "method": "GET",
+   "url": "https://www.delhaize.be/api/v1/?operationName=GetCategoryProductSearch&variables={\"lang\":\"fr\",\"searchQuery\":\"\",\"category\":\"v2FRU\",\"pageNumber\":1,\"pageSize\":20,\"filterFlag\":true,\"fields\":\"PRODUCT_TILE\",\"plainChildCategories\":true}&extensions={\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"d8bff3916275ffeb6f51604d36d7a3aa2f9cd92847487a7f2e3bdf6bb2115cdd\"}}",
+   "post": "",
+   "headers": {
+    "sec-ch-ua-platform": "\"Windows\"",
+    "referer": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/c/v2FRU",
+    "accept-language": "fr-BE,fr;q=0.9,nl;q=0.7,en;q=0.5",
+    "sec-ch-ua": "\"HeadlessChrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"",
+    "sec-ch-ua-mobile": "?0",
+    "apollo-require-preflight": "true",
+    "traceparent": "00-e1b5d0bfa880c8e0fbd681b5dd8beba5-96d7351ab565d58f-01",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "content-type": "application/json",
+    "tracestate": "4888dfe3-c11c5b27@dtr=2;96d7351ab565d58f;1;b0bf94df3db180f6;17960514610612H0Q2PFLM416F5OHQN955VQD24HV02GI;CHCIDNUHQUJLUPUHMCNFRLUQEVWNBIML-0;1"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "name": "tel quel",
+   "status": 400,
+   "body": "{\"errors\":[{\"message\":\"A named operation and a matching X-Apollo-Operation-Name header are required.\",\"reasonCode\":\"OPERATION_NAME_HEADER_REQUIRED\",\"extensions\":{\"code\":\"OPERATION_NAME_HEADER_REQUIRED\",\"response\":{\"body\":{\"message\":\"\"}}}}]}\n",
+   "vars": [
+    "lang",
+    "searchQuery",
+    "category",
+    "pageNumber",
+    "pageSize",
+    "filterFlag",
+    "fields",
+    "plainChildCategories"
+   ]
+  },
+  {
+   "name": "page 1",
+   "status": 400,
+   "body": "{\"errors\":[{\"message\":\"A named operation and a matching X-Apollo-Operation-Name header are required.\",\"reasonCode\":\"OPERATION_NAME_HEADER_REQUIRED\",\"extensions\":{\"code\":\"OPERATION_NAME_HEADER_REQUIRED\",\"response\":{\"body\":{\"message\":\"\"}}}}]}\n",
+   "vars": [
+    "lang",
+    "searchQuery",
+    "category",
+    "pageNumber",
+    "pageSize",
+    "filterFlag",
+    "fields",
+    "plainChildCategories"
+   ]
+  },
+  {
+   "name": "rayon v2DAI",
+   "status": 400,
+   "body": "{\"errors\":[{\"message\":\"A named operation and a matching X-Apollo-Operation-Name header are required.\",\"reasonCode\":\"OPERATION_NAME_HEADER_REQUIRED\",\"extensions\":{\"code\":\"OPERATION_NAME_HEADER_REQUIRED\",\"response\":{\"body\":{\"message\":\"\"}}}}]}\n",
+   "vars": [
+    "lang",
+    "searchQuery",
+    "category",
+    "pageNumber",
+    "pageSize",
+    "filterFlag",
+    "fields",
+    "plainChildCategories"
+   ]
+  },
+  {
+   "name": "pageSize 50",
+   "status": 400,
+   "body": "{\"errors\":[{\"message\":\"A named operation and a matching X-Apollo-Operation-Name header are required.\",\"reasonCode\":\"OPERATION_NAME_HEADER_REQUIRED\",\"extensions\":{\"code\":\"OPERATION_NAME_HEADER_REQUIRED\",\"response\":{\"body\":{\"message\":\"\"}}}}]}\n",
+   "vars": [
+    "lang",
+    "searchQuery",
+    "category",
+    "pageNumber",
+    "pageSize",
+    "filterFlag",
+    "fields",
+    "plainChildCategories"
+   ]
+  },
+  {
+   "name": "lang fr",
+   "status": 400,
+   "body": "{\"errors\":[{\"message\":\"A named operation and a matching X-Apollo-Operation-Name header are required.\",\"reasonCode\":\"OPERATION_NAME_HEADER_REQUIRED\",\"extensions\":{\"code\":\"OPERATION_NAME_HEADER_REQUIRED\",\"response\":{\"body\":{\"message\":\"\"}}}}]}\n",
+   "vars": [
+    "lang",
+    "searchQuery",
+    "category",
+    "pageNumber",
+    "pageSize",
+    "filterFlag",
+    "fields",
+    "plainChildCategories"
+   ]
+  }
+ ],
+ "title": "Fruits et légumes frais"
+}
