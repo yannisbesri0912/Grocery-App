@@ -81,7 +81,10 @@ function parseAppOrder(lines) {
       cur = null;
       continue;
     }
-    if (/^total\b/i.test(line)) { wantTotal = true; const t = line.match(/(\d+[.,]\d{2})/); if (t) { total = Math.max(total ?? 0, money(t[1])); wantTotal = false; } continue; }
+    // Nouvelle capture (« Commande #… »), article offert ou total : l'article en cours s'arrête là
+    // (sinon le prix d'un article coupé en haut de la capture suivante lui serait attribué).
+    if (/^commande\b|gratuit|offert/i.test(line)) { cur = null; continue; }
+    if (/^total\b/i.test(line)) { cur = null; wantTotal = true; const t = line.match(/(\d+[.,]\d{2})/); if (t) { total = Math.max(total ?? 0, money(t[1])); wantTotal = false; } continue; }
     const start = line.match(/^(\d+)\s*[xX×]\s+(.+)$/);
     if (start) { cur = { qty: Number(start[1]), name: start[2].trim() }; continue; }
     if (/points?|commande|articles|ajouter|panier/i.test(line)) continue;

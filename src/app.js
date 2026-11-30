@@ -2307,7 +2307,7 @@ function viewOrder(plan, stop) {
       ${app ? `<ol class="how">
         <li>Touche <b>Ouvrir Crafted</b> (sur iPhone, la page de l'App Store s'ouvre : touche « Ouvrir »).</li>
         <li>Pour chaque produit : touche <b>Copier</b> ici, puis dans Crafted colle le nom dans la recherche et ajoute l'article indiqué. Reviens ici : la case est cochée.</li>
-        <li>Prix « ≈ » : prix Colruyt + environ 36 %, le prix exact est dans l'app.</li>
+        <li>Prix « ≈ » : prix Colruyt + environ 34 % (corrigé par tes commandes importées), le prix exact est dans l'app.</li>
         <li>À la fin, choisis ton créneau de livraison (au plus tard 3 h avant) et paie dans Crafted.</li>
       </ol>
       <a class="btn primary block" target="_blank" rel="noopener" href="${esc(shop.cart)}">${icon('cart')} Ouvrir Crafted</a>` : `<ol class="how">
@@ -2911,7 +2911,7 @@ function viewSettings() {
         <span class="tiny muted">Halal : ni porc ni alcool dans les recettes, et la viande va sur la liste du boucher halal (le supermarché ne garde que les articles marqués halal).</span></label>
       ${meatPrefsField()}
       ${discoveryField()}
-      <label class="row"><input type="checkbox" class="switch" data-crafted ${s.crafted ? 'checked' : ''}><span class="grow">Crafted livre dans ma résidence<br><span class="tiny muted">Livraison gratuite des articles Colruyt (environ 36 % plus chers qu'en magasin), commande dans l'app Crafted. Coché, Crafted apparaît dans le plan.</span></span></label>
+      <label class="row"><input type="checkbox" class="switch" data-crafted ${s.crafted ? 'checked' : ''}><span class="grow">Crafted livre dans ma résidence<br><span class="tiny muted">Livraison gratuite des articles Colruyt (environ 34 % plus chers qu'en magasin), commande dans l'app Crafted. Coché, Crafted apparaît dans le plan.</span></span></label>
       <label class="row"><input type="checkbox" class="switch" data-card="delhaize" ${s.cards?.delhaize ? 'checked' : ''}><span class="grow">J'ai la carte Delhaize Plus<br><span class="tiny muted">La plupart des promos Delhaize (1+1, 2e à -50 %, -10 % carte Plus…) la demandent : cochée, elles sont comptées.</span></span></label>
       <details><summary class="small muted">Niveaux de prix estimés par enseigne</summary>
         <div class="grid2" style="margin-top:10px">${Object.entries(ch).map(([k, c]) => `

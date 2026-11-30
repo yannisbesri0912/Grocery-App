@@ -18,10 +18,12 @@ export const CHAINS = {
 
 // Crafted (craftedbelgium.com) : livraison gratuite dans certaines résidences étudiantes de
 // Bruxelles (Upkot), deux fois par jour, commande dans son app. Il revend des articles Colruyt
-// (Boni, Everyday) environ 36 % plus cher : commande du 30 nov. 2026, fusilli 0,63 € (Colruyt
-// 0,45), macaroni 0,79 (0,59), penne 0,99 (0,69), gnocchi à poêler 2,99 (2,33), mozzarella
-// 0,89 (0,69), gouda tranches 3,99 (2,99), concombre 1,25 (0,89), bananes 1,79 (1,13).
-export const CRAFTED_MARKUP = 1.36;
+// (Boni, Everyday) plus cher : sur une commande de 20 articles (nov. 2026), l'écart médian est
+// de +34 % (de +8 % pour le skyr Arla à +58 % pour les bananes ; la pizza Boni était 5 % moins
+// chère). Ex. : fusilli 0,63 € (Colruyt 0,45), penne 0,99 (0,69), gouda tranches 3,99 (2,99),
+// mayonnaise 1,49 (1,15), crème 7 % 0,99 (0,75), liquide vaisselle 1,49 (1,09), skyr 2,69 (2,49).
+// Ses « packs » (prix valable 24 h) font encore ~10 % de moins. Corrigé par les commandes importées.
+export const CRAFTED_MARKUP = 1.34;
 export const CRAFTED_APP = 'https://apps.apple.com/be/app/crafted-food-delivery/id6756836362?l=fr-FR';
 
 // Retrait en magasin (« Collect ») : chaque magasin de ces enseignes peut servir

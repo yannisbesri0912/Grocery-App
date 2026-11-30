@@ -110,7 +110,7 @@ préférées, plats classiques / découverte, œufs, carte Delhaize Plus).
 
 - Nutri-Score absent pour Colruyt (pas publié) ; synchro du foyer entre téléphones (non fait).
 - Crafted (app de livraison des résidences étudiantes Upkot, où habite l'utilisateur) : option
-  « Crafted livre dans ma résidence » (Réglages). Revend des articles Colruyt ~36 % plus cher
+  « Crafted livre dans ma résidence » (Réglages). Revend des articles Colruyt ~34 % plus cher (médiane sur 20 articles)
   (`CRAFTED_MARKUP` dans `src/data.js`, mesuré sur une commande) ; plan « livraison » gratuite,
   écran de commande avec « Copier » par produit (pas de site ni de lien produit : app seulement,
   `CRAFTED_APP` = lien App Store). Fruits et légumes cherchés par leur nom français.
