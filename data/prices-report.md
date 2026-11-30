@@ -1,12 +1,13 @@
-# Prix réels — 2026-11-30 14:57 UTC
+# Prix réels — 2026-11-30 15:12 UTC
 
 - **colruyt** : 68 produits au 2026-11-30
 - **colruyt** : catalogue complet de 9695 articles
-- **delhaize** : échec (Delhaize : aucune donnée produit lisible (blocage ou page changée)) — prix précédents conservés
-- **aldi** : 56 produits au 2026-11-30
+- **delhaize** : 60 produits au 2026-11-30
+- **delhaize** : catalogue complet de 14711 articles
+- **aldi** : 55 produits au 2026-11-30
 - **aldi** : catalogue complet de 2417 articles
-- **promos** : 13 promotions utiles
-- **même produit** : 819 articles identiques Colruyt / Delhaize
+- **promos** : 12 promotions utiles
+- **même produit** : 838 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
 
@@ -14,15 +15,15 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 |---|---|---|---|---|
 | Bananes (1 kg) | 1.13 € — EVERYDAY bananes ±1kg | 1.29 € — DELHAIZE Bananes 1 kg | — | — |
 | Pommes Jonagold (1 kg) | 1.70 € — BONI pomme jonagold 6st | 1.39 € — DELHAIZE Pommes drôles, emballé 1,5 kg | — | — |
-| Oranges à jus (2 kg) | 2.66 € — EVERYDAY orange / à presser 4kg | 3.59 € — DELHAIZE Oranges, de table 2 kg | 2.49 € — Oranges 2 kg | — |
-| Citrons (500 g) | 0.99 € — BONI citrons 1kg | 1.05 € — DELHAIZE Citrons 1 kg | — | — |
+| Oranges à jus (2 kg) | 2.66 € — EVERYDAY orange / à presser 4kg | 3.49 € — DELHAIZE Oranges, de table 2 kg | 2.49 € — Oranges 2 kg | — |
+| Citrons (500 g) | 0.99 € — BONI citrons 1kg | 1.10 € — DELHAIZE Citrons 1 kg | — | — |
 | Tomates (1 kg) | 2.19 € — trostomaten | 5.78 € — DELHAIZE Tomates, san Marzano 500 gr | 3.19 € — Tomates bonbons 2 x 500 g | — |
 | Concombre | 0.89 € — Concombre | 0.99 € — DELHAIZE Concombre 1 pc | — | — |
 | Salade (laitue) | 0.99 € — Salade uit serre 1st | 1.09 € — DELHAIZE Laitue pommée, racines 1 pc | 1.09 € — Laitue iceberg pièce | — |
-| Carottes (1 kg) | 0.70 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | 3.32 € — Petits pois et carottes 3-pack 3 x 200 g | — |
+| Carottes (1 kg) | 0.70 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | — | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
-| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.74 € — DELHAIZE Pommes de terre, farineuses, primeur 2 kg | 3.00 € — Nicola-pommes de terre 5 kg | — |
+| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | 3.00 € — Nicola-pommes de terre 5 kg | — |
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | 1.99 € — Courgettes 1 kg | — |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.99 € — Brocoli 500 g | — |
@@ -31,9 +32,9 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Pain gris tranché (800 g) | 0.99 € — EVERYDAY pain gris coupé 800g | 1.85 € — DELHAIZE Pain de campagne, gris, pré-emballé 800 gr | 0.99 € — DÉLIPAIN Pain gris 800 g | — |
 | Baguette | 0.46 € — EVERYDAY 1/2 baguette blanc 4x150g | 0.46 € — DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr | 0.99 € — Baguette bûcheron 400 g | — |
 | Pistolets (6) | — | — | — | — |
-| Corn flakes (500 g) | 0.89 € — EVERYDAY Cornflakes 750g | 0.92 € — DELHAIZE Céréales, corn flakes 2 x 375 gr | — | — |
+| Corn flakes (500 g) | 0.89 € — EVERYDAY Cornflakes 750g | 0.89 € — DELHAIZE Céréales, corn flakes 2 x 375 gr | — | — |
 | Lait demi-écrémé (1 L) | 0.85 € — EVERYDAY lait demi-écrémé brique 1L | 1.05 € — LAITERIE DES ARDENNES Lait, demi-écrémé 6 x 1 l | 0.85 € — MILSANI Lait demi-écrémé 1 l | — |
-| Œufs plein air (12) | 3.98 € — BONI œufs plein air L 6st | 4.19 € — DELHAIZE oeufs au sol, mix calibre, 10pc 10 pc | 2.33 € — MAMIE POULE Œufs de poules élevées au sol 18 pcs | — |
+| Œufs plein air (12) | 3.98 € — BONI œufs plein air L 6st | 4.18 € — DELHAIZE oeufs, medium, plein air 6 pc | 2.33 € — MAMIE POULE Œufs de poules élevées au sol 18 pcs | — |
 | Beurre (250 g) | 1.68 € 🏷️ — Balade beurre non salé 60%vg 200g | 1.89 € — DELHAIZE Beurre de laiterie 250 gr | 1.89 € — MILSANI Beurre de laiterie 250 g | — |
 | Yaourts nature (8×125 g) | 1.19 € — EVERYDAY yaourt maigre 8x125g | 1.19 € — DELHAIZE Yaourt, maigre, nature 8 x 125 gr | 1.19 € — MILSANI Yaourt maigre 8 x 125 g | — |
 | Gouda tranché (300 g) | 2.40 € — EVERYDAY gouda jeune en tranches korst 500g | 1.91 € — DELHAIZE Fromage, gouda, jeune, tranches 500 gr | — | — |
@@ -51,14 +52,14 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Riz basmati (1 kg) | 1.79 € — BONI riz basmati 2kg | 1.84 € — DELHAIZE Riz, basmati 1 kg | 1.79 € — BON-RI Riz basmati 1 kg | — |
 | Farine (1 kg) | 0.35 € — EVERYDAY farine froment 1kg | 0.35 € — DELHAIZE Farine, de blé 1 kg | 0.39 € — ALBONA Farine de blé 1 kg | — |
 | Sucre (1 kg) | 0.69 € — EVERYDAY sucre cristallisé fin 1kg | — | 0.69 € — MOUNTAIN Sucre cristallisé 1 kg | — |
-| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | — |
+| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 8.78 € — BERTOLLI Margarine, cuire et rôtir, a l'huile d'olive 50 cl | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | — |
 | Sauce tomate / passata (700 g) | 0.83 € — EVERYDAY passata gezeefde tom. brique 500g | 1.49 € — DELHAIZE Passata 700 gr | 0.91 € — CUCINA Passata 500 g | — |
 | Café moulu (500 g) | 2.49 € — EVERYDAY café moulu Moka RFA 500g | 3.85 € — CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr | 3.89 € — Café moulu dessert 500 g | — |
 | Thé noir (20 sachets) | 0.50 € — BONI Earl Grey thé noir 25st | — | — | — |
-| Confiture de fraises (450 g) | 0.86 € — EVERYDAY confiture fraise 50% 700g | 1.09 € — DELHAIZE Confiture, fraises 450 gr | 0.87 € — GRANDESSA Confiture aux fraises 700 g | — |
+| Confiture de fraises (450 g) | 0.86 € — EVERYDAY confiture fraise 50% 700g | 0.94 € — DELHAIZE Confiture, fraises 450 gr | 0.87 € — GRANDESSA Confiture aux fraises 700 g | — |
 | Chocolat noir (200 g) | 1.32 € — BONI Choconimo chocolat noir 225g | 1.65 € — DELHAIZE Chocolat, noir 200 gr | 1.65 € — CHOCEUR Chocolat fondant 2 x 200 g | — |
 | Pois chiches (400 g) | 0.85 € — BONI PLAN'T pois chiches 200g | 1.19 € — LUENGO Pois chiches, cuit 570 gr | 1.19 € — TAGINE Pois chiches cuits 400 g | — |
-| Mayonnaise (500 ml) | 1.15 € — EVERYDAY mayonnaise avec œufs 500ml | 1.82 € — DELHAIZE Mayonnaise, oeufs 30 cl | 1.15 € — REGALO Mayonnaise aux œufs 500 ml | — |
+| Mayonnaise (500 ml) | 1.15 € — EVERYDAY mayonnaise avec œufs 500ml | 1.65 € — DELHAIZE Mayonnaise, oeufs 30 cl | 1.15 € — REGALO Mayonnaise aux œufs 500 ml | — |
 | Nutella (750 g) | 3.66 € — NUTELLA pâte à tartiner choco 1kg | 3.86 € — NUTELLA Pâte à tartiner, choco-noisettes 1 kg | 3.66 € — NUTELLA Pâte à tartiner aux noisettes 1 kg | — |
 | Biscuits (Lu / Délacre) | — | — | — | — |
 | Épices / sel / poivre | — | — | — | — |
@@ -69,7 +70,7 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € 🏷️ — Coca-Cola Cola / Regular / PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
+| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
 | Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
@@ -83,6 +84,6 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Liquide vaisselle (500 ml) | 0.43 € — ACTAE liquide vaisselle citron 1L | 0.89 € — DELHAIZE Liquide vaisselle, original 50 cl | 0.43 € — POWER FORCE Liquide vaisselle, 1L 1 l | — |
 | Tablettes lave-vaisselle (40) | 7.87 € 🏷️ — Dreft vaatwas tabs plat.citroen 39st | 2.39 € — DELHAIZE Tablettes Lave-Vaisselle, all-in-One 50 pc | 2.45 € — POWER FORCE Tablettes tout-en-un pour lave-vaisselle, 70 pcs 70 cycles | — |
 | Sacs poubelle blancs (20) | — | — | — | — |
-| Éponges (3) | 0.15 € — EVERYDAY éponges à récurer 10st | 3.44 € — VILEDA Eponges à récurer, slalom Universal, 3+1 4 pc | 0.24 € — POWER FORCE Éponges à récurer, 10 pcs le lot | — |
+| Éponges (3) | 0.15 € — EVERYDAY éponges à récurer 10st | 0.18 € — DELHAIZE Eponges à récrurer 10 pc | 0.24 € — POWER FORCE Éponges à récurer, 10 pcs le lot | — |
 | Croquettes chat adulte (2 kg) | 7.12 € — WHISKAS Dry thon +1jaar 1,9kg | 7.36 € — WHISKAS Aliment chat, croquettes, boeuf 1,9 kg | 2.59 € — CACHET Croquettes pour chat, 2 kg | — |
 | Litière (10 L) | 1.99 € — EVERYDAY litière pour chat ±7L | 2.65 € — DELHAIZE Litière, non-Agglomérante 6 l | 4.49 € — CACHET Litière pour chats hygiène, 10 l | — |
