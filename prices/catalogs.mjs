@@ -82,6 +82,7 @@ export async function fetchDelhaizeCatalog({ log = console.log, maxPages = 400 }
     let catUrl = null;
     let searchUrl = null;
     const codes = new Set(Object.keys(DELHAIZE_CATS));
+    // Depuis nov. 2026, l'API refuse (400) une requête sans l'en-tête X-Apollo-Operation-Name.
     page.on('request', (r) => {
       if (/operationName=GetCategoryProductSearch/.test(r.url())) catUrl ??= r.url();
       if (/operationName=GetProductSearch/.test(r.url())) searchUrl ??= r.url();
@@ -110,7 +111,7 @@ export async function fetchDelhaizeCatalog({ log = console.log, maxPages = 400 }
     const call = (vars) => page.evaluate(async ([url, v]) => {
       const x = new URL(url, location.origin);
       x.searchParams.set('variables', JSON.stringify({ ...JSON.parse(x.searchParams.get('variables')), ...v }));
-      const res = await fetch(x, { headers: { 'content-type': 'application/json', 'apollo-require-preflight': 'true' } });
+      const res = await fetch(x, { headers: { 'content-type': 'application/json', 'apollo-require-preflight': 'true', 'x-apollo-operation-name': x.searchParams.get('operationName') } });
       if (!res.ok) return { error: res.status };
       const j = await res.json();
       const ps = j.data?.categoryProductSearch;
@@ -142,7 +143,7 @@ export async function fetchDelhaizeCatalog({ log = console.log, maxPages = 400 }
         const r = await page.evaluate(async ([url, v]) => {
           const x = new URL(url, location.origin);
           x.searchParams.set('variables', JSON.stringify({ ...JSON.parse(x.searchParams.get('variables')), ...v }));
-          const res = await fetch(x, { headers: { 'content-type': 'application/json', 'apollo-require-preflight': 'true' } });
+          const res = await fetch(x, { headers: { 'content-type': 'application/json', 'apollo-require-preflight': 'true', 'x-apollo-operation-name': x.searchParams.get('operationName') } });
           return res.ok ? (await res.json()).data?.productSearch?.products ?? [] : [];
         }, [searchUrl, { [textKey ?? 'searchQuery']: q, pageNumber: 0, pageSize: 50, lang: 'fr' }]).catch(() => []);
         for (const p of r) { const row = delhaizeRowSeen(p); if (row && !rows.has(row.id)) rows.set(row.id, row); }
