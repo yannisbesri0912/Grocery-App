@@ -1,4 +1,4 @@
-{"chain":"aldi","date":"2026-12-07","rows":[
+{"chain":"aldi","date":"2026-12-08","rows":[
 ["9880","SUNSNACKS Chips bolognese ou barbecue","250 g",1.19,4.76,"kg",4,0,0,"","/fr/produits/chips-bolognese-ou-barbecue-9880.html","",0],
 ["9870","SUNSNACKS Pop-corn","200 g",1.45,7.25,"kg",4,0,0,"","/fr/produits/pop-corn-9870.html","",0],
 ["9866","SUNSNACKS Multipack de chips, 15 pcs","15 x 25 g",3.59,9.57,"kg",4,0,0,"","/fr/produits/multipack-de-chips-15-pcs-9866.html","",0],
@@ -339,7 +339,7 @@
 ["6267","BISCOTTO Choco sticks","90 g",1.49,16.56,"kg",4,0,0,"","/fr/produits/choco-sticks-6267.html","",0],
 ["6255","Brocoli","500 g",0.99,1.98,"kg",0,0,0,"","/fr/produits/brocoli-6255.html","",0],
 ["6219","Choux de Bruxelles","2 x 750 g",1.99,1.33,"kg",0,0,0,"","/fr/produits/choux-de-bruxelles-6219.html","",0],
-["6211","Concombre","2 x 1 pce, pièce",1.33,0.67,"pc",0,0,0,"","/fr/produits/concombre-6211.html","",0],
+["6211","Concombre","pièce",0.79,0,"",0,0,0,"","/fr/produits/concombre-6211.html","",0],
 ["6210","Citrons","2 x 500 g",2.08,2.08,"kg",0,0,0,"","/fr/produits/citrons-6210.html","",0],
 ["6193","Pain blanc suédois","800 g",2.29,2.86,"kg",1,0,0,"","/fr/produits/pain-blanc-suedois-6193.html","",0],
 ["6184","BREF Blocs pour W.-C., 2 pcs","le paquet",4.29,0,"",8,0,0,"","/fr/produits/blocs-pour-w-c-2-pcs-6184.html","",0],
@@ -1177,7 +1177,7 @@
 ["3000047","MAREDSOUS Fromage fondu","200 g",3.39,16.95,"kg",2,0,0,"","/fr/produits/fromage-fondu-3000047.html","",0],
 ["2837","DÉLIFIN Salami au poivre","150 g",2.29,15.27,"kg",3,0,0,"","/fr/produits/salami-au-poivre-2837.html","",0],
 ["2829","GOURMET FINEST CUISINE Minihamburgers, 8 pcs","8 x 20 g",4.99,31.19,"kg",4,0,0,"","/fr/produits/minihamburgers-8-pcs-2829.html","",0],
-["2822","GOURMET FINEST CUISINE Miniroulés au fromage, 4 pcs","4 x 80 g",5.99,18.72,"kg",4,0,0,"","/fr/produits/miniroules-au-fromage-4-pcs-2822.html","",0],
+["2822","GOURMET FINEST CUISINE Miniroulés feuilletés, 4 pcs","4 x 80 g",5.99,18.72,"kg",4,0,0,"","/fr/produits/miniroules-feuilletes-4-pcs-2822.html","",0],
 ["2707","MILSANI Fromage à tartiner allégé","200 g",1.49,7.45,"kg",2,0,0,"","/fr/produits/fromage-a-tartiner-allege-2707.html","",0],
 ["2696","DÉLIFIN Jambon cru","80 g",1.69,21.13,"kg",3,0,0,"","/fr/produits/jambon-cru-2696.html","",0],
 ["2590","BELIGE Brique","200 g",2.49,12.45,"kg",2,0,0,"","/fr/produits/brique-2590.html","",0],
@@ -1211,7 +1211,7 @@
 ["1308","PANDA Ministicks","100 g",2.25,22.5,"kg",4,0,0,"","/fr/produits/ministicks-1308.html","",0],
 ["1302","PANDA Saucisson apéritif","200 g",2.79,13.95,"kg",4,0,0,"","/fr/produits/saucisson-aperitif-1302.html","",0],
 ["0959","CUCINA Salami façon italienne","100 g",1.89,18.9,"kg",3,0,0,"","/fr/produits/salami-facon-italienne-0959.html","",0],
-["0866","DAYLICIOUS Minipains-saucisse, 12 pcs","12 x 25 g",3.49,11.63,"kg",4,0,0,"","/fr/produits/minipains-saucisse-12-pcs-0866.html","",0],
+["0866","GOURMET FINEST CUISINE Minipains-saucisse, 12 pcs","12 x 25 g",3.49,11.63,"kg",4,0,0,"","/fr/produits/minipains-saucisse-12-pcs-0866.html","",0],
 ["0800","DÉLIFIN Saucisson de Paris","150 g",2.99,19.93,"kg",3,0,0,"","/fr/produits/saucisson-de-paris-0800.html","",0],
 ["0770","DAYLICIOUS Salade de poulet nature ou salade de poulet andalouse","200 g",1.69,8.45,"kg",3,0,0,"","/fr/produits/salade-de-poulet-nature-ou-salade-de-poulet-andalouse-0770.html","",0],
 ["0760","DELICATO Salade de poulet curry ou salade de poulet hawaï","200 g",1.05,5.25,"kg",3,0,0,"","/fr/produits/salade-de-poulet-curry-ou-salade-de-poulet-hawai-0760.html","",0],
