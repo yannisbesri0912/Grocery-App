@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:55:39.348Z",
+ "updatedAt": "2026-12-12T07:50:07.817Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -28,19 +28,6 @@
  },
  "items": {
   "bananes": {
-   "colruyt": {
-    "price": 1.13,
-    "article": "EVERYDAY bananes ±1kg",
-    "pack": 1.13,
-    "unitPrice": 1.13,
-    "unit": "kg",
-    "walk": 10485,
-    "ref": {
-     "id": "2205",
-     "art": "29015",
-     "tech": "29015"
-    }
-   },
    "delhaize": {
     "price": 1.29,
     "article": "DELHAIZE Bananes 1 kg",
@@ -100,22 +87,22 @@
     "promo": "percentage",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 1.13,
+    "article": "EVERYDAY bananes ±1kg",
+    "pack": 1.13,
+    "unitPrice": 1.13,
+    "unit": "kg",
+    "walk": 10485,
+    "ref": {
+     "id": "2205",
+     "art": "29015",
+     "tech": "29015"
+    }
    }
   },
   "pommes": {
-   "colruyt": {
-    "price": 1.7,
-    "article": "BONI pomme jonagold 6st",
-    "pack": 1.7,
-    "unitPrice": 1.7,
-    "unit": "kg",
-    "walk": 13160,
-    "ref": {
-     "id": "1260662",
-     "art": "8099",
-     "tech": "4882676"
-    }
-   },
    "delhaize": {
     "price": 1.46,
     "article": "DELHAIZE Pommes drôles, emballé 1,5 kg",
@@ -192,9 +179,55 @@
     "promo": "promo",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 1.7,
+    "article": "BONI pomme jonagold 6st",
+    "pack": 1.7,
+    "unitPrice": 1.7,
+    "unit": "kg",
+    "walk": 13160,
+    "ref": {
+     "id": "1260662",
+     "art": "8099",
+     "tech": "4882676"
+    }
    }
   },
   "oranges": {
+   "delhaize": {
+    "price": 3.49,
+    "article": "DELHAIZE Oranges, de table 2 kg",
+    "pack": 3.49,
+    "unitPrice": 1.745,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Oranges-classiques/Oranges-de-table/p/F2023020900116140000",
+    "alts": [
+     {
+      "price": 6.58,
+      "pack": 3.29,
+      "article": "DELHAIZE Oranges de table, 4 pièces 1 kg",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Oranges-classiques/Oranges-de-table-4-pieces/p/F2018110500026520000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1003,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
+      }
+     }
+    ]
+   },
+   "aldi": {
+    "price": 2.49,
+    "article": "Oranges 2 kg",
+    "pack": 2.49,
+    "unitPrice": 1.245,
+    "unit": "kg",
+    "url": "https://www.aldi.be/fr/produits/oranges-6109.html"
+   },
    "colruyt": {
     "price": 2.66,
     "article": "EVERYDAY orange | à presser 4kg",
@@ -229,76 +262,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 3.49,
-    "article": "DELHAIZE Oranges, de table 2 kg",
-    "pack": 3.49,
-    "unitPrice": 1.745,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Oranges-classiques/Oranges-de-table/p/F2023020900116140000",
-    "alts": [
-     {
-      "price": 6.58,
-      "pack": 3.29,
-      "article": "DELHAIZE Oranges de table, 4 pièces 1 kg",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Agrumes/Oranges-classiques/Oranges-de-table-4-pieces/p/F2018110500026520000",
-      "deal": {
-       "k": "g",
-       "q": 1,
-       "d": 0.1003,
-       "m": 1,
-       "r": 0,
-       "end": null,
-       "txt": "10 % carte Plus"
-      }
-     }
-    ]
-   },
-   "aldi": {
-    "price": 2.49,
-    "article": "Oranges 2 kg",
-    "pack": 2.49,
-    "unitPrice": 1.245,
-    "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/oranges-6109.html"
    }
   },
   "citrons": {
-   "colruyt": {
-    "price": 0.99,
-    "article": "BONI citrons 1kg",
-    "pack": 1.98,
-    "unitPrice": 1.98,
-    "unit": "kg",
-    "walk": 13110,
-    "ref": {
-     "id": "1255529",
-     "art": "38925",
-     "tech": "4875101"
-    },
-    "alts": [
-     {
-      "price": 1.89,
-      "pack": 1.89,
-      "article": "BONI BIO citrons 500g",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.0423,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "1,81 € pièce dès 3"
-      },
-      "ref": {
-       "id": "42016",
-       "art": "28484",
-       "tech": "2515747"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.1,
     "article": "DELHAIZE Citrons 1 kg",
@@ -355,22 +321,43 @@
     "unitPrice": 2.08,
     "unit": "kg",
     "url": "https://www.aldi.be/fr/produits/citrons-6210.html"
+   },
+   "colruyt": {
+    "price": 0.99,
+    "article": "BONI citrons 1kg",
+    "pack": 1.98,
+    "unitPrice": 1.98,
+    "unit": "kg",
+    "walk": 13110,
+    "ref": {
+     "id": "1255529",
+     "art": "38925",
+     "tech": "4875101"
+    },
+    "alts": [
+     {
+      "price": 1.89,
+      "pack": 1.89,
+      "article": "BONI BIO citrons 500g",
+      "deal": {
+       "k": "f",
+       "q": 3,
+       "d": 0.0423,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "1,81 € pièce dès 3"
+      },
+      "ref": {
+       "id": "42016",
+       "art": "28484",
+       "tech": "2515747"
+      }
+     }
+    ]
    }
   },
   "tomates": {
-   "colruyt": {
-    "price": 2.19,
-    "article": "trostomaten",
-    "pack": 2.19,
-    "unitPrice": 2.19,
-    "unit": "kg",
-    "walk": 12939,
-    "ref": {
-     "id": "3989",
-     "art": "29809",
-     "tech": "1106651"
-    }
-   },
    "delhaize": {
     "price": 5.78,
     "article": "DELHAIZE Tomates, san Marzano 500 gr",
@@ -412,22 +399,22 @@
     "unitPrice": 3.19,
     "unit": "kg",
     "url": "https://www.aldi.be/fr/produits/tomates-bonbons-6617.html"
+   },
+   "colruyt": {
+    "price": 2.19,
+    "article": "trostomaten",
+    "pack": 2.19,
+    "unitPrice": 2.19,
+    "unit": "kg",
+    "walk": 12939,
+    "ref": {
+     "id": "3989",
+     "art": "29809",
+     "tech": "1106651"
+    }
    }
   },
   "concombre": {
-   "colruyt": {
-    "price": 0.89,
-    "article": "Concombre",
-    "pack": 0.89,
-    "unitPrice": 0.89,
-    "unit": "pc",
-    "walk": 12915,
-    "ref": {
-     "id": "1038",
-     "art": "29750",
-     "tech": "29750"
-    }
-   },
    "delhaize": {
     "price": 0.99,
     "article": "DELHAIZE Concombre 1 pc",
@@ -452,22 +439,22 @@
     "unitPrice": 0.79,
     "unit": "pc",
     "url": "https://www.aldi.be/fr/produits/concombre-6211.html"
+   },
+   "colruyt": {
+    "price": 0.89,
+    "article": "Concombre",
+    "pack": 0.89,
+    "unitPrice": 0.89,
+    "unit": "pc",
+    "walk": 12915,
+    "ref": {
+     "id": "1038",
+     "art": "29750",
+     "tech": "29750"
+    }
    }
   },
   "salade": {
-   "colruyt": {
-    "price": 0.99,
-    "article": "Salade uit serre 1st",
-    "pack": 0.99,
-    "unitPrice": 0.99,
-    "unit": "pc",
-    "walk": 13056,
-    "ref": {
-     "id": "1007",
-     "art": "29645",
-     "tech": "29645"
-    }
-   },
    "delhaize": {
     "price": 1.09,
     "article": "DELHAIZE Laitue pommée, racines 1 pc",
@@ -484,9 +471,53 @@
      "end": null,
      "txt": "10 % carte Plus"
     }
+   },
+   "colruyt": {
+    "price": 0.99,
+    "article": "Salade uit serre 1st",
+    "pack": 0.99,
+    "unitPrice": 0.99,
+    "unit": "pc",
+    "walk": 13056,
+    "ref": {
+     "id": "1007",
+     "art": "29645",
+     "tech": "29645"
+    }
    }
   },
   "carottes": {
+   "delhaize": {
+    "price": 1.49,
+    "article": "DELHAIZE Carottes 1 kg",
+    "pack": 1.49,
+    "unitPrice": 1.49,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes/p/F2013100800315600000",
+    "alts": [
+     {
+      "price": 2.98,
+      "pack": 1.49,
+      "article": "DELHAIZE Carottes, fines 500 gr",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Fines/p/F2013111900302710000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1007,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
+      }
+     },
+     {
+      "price": 4.98,
+      "pack": 2.99,
+      "article": "DELHAIZE Carottes, colorées 600 gr",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Colorees/p/F2023082800125380000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 0.72,
     "article": "EVERYDAY carottes 2kg",
@@ -568,24 +599,35 @@
       }
      }
     ]
-   },
+   }
+  },
+  "oignons": {
    "delhaize": {
-    "price": 1.49,
-    "article": "DELHAIZE Carottes 1 kg",
-    "pack": 1.49,
-    "unitPrice": 1.49,
+    "price": 1,
+    "article": "DELHAIZE Oignons, jaunes, filet 2 kg",
+    "pack": 1.99,
+    "unitPrice": 0.995,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes/p/F2013100800315600000",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Filet/p/F2022102600109140000",
+    "deal": {
+     "k": "g",
+     "q": 1,
+     "d": 0.1005,
+     "m": 1,
+     "r": 0,
+     "end": null,
+     "txt": "10 % carte Plus"
+    },
     "alts": [
      {
-      "price": 2.98,
-      "pack": 1.49,
-      "article": "DELHAIZE Carottes, fines 500 gr",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Fines/p/F2013111900302710000",
+      "price": 2.49,
+      "pack": 2.49,
+      "article": "DELHAIZE Oignons, jaunes, emballés, bio 1 kg",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Emballes-Bio/p/F1990053100395800000",
       "deal": {
        "k": "g",
        "q": 1,
-       "d": 0.1007,
+       "d": 0.1004,
        "m": 1,
        "r": 0,
        "end": null,
@@ -593,15 +635,28 @@
       }
      },
      {
-      "price": 4.98,
-      "pack": 2.99,
-      "article": "DELHAIZE Carottes, colorées 600 gr",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Colorees/p/F2023082800125380000"
+      "price": 3.98,
+      "pack": 1.99,
+      "article": "DELHAIZE Oignons, jaunes, filet 500 gr",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Filet/p/F2015052600318400000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1005,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
+      }
+     },
+     {
+      "price": 5.32,
+      "pack": 3.99,
+      "article": "DELHAIZE Oignons, doux, emballés 750 gr",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Doux-Emballes/p/F2015060500315060000"
      }
     ]
-   }
-  },
-  "oignons": {
+   },
    "colruyt": {
     "price": 0.9,
     "article": "EVERYDAY oignons 2kg",
@@ -664,89 +719,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 1,
-    "article": "DELHAIZE Oignons, jaunes, filet 2 kg",
-    "pack": 1.99,
-    "unitPrice": 0.995,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Filet/p/F2022102600109140000",
-    "deal": {
-     "k": "g",
-     "q": 1,
-     "d": 0.1005,
-     "m": 1,
-     "r": 0,
-     "end": null,
-     "txt": "10 % carte Plus"
-    },
-    "alts": [
-     {
-      "price": 2.49,
-      "pack": 2.49,
-      "article": "DELHAIZE Oignons, jaunes, emballés, bio 1 kg",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Emballes-Bio/p/F1990053100395800000",
-      "deal": {
-       "k": "g",
-       "q": 1,
-       "d": 0.1004,
-       "m": 1,
-       "r": 0,
-       "end": null,
-       "txt": "10 % carte Plus"
-      }
-     },
-     {
-      "price": 3.98,
-      "pack": 1.99,
-      "article": "DELHAIZE Oignons, jaunes, filet 500 gr",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Jaunes-Filet/p/F2015052600318400000",
-      "deal": {
-       "k": "g",
-       "q": 1,
-       "d": 0.1005,
-       "m": 1,
-       "r": 0,
-       "end": null,
-       "txt": "10 % carte Plus"
-      }
-     },
-     {
-      "price": 5.32,
-      "pack": 3.99,
-      "article": "DELHAIZE Oignons, doux, emballés 750 gr",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Ail-et-oignon/Oignons/Oignons-Doux-Emballes/p/F2015060500315060000"
-     }
-    ]
    }
   },
   "ail": {
-   "colruyt": {
-    "price": 1.34,
-    "article": "EVERYDAY ail 250g",
-    "pack": 1.34,
-    "unitPrice": 5.36,
-    "unit": "kg",
-    "walk": 12765,
-    "ref": {
-     "id": "2267",
-     "art": "28105",
-     "tech": "28105"
-    },
-    "alts": [
-     {
-      "price": 6.47,
-      "pack": 2.69,
-      "article": "KNORR Keteltje ail grillé 104g",
-      "ref": {
-       "id": "1341115",
-       "art": "23063",
-       "tech": "4978568"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.49,
     "article": "DELHAIZE Ail, filet 250 gr",
@@ -807,9 +782,87 @@
       "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Salami/Salami-de-porc/Saucisson-d-Ardenne-A-l-ail-Tranches/p/F2018011800011470000"
      }
     ]
+   },
+   "colruyt": {
+    "price": 1.34,
+    "article": "EVERYDAY ail 250g",
+    "pack": 1.34,
+    "unitPrice": 5.36,
+    "unit": "kg",
+    "walk": 12765,
+    "ref": {
+     "id": "2267",
+     "art": "28105",
+     "tech": "28105"
+    },
+    "alts": [
+     {
+      "price": 6.47,
+      "pack": 2.69,
+      "article": "KNORR Keteltje ail grillé 104g",
+      "ref": {
+       "id": "1341115",
+       "art": "23063",
+       "tech": "4978568"
+      }
+     }
+    ]
    }
   },
   "pdt": {
+   "delhaize": {
+    "price": 3.75,
+    "article": "Delhaize pommes de terre | Om te bakken 1 kg",
+    "pack": 1.5,
+    "unitPrice": 1.5,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/nl/shop/Verse-groenten-en-fruit/Verse-groenten/Aardappelen/Vastkokende-aardappelen/Aardappelen-Om-te-bakken/p/F2025122400243310000",
+    "promo": "one_plus_one",
+    "until": "2026-12-16",
+    "regular": {
+     "price": 4.99,
+     "article": "DELHAIZE Pommes de terre, farineuses, primeur 2 kg",
+     "pack": 3.99,
+     "unitPrice": 1.995,
+     "unit": "kg",
+     "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-farineuses/Pommes-de-terre-Farineuses-Primeur/p/F1986053100381300000",
+     "alts": [
+      {
+       "price": 7.48,
+       "pack": 2.99,
+       "article": "DELHAIZE Pommes de terre grenailles 1 kg",
+       "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Autres-pommes-de-terres/Pommes-de-terre-grenailles/p/F2009111900378420000",
+       "deal": {
+        "k": "g",
+        "q": 2,
+        "d": 0.5,
+        "m": 1,
+        "r": 1,
+        "end": "2026-12-16",
+        "txt": "1+1 gratis"
+       }
+      }
+     ]
+    }
+   },
+   "aldi": {
+    "price": 3,
+    "article": "Nicola-pommes de terre 5 kg",
+    "pack": 5.99,
+    "unitPrice": 1.198,
+    "unit": "kg"
+   },
+   "lidl": {
+    "price": 4.15,
+    "article": "Pommes de terre Princesse Amandine 1,5 kg",
+    "pack": 2.49,
+    "unitPrice": 1.66,
+    "unit": "kg",
+    "url": "https://www.lidl.be/p/nl-BE/aardappelen-princesse-amandine/p10033866",
+    "promo": "percentage",
+    "until": "2026-12-12",
+    "promoOnly": true
+   },
    "colruyt": {
     "price": 2.38,
     "article": "Pommes de terre matig vastkokend",
@@ -900,62 +953,20 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 3.75,
-    "article": "Delhaize pommes de terre | Om te bakken 1 kg",
-    "pack": 1.5,
-    "unitPrice": 1.5,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/nl/shop/Verse-groenten-en-fruit/Verse-groenten/Aardappelen/Vastkokende-aardappelen/Aardappelen-Om-te-bakken/p/F2025122400243310000",
-    "promo": "one_plus_one",
-    "until": "2026-12-16",
-    "regular": {
-     "price": 4.99,
-     "article": "DELHAIZE Pommes de terre, farineuses, primeur 2 kg",
-     "pack": 3.99,
-     "unitPrice": 1.995,
-     "unit": "kg",
-     "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-farineuses/Pommes-de-terre-Farineuses-Primeur/p/F1986053100381300000",
-     "alts": [
-      {
-       "price": 7.48,
-       "pack": 2.99,
-       "article": "DELHAIZE Pommes de terre grenailles 1 kg",
-       "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Autres-pommes-de-terres/Pommes-de-terre-grenailles/p/F2009111900378420000",
-       "deal": {
-        "k": "g",
-        "q": 2,
-        "d": 0.5,
-        "m": 1,
-        "r": 1,
-        "end": "2026-12-16",
-        "txt": "1+1 gratis"
-       }
-      }
-     ]
-    }
-   },
-   "aldi": {
-    "price": 3,
-    "article": "Nicola-pommes de terre 5 kg",
-    "pack": 5.99,
-    "unitPrice": 1.198,
-    "unit": "kg"
-   },
-   "lidl": {
-    "price": 4.15,
-    "article": "Pommes de terre Princesse Amandine 1,5 kg",
-    "pack": 2.49,
-    "unitPrice": 1.66,
-    "unit": "kg",
-    "url": "https://www.lidl.be/p/nl-BE/aardappelen-princesse-amandine/p10033866",
-    "promo": "percentage",
-    "until": "2026-12-12",
-    "promoOnly": true
    }
   },
   "courgettes": {
+   "aldi": {
+    "price": 1.61,
+    "article": "Courgettes per kg",
+    "pack": 1.61,
+    "unitPrice": 1.61,
+    "unit": "kg",
+    "url": "https://www.aldi.be/product/courgettes-9182.html",
+    "promo": "percentage",
+    "until": "2026-12-12",
+    "promoOnly": true
+   },
    "colruyt": {
     "price": 3.98,
     "article": "BONI BIO courgette",
@@ -968,84 +979,9 @@
      "art": "32701",
      "tech": "3696524"
     }
-   },
-   "aldi": {
-    "price": 1.61,
-    "article": "Courgettes per kg",
-    "pack": 1.61,
-    "unitPrice": 1.61,
-    "unit": "kg",
-    "url": "https://www.aldi.be/product/courgettes-9182.html",
-    "promo": "percentage",
-    "until": "2026-12-12",
-    "promoOnly": true
    }
   },
   "poivrons": {
-   "colruyt": {
-    "price": 1.62,
-    "article": "Poivron rouge",
-    "pack": 3.23,
-    "unitPrice": 3.23,
-    "unit": "kg",
-    "walk": 12951,
-    "ref": {
-     "id": "955",
-     "art": "29522",
-     "tech": "29522"
-    },
-    "alts": [
-     {
-      "price": 2.99,
-      "pack": 2.99,
-      "article": "BONI taboulé poivron-tomate 500g",
-      "ref": {
-       "id": "88123",
-       "art": "1004",
-       "tech": "2975249"
-      }
-     },
-     {
-      "price": 3.77,
-      "pack": 2.49,
-      "article": "BONI focaccia poivron/olijf 2x165g",
-      "ref": {
-       "id": "777759",
-       "art": "20820",
-       "tech": "4570670"
-      }
-     },
-     {
-      "price": 7.3,
-      "pack": 2.92,
-      "article": "CRROXX crispy balls poivron 200g",
-      "deal": {
-       "k": "f",
-       "q": 2,
-       "d": 0.4897,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "1,49 € pièce dès 2"
-      },
-      "ref": {
-       "id": "659186",
-       "art": "24066",
-       "tech": "4362525"
-      }
-     },
-     {
-      "price": 7.35,
-      "pack": 8.09,
-      "article": "BONI épices poivron 550g",
-      "ref": {
-       "id": "25120",
-       "art": "14956",
-       "tech": "2176778"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 2.79,
     "article": "DELHAIZE Poivrons, mix 500 gr",
@@ -1110,9 +1046,81 @@
       "url": "https://www.aldi.be/fr/produits/saucisson-de-volaille-en-tranches-au-poivron-3005167.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 1.62,
+    "article": "Poivron rouge",
+    "pack": 3.23,
+    "unitPrice": 3.23,
+    "unit": "kg",
+    "walk": 12951,
+    "ref": {
+     "id": "955",
+     "art": "29522",
+     "tech": "29522"
+    },
+    "alts": [
+     {
+      "price": 2.99,
+      "pack": 2.99,
+      "article": "BONI taboulé poivron-tomate 500g",
+      "ref": {
+       "id": "88123",
+       "art": "1004",
+       "tech": "2975249"
+      }
+     },
+     {
+      "price": 3.77,
+      "pack": 2.49,
+      "article": "BONI focaccia poivron/olijf 2x165g",
+      "ref": {
+       "id": "777759",
+       "art": "20820",
+       "tech": "4570670"
+      }
+     },
+     {
+      "price": 7.3,
+      "pack": 2.92,
+      "article": "CRROXX crispy balls poivron 200g",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.4897,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "1,49 € pièce dès 2"
+      },
+      "ref": {
+       "id": "659186",
+       "art": "24066",
+       "tech": "4362525"
+      }
+     },
+     {
+      "price": 7.35,
+      "pack": 8.09,
+      "article": "BONI épices poivron 550g",
+      "ref": {
+       "id": "25120",
+       "art": "14956",
+       "tech": "2176778"
+      }
+     }
+    ]
    }
   },
   "brocoli": {
+   "aldi": {
+    "price": 0.99,
+    "article": "Brocoli 500 g",
+    "pack": 0.99,
+    "unitPrice": 1.98,
+    "unit": "kg",
+    "url": "https://www.aldi.be/fr/produits/brocoli-6255.html"
+   },
    "colruyt": {
     "price": 1.29,
     "article": "Brocoli 1st 500g",
@@ -1134,70 +1142,9 @@
      "art": "29688",
      "tech": "29688"
     }
-   },
-   "aldi": {
-    "price": 0.99,
-    "article": "Brocoli 500 g",
-    "pack": 0.99,
-    "unitPrice": 1.98,
-    "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/brocoli-6255.html"
    }
   },
   "champignons": {
-   "colruyt": {
-    "price": 1.68,
-    "article": "EVERYDAY champignons middelgroot 500g",
-    "pack": 1.68,
-    "unitPrice": 3.36,
-    "unit": "kg",
-    "deal": {
-     "k": "f",
-     "q": 2,
-     "d": 0.1607,
-     "m": 0,
-     "r": 0,
-     "end": null,
-     "txt": "1,41 € pièce dès 2"
-    },
-    "walk": 13000,
-    "ref": {
-     "id": "1026",
-     "art": "29705",
-     "tech": "29705"
-    },
-    "alts": [
-     {
-      "price": 2.5,
-      "pack": 1.25,
-      "article": "EVERYDAY champignons fin 250g",
-      "ref": {
-       "id": "1028",
-       "art": "29708",
-       "tech": "29708"
-      }
-     },
-     {
-      "price": 3.82,
-      "pack": 2.29,
-      "article": "BONI champignons blanc coupé 300g",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.0786,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "2,11 € pièce dès 3"
-      },
-      "ref": {
-       "id": "82739",
-       "art": "17518",
-       "tech": "2929639"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.89,
     "article": "DELHAIZE Champignons blancs, belges 500 gr",
@@ -1260,34 +1207,62 @@
      }
     ],
     "promoOnly": true
-   }
-  },
-  "avocats": {
+   },
    "colruyt": {
-    "price": 0.98,
-    "article": "BONI hass avocat 5st",
-    "pack": 2.45,
-    "unitPrice": 0.49,
-    "unit": "pc",
-    "walk": 13119,
+    "price": 1.68,
+    "article": "EVERYDAY champignons middelgroot 500g",
+    "pack": 1.68,
+    "unitPrice": 3.36,
+    "unit": "kg",
+    "deal": {
+     "k": "f",
+     "q": 2,
+     "d": 0.1607,
+     "m": 0,
+     "r": 0,
+     "end": null,
+     "txt": "1,41 € pièce dès 2"
+    },
+    "walk": 13000,
     "ref": {
-     "id": "284439",
-     "art": "16468",
-     "tech": "3658322"
+     "id": "1026",
+     "art": "29705",
+     "tech": "29705"
     },
     "alts": [
      {
-      "price": 8,
-      "pack": 4,
-      "article": "BIOVÈNE reinigingsbalsem avocat 100ml",
+      "price": 2.5,
+      "pack": 1.25,
+      "article": "EVERYDAY champignons fin 250g",
       "ref": {
-       "id": "1332488",
-       "art": "411547",
-       "tech": "4968302"
+       "id": "1028",
+       "art": "29708",
+       "tech": "29708"
+      }
+     },
+     {
+      "price": 3.82,
+      "pack": 2.29,
+      "article": "BONI champignons blanc coupé 300g",
+      "deal": {
+       "k": "f",
+       "q": 3,
+       "d": 0.0786,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "2,11 € pièce dès 3"
+      },
+      "ref": {
+       "id": "82739",
+       "art": "17518",
+       "tech": "2929639"
       }
      }
     ]
-   },
+   }
+  },
+  "avocats": {
    "aldi": {
     "price": 1.4,
     "article": "Avocats, 3 pcs 2 x 3 pcs",
@@ -1313,22 +1288,34 @@
     "promo": "promo",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 0.98,
+    "article": "BONI hass avocat 5st",
+    "pack": 2.45,
+    "unitPrice": 0.49,
+    "unit": "pc",
+    "walk": 13119,
+    "ref": {
+     "id": "284439",
+     "art": "16468",
+     "tech": "3658322"
+    },
+    "alts": [
+     {
+      "price": 8,
+      "pack": 4,
+      "article": "BIOVÈNE reinigingsbalsem avocat 100ml",
+      "ref": {
+       "id": "1332488",
+       "art": "411547",
+       "tech": "4968302"
+      }
+     }
+    ]
    }
   },
   "pain": {
-   "colruyt": {
-    "price": 0.99,
-    "article": "EVERYDAY pain gris coupé 800g",
-    "pack": 0.99,
-    "unitPrice": 1.237,
-    "unit": "kg",
-    "walk": 972,
-    "ref": {
-     "id": "1054",
-     "art": "29922",
-     "tech": "29922"
-    }
-   },
    "delhaize": {
     "price": 1.85,
     "article": "DELHAIZE Pain de campagne, gris, pré-emballé 800 gr",
@@ -1384,34 +1371,22 @@
       "url": "https://www.aldi.be/fr/produits/pain-de-campagne-gris-1712.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 0.99,
+    "article": "EVERYDAY pain gris coupé 800g",
+    "pack": 0.99,
+    "unitPrice": 1.237,
+    "unit": "kg",
+    "walk": 972,
+    "ref": {
+     "id": "1054",
+     "art": "29922",
+     "tech": "29922"
+    }
    }
   },
   "baguette": {
-   "colruyt": {
-    "price": 0.46,
-    "article": "EVERYDAY 1/2 baguette blanc 4x150g",
-    "pack": 1.1,
-    "unitPrice": 1.833,
-    "unit": "kg",
-    "walk": 1015,
-    "ref": {
-     "id": "659114",
-     "art": "24046",
-     "tech": "4361782"
-    },
-    "alts": [
-     {
-      "price": 0.49,
-      "pack": 0.59,
-      "article": "BONI baguette blanc précuit 4st 300g",
-      "ref": {
-       "id": "12021",
-       "art": "31391",
-       "tech": "1392810"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 0.46,
     "article": "DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr",
@@ -1454,9 +1429,56 @@
     "promo": "percentage",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 0.46,
+    "article": "EVERYDAY 1/2 baguette blanc 4x150g",
+    "pack": 1.1,
+    "unitPrice": 1.833,
+    "unit": "kg",
+    "walk": 1015,
+    "ref": {
+     "id": "659114",
+     "art": "24046",
+     "tech": "4361782"
+    },
+    "alts": [
+     {
+      "price": 0.49,
+      "pack": 0.59,
+      "article": "BONI baguette blanc précuit 4st 300g",
+      "ref": {
+       "id": "12021",
+       "art": "31391",
+       "tech": "1392810"
+      }
+     }
+    ]
    }
   },
   "cereales": {
+   "delhaize": {
+    "price": 0.89,
+    "article": "DELHAIZE Céréales, corn flakes 2 x 375 gr",
+    "pack": 1.34,
+    "unitPrice": 1.787,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cereales-Corn-flakes/p/S2025112600906970000",
+    "alts": [
+     {
+      "price": 3.32,
+      "pack": 2.49,
+      "article": "KELLOGG'S Corn Flakes, org 375 gr",
+      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Corn-Flakes-Org/p/S2022022500609840000"
+     },
+     {
+      "price": 3.75,
+      "pack": 2.25,
+      "article": "DELHAIZE Cornflakes, sans gluten, bio 300 gr",
+      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cornflakes-Sans-gluten-Bio/p/S2018091200115610000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 0.89,
     "article": "EVERYDAY Cornflakes 750g",
@@ -1481,76 +1503,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 0.89,
-    "article": "DELHAIZE Céréales, corn flakes 2 x 375 gr",
-    "pack": 1.34,
-    "unitPrice": 1.787,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cereales-Corn-flakes/p/S2025112600906970000",
-    "alts": [
-     {
-      "price": 3.32,
-      "pack": 2.49,
-      "article": "KELLOGG'S Corn Flakes, org 375 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Corn-Flakes-Org/p/S2022022500609840000"
-     },
-     {
-      "price": 3.75,
-      "pack": 2.25,
-      "article": "DELHAIZE Cornflakes, sans gluten, bio 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cornflakes-Sans-gluten-Bio/p/S2018091200115610000"
-     }
-    ]
    }
   },
   "lait": {
-   "colruyt": {
-    "price": 0.79,
-    "article": "Campina brique demi-écrémé 1,5L",
-    "pack": 1.19,
-    "unitPrice": 0.793,
-    "unit": "l",
-    "url": "https://www.colruyt.be/nl/producten/4444",
-    "promo": "percentage",
-    "until": "2026-12-15",
-    "regular": {
-     "price": 0.85,
-     "article": "EVERYDAY lait demi-écrémé brique 1L",
-     "pack": 0.85,
-     "unitPrice": 0.849,
-     "unit": "l",
-     "walk": 10866,
-     "ref": {
-      "id": "580",
-      "art": "5593",
-      "tech": "5593"
-     },
-     "alts": [
-      {
-       "price": 1.33,
-       "pack": 1.99,
-       "article": "CAMPINA brique demi-écrémé 1,5L",
-       "ref": {
-        "id": "1333266",
-        "art": "4444",
-        "tech": "4969177"
-       }
-      },
-      {
-       "price": 1.66,
-       "pack": 1.99,
-       "article": "BONI lait demi-écrémé brique 6x20cl",
-       "ref": {
-        "id": "474715",
-        "art": "7051",
-        "tech": "4063346"
-       }
-      }
-     ]
-    }
-   },
    "delhaize": {
     "price": 1.05,
     "article": "LAITERIE DES ARDENNES Lait, demi-écrémé 6 x 1 l",
@@ -1621,34 +1576,44 @@
       "url": "https://www.aldi.be/fr/produits/lait-demi-ecreme-6-pcs-0605.html"
      }
     ]
-   }
-  },
-  "oeufs": {
+   },
    "colruyt": {
-    "price": 3.99,
-    "article": "BONI œufs plein air 12st",
-    "pack": 3.99,
-    "unitPrice": 0.333,
-    "unit": "pc",
-    "walk": 10477,
+    "price": 0.85,
+    "article": "EVERYDAY lait demi-écrémé brique 1L",
+    "pack": 0.85,
+    "unitPrice": 0.849,
+    "unit": "l",
+    "walk": 10866,
     "ref": {
-     "id": "221358",
-     "art": "28053",
-     "tech": "3501748"
+     "id": "580",
+     "art": "5593",
+     "tech": "5593"
     },
     "alts": [
      {
-      "price": 4.18,
-      "pack": 2.09,
-      "article": "BONI œufs plein air L 6st",
+      "price": 1.33,
+      "pack": 1.99,
+      "article": "CAMPINA brique demi-écrémé 1,5L",
       "ref": {
-       "id": "218071",
-       "art": "28054",
-       "tech": "3501784"
+       "id": "1333266",
+       "art": "4444",
+       "tech": "4969177"
+      }
+     },
+     {
+      "price": 1.66,
+      "pack": 1.99,
+      "article": "BONI lait demi-écrémé brique 6x20cl",
+      "ref": {
+       "id": "474715",
+       "art": "7051",
+       "tech": "4063346"
       }
      }
     ]
-   },
+   }
+  },
+  "oeufs": {
    "delhaize": {
     "price": 4.18,
     "article": "DELHAIZE oeufs, medium, plein air 6 pc",
@@ -1719,53 +1684,34 @@
       "url": "https://www.aldi.be/fr/produits/oeufs-de-poules-elevees-au-sol-3002727.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 3.99,
+    "article": "BONI œufs plein air 12st",
+    "pack": 3.99,
+    "unitPrice": 0.333,
+    "unit": "pc",
+    "walk": 10477,
+    "ref": {
+     "id": "221358",
+     "art": "28053",
+     "tech": "3501748"
+    },
+    "alts": [
+     {
+      "price": 4.18,
+      "pack": 2.09,
+      "article": "BONI œufs plein air L 6st",
+      "ref": {
+       "id": "218071",
+       "art": "28054",
+       "tech": "3501784"
+      }
+     }
+    ]
    }
   },
   "beurre": {
-   "colruyt": {
-    "price": 2.41,
-    "article": "Balade beurre sel de mer demi-écrémé 250g",
-    "pack": 2.41,
-    "unitPrice": 9.64,
-    "unit": "kg",
-    "url": "https://www.colruyt.be/nl/producten/26730",
-    "promo": "percentage",
-    "until": "2026-12-15",
-    "regular": {
-     "price": 2.69,
-     "article": "BONI beurre HV non salé 250g",
-     "pack": 2.69,
-     "unitPrice": 10.76,
-     "unit": "kg",
-     "walk": 14050,
-     "ref": {
-      "id": "61587",
-      "art": "8023",
-      "tech": "2734920"
-     },
-     "alts": [
-      {
-       "price": 3.36,
-       "pack": 2.69,
-       "article": "BALADE beurre non salé 60%vg 200g",
-       "deal": {
-        "k": "f",
-        "q": 2,
-        "d": 0.5019,
-        "m": 0,
-        "r": 0,
-        "end": null,
-        "txt": "1,34 € pièce dès 2"
-       },
-       "ref": {
-        "id": "1266711",
-        "art": "2235",
-        "tech": "4890641"
-       }
-      }
-     ]
-    }
-   },
    "delhaize": {
     "price": 1.89,
     "article": "DELHAIZE Beurre de laiterie 250 gr",
@@ -1815,64 +1761,43 @@
       "url": "https://www.aldi.be/fr/produits/beurre-doux-artisanal-3831.html"
      }
     ]
-   }
-  },
-  "yaourts": {
+   },
    "colruyt": {
-    "price": 1.19,
-    "article": "EVERYDAY yaourt maigre 8x125g",
-    "pack": 1.19,
-    "unitPrice": 1.19,
+    "price": 2.69,
+    "article": "BONI beurre HV non salé 250g",
+    "pack": 2.69,
+    "unitPrice": 10.76,
     "unit": "kg",
-    "walk": 14148,
+    "walk": 14050,
     "ref": {
-     "id": "1866",
-     "art": "26202",
-     "tech": "26202"
+     "id": "61587",
+     "art": "8023",
+     "tech": "2734920"
     },
     "alts": [
      {
-      "price": 1.97,
-      "pack": 1.48,
-      "article": "BONI yaourt maigre nature 750g",
+      "price": 3.36,
+      "pack": 2.69,
+      "article": "BALADE beurre non salé 60%vg 200g",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.5019,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "1,34 € pièce dès 2"
+      },
       "ref": {
-       "id": "101310",
-       "art": "32873",
-       "tech": "2839784"
-      }
-     },
-     {
-      "price": 2.78,
-      "pack": 1.39,
-      "article": "PUR NATUR yaourt entier nat.bio verre 500g",
-      "ref": {
-       "id": "2065",
-       "art": "26153",
-       "tech": "26153"
-      }
-     },
-     {
-      "price": 2.97,
-      "pack": 1.19,
-      "article": "BONI grenadine yaourt 4x100g",
-      "ref": {
-       "id": "577796",
-       "art": "8004",
-       "tech": "4227989"
-      }
-     },
-     {
-      "price": 7.84,
-      "pack": 5.49,
-      "article": "PUR NATUR yaourt myrtille entier bio 700g",
-      "ref": {
-       "id": "146573",
-       "art": "32486",
-       "tech": "3322631"
+       "id": "1266711",
+       "art": "2235",
+       "tech": "4890641"
       }
      }
     ]
-   },
+   }
+  },
+  "yaourts": {
    "delhaize": {
     "price": 1.19,
     "article": "DELHAIZE Yaourt, maigre, nature 8 x 125 gr",
@@ -1955,9 +1880,98 @@
       "url": "https://www.aldi.be/fr/produits/yaourt-a-boire-6-pcs-2695.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 1.19,
+    "article": "EVERYDAY yaourt maigre 8x125g",
+    "pack": 1.19,
+    "unitPrice": 1.19,
+    "unit": "kg",
+    "walk": 14148,
+    "ref": {
+     "id": "1866",
+     "art": "26202",
+     "tech": "26202"
+    },
+    "alts": [
+     {
+      "price": 1.97,
+      "pack": 1.48,
+      "article": "BONI yaourt maigre nature 750g",
+      "ref": {
+       "id": "101310",
+       "art": "32873",
+       "tech": "2839784"
+      }
+     },
+     {
+      "price": 2.78,
+      "pack": 1.39,
+      "article": "PUR NATUR yaourt entier nat.bio verre 500g",
+      "ref": {
+       "id": "2065",
+       "art": "26153",
+       "tech": "26153"
+      }
+     },
+     {
+      "price": 2.97,
+      "pack": 1.19,
+      "article": "BONI grenadine yaourt 4x100g",
+      "ref": {
+       "id": "577796",
+       "art": "8004",
+       "tech": "4227989"
+      }
+     },
+     {
+      "price": 7.84,
+      "pack": 5.49,
+      "article": "PUR NATUR yaourt myrtille entier bio 700g",
+      "ref": {
+       "id": "146573",
+       "art": "32486",
+       "tech": "3322631"
+      }
+     }
+    ]
    }
   },
   "gouda": {
+   "delhaize": {
+    "price": 1.91,
+    "article": "DELHAIZE Fromage, gouda, jeune, tranches 500 gr",
+    "pack": 3.19,
+    "unitPrice": 6.38,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Fromage-Gouda-Jeune-Tranches/p/F2017122200371170000",
+    "alts": [
+     {
+      "price": 3.17,
+      "pack": 3.49,
+      "article": "DELHAIZE Gouda, jeune, tranches 330 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Jeune-Tranches/p/F2009122900150300000"
+     },
+     {
+      "price": 4.86,
+      "pack": 4.05,
+      "article": "DELHAIZE Gouda, jeune, tranches, bio 250 gr",
+      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Cremerie-fromage-et-alternatives-vegetales/Fromages/Gouda-Jeune-Tranches-Bio/p/F2020090900067700000"
+     },
+     {
+      "price": 5.49,
+      "pack": 5.49,
+      "article": "DELHAIZE Gouda, vieux, 10 tranches 300 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Vieux-10-tranches/p/F2022042600099390000"
+     },
+     {
+      "price": 7.18,
+      "pack": 3.59,
+      "article": "EIGEN BODEM Gouda, jeune, tranches 150 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Jeune-Tranches/p/F2023091400126080000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 2.66,
     "article": "EVERYDAY gouda jeune en tranches korst 500g",
@@ -2012,43 +2026,43 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 1.91,
-    "article": "DELHAIZE Fromage, gouda, jeune, tranches 500 gr",
-    "pack": 3.19,
-    "unitPrice": 6.38,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Fromage-Gouda-Jeune-Tranches/p/F2017122200371170000",
-    "alts": [
-     {
-      "price": 3.17,
-      "pack": 3.49,
-      "article": "DELHAIZE Gouda, jeune, tranches 330 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Jeune-Tranches/p/F2009122900150300000"
-     },
-     {
-      "price": 4.86,
-      "pack": 4.05,
-      "article": "DELHAIZE Gouda, jeune, tranches, bio 250 gr",
-      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Bio/Cremerie-fromage-et-alternatives-vegetales/Fromages/Gouda-Jeune-Tranches-Bio/p/F2020090900067700000"
-     },
-     {
-      "price": 5.49,
-      "pack": 5.49,
-      "article": "DELHAIZE Gouda, vieux, 10 tranches 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Vieux-10-tranches/p/F2022042600099390000"
-     },
-     {
-      "price": 7.18,
-      "pack": 3.59,
-      "article": "EIGEN BODEM Gouda, jeune, tranches 150 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-en-tranches/Gouda/Gouda-Jeune-Tranches/p/F2023091400126080000"
-     }
-    ]
    }
   },
   "emmental": {
+   "delhaize": {
+    "price": 1.64,
+    "article": "DELHAIZE Emmental, râpé 200 gr",
+    "pack": 1.64,
+    "unitPrice": 8.2,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2020060900060200000",
+    "alts": [
+     {
+      "price": 2.14,
+      "pack": 5.35,
+      "article": "DELHAIZE Emmental, râpé 500 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2020090900067880000"
+     },
+     {
+      "price": 2.2,
+      "pack": 1.65,
+      "article": "DELHAIZE Emmental, râpé 150 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2026081300342240000"
+     },
+     {
+      "price": 3.33,
+      "pack": 4.99,
+      "article": "ENTREMONT Emmental râpé 300 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-rape/p/F2019080500041650000"
+     },
+     {
+      "price": 4.43,
+      "pack": 4.65,
+      "article": "ENTREMONT Fromage, emmental, râpé 210 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Fromage-Emmental-Rape/p/F2014022100163900000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 1.64,
     "article": "EVERYDAY emmental râpé 500g",
@@ -2092,43 +2106,59 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 1.64,
-    "article": "DELHAIZE Emmental, râpé 200 gr",
-    "pack": 1.64,
-    "unitPrice": 8.2,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2020060900060200000",
-    "alts": [
-     {
-      "price": 2.14,
-      "pack": 5.35,
-      "article": "DELHAIZE Emmental, râpé 500 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2020090900067880000"
-     },
-     {
-      "price": 2.2,
-      "pack": 1.65,
-      "article": "DELHAIZE Emmental, râpé 150 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-Rape/p/F2026081300342240000"
-     },
-     {
-      "price": 3.33,
-      "pack": 4.99,
-      "article": "ENTREMONT Emmental râpé 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Emmental-rape/p/F2019080500041650000"
-     },
-     {
-      "price": 4.43,
-      "pack": 4.65,
-      "article": "ENTREMONT Fromage, emmental, râpé 210 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fromage-rape/Emmental/Fromage-Emmental-Rape/p/F2014022100163900000"
-     }
-    ]
    }
   },
   "mozzarella": {
+   "delhaize": {
+    "price": 0.69,
+    "article": "DELHAIZE Mozzarella, boule 125 gr",
+    "pack": 0.69,
+    "unitPrice": 5.52,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Boule/p/F2007062700176300000",
+    "alts": [
+     {
+      "price": 1.25,
+      "pack": 2.99,
+      "article": "DELHAIZE Focaccia, mozzarella 300 gr",
+      "url": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Focaccia/Focaccia-Mozzarella/p/F2023120100127930000"
+     },
+     {
+      "price": 1.43,
+      "pack": 2.85,
+      "article": "GALBANI Mozzarella, rouleau, maxi 250 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Rouleau-Maxi/p/F1997043000114400000"
+     },
+     {
+      "price": 1.66,
+      "pack": 1.99,
+      "article": "DELHAIZE Chips, pesto, mozzarella 150 gr",
+      "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Chips/Chips-classiques/Chips-Pesto-Mozzarella/p/S2026030300940840000"
+     },
+     {
+      "price": 1.85,
+      "pack": 2.59,
+      "article": "DELHAIZE Mozzarella, tranches 175 gr",
+      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fondue-raclette-et-tartiflette/Fromages-a-griller-et-autres/Mozzarella-Tranches/p/F2005032300764200000"
+     }
+    ]
+   },
+   "aldi": {
+    "price": 0.69,
+    "article": "CUCINA Mozzarella 125 g",
+    "pack": 0.69,
+    "unitPrice": 5.52,
+    "unit": "kg",
+    "url": "https://www.aldi.be/fr/produits/mozzarella-6586.html",
+    "alts": [
+     {
+      "price": 1.87,
+      "pack": 2.99,
+      "article": "CUCINA Tranches de mozzarella 200 g",
+      "url": "https://www.aldi.be/fr/produits/tranches-de-mozzarella-3010105.html"
+     }
+    ]
+   },
    "colruyt": {
     "price": 0.69,
     "article": "EVERYDAY mozzarella 125g",
@@ -2183,72 +2213,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 0.69,
-    "article": "DELHAIZE Mozzarella, boule 125 gr",
-    "pack": 0.69,
-    "unitPrice": 5.52,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Boule/p/F2007062700176300000",
-    "alts": [
-     {
-      "price": 1.25,
-      "pack": 2.99,
-      "article": "DELHAIZE Focaccia, mozzarella 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Focaccia/Focaccia-Mozzarella/p/F2023120100127930000"
-     },
-     {
-      "price": 1.43,
-      "pack": 2.85,
-      "article": "GALBANI Mozzarella, rouleau, maxi 250 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Ricotta-mascarpone-feta-et-mozzarella/Feta-et-mozzarella/Mozzarella-Rouleau-Maxi/p/F1997043000114400000"
-     },
-     {
-      "price": 1.66,
-      "pack": 1.99,
-      "article": "DELHAIZE Chips, pesto, mozzarella 150 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Chips-et-snacks-aperitif/Chips/Chips-classiques/Chips-Pesto-Mozzarella/p/S2026030300940840000"
-     },
-     {
-      "price": 1.85,
-      "pack": 2.59,
-      "article": "DELHAIZE Mozzarella, tranches 175 gr",
-      "url": "https://www.delhaize.be/fr/shop/Cremerie-fromage-et-alternatives-vegetales/Fromages/Fondue-raclette-et-tartiflette/Fromages-a-griller-et-autres/Mozzarella-Tranches/p/F2005032300764200000"
-     }
-    ]
-   },
-   "aldi": {
-    "price": 0.69,
-    "article": "CUCINA Mozzarella 125 g",
-    "pack": 0.69,
-    "unitPrice": 5.52,
-    "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/mozzarella-6586.html",
-    "alts": [
-     {
-      "price": 1.87,
-      "pack": 2.99,
-      "article": "CUCINA Tranches de mozzarella 200 g",
-      "url": "https://www.aldi.be/fr/produits/tranches-de-mozzarella-3010105.html"
-     }
-    ]
    }
   },
   "creme": {
-   "colruyt": {
-    "price": 1.09,
-    "article": "BONI crème aigre 15% vet 20cl",
-    "pack": 1.09,
-    "unitPrice": 5.45,
-    "unit": "l",
-    "walk": 13880,
-    "ref": {
-     "id": "526221",
-     "art": "8901",
-     "tech": "4113753"
-    }
-   },
    "delhaize": {
     "price": 1.08,
     "article": "DELHAIZE Crème fraîche 25 cl",
@@ -2272,64 +2239,22 @@
     "unitPrice": 3.95,
     "unit": "l",
     "url": "https://www.aldi.be/fr/produits/creme-fraiche-0619.html"
+   },
+   "colruyt": {
+    "price": 1.09,
+    "article": "BONI crème aigre 15% vet 20cl",
+    "pack": 1.09,
+    "unitPrice": 5.45,
+    "unit": "l",
+    "walk": 13880,
+    "ref": {
+     "id": "526221",
+     "art": "8901",
+     "tech": "4113753"
+    }
    }
   },
   "skyr": {
-   "colruyt": {
-    "price": 1.39,
-    "article": "BONI Skyr nature 500g",
-    "pack": 1.39,
-    "unitPrice": 2.78,
-    "unit": "kg",
-    "walk": 14169,
-    "ref": {
-     "id": "689846",
-     "art": "15457",
-     "tech": "4415734"
-    },
-    "alts": [
-     {
-      "price": 2.35,
-      "pack": 4.69,
-      "article": "ARLA Skyr nature 1kg",
-      "ref": {
-       "id": "1298989",
-       "art": "1456",
-       "tech": "4930551"
-      }
-     },
-     {
-      "price": 2.35,
-      "pack": 3.99,
-      "article": "YOPLAIT SKYR yaourt nature 850g",
-      "ref": {
-       "id": "1269363",
-       "art": "14028",
-       "tech": "4893999"
-      }
-     },
-     {
-      "price": 3.43,
-      "pack": 5.49,
-      "article": "YOPLAIT SKYR Skyr rouge Vru.Bosb 8x100g",
-      "ref": {
-       "id": "1322172",
-       "art": "6373",
-       "tech": "4956461"
-      }
-     },
-     {
-      "price": 3.74,
-      "pack": 2.99,
-      "article": "YOPLAIT SKYR yaourt nature 4x100g",
-      "ref": {
-       "id": "1269364",
-       "art": "14123",
-       "tech": "4894005"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.4,
     "article": "DELHAIZE Skyr, nature, high Protein, 0%, FP 1 kg",
@@ -2392,44 +2317,64 @@
     "unitPrice": 2.78,
     "unit": "kg",
     "url": "https://www.aldi.be/fr/produits/skyr-nature-2128.html"
-   }
-  },
-  "poulet": {
+   },
    "colruyt": {
-    "price": 8.9,
-    "article": "Filet de poulet 1kg",
-    "pack": 8.9,
-    "unitPrice": 8.9,
+    "price": 1.39,
+    "article": "BONI Skyr nature 500g",
+    "pack": 1.39,
+    "unitPrice": 2.78,
     "unit": "kg",
-    "walk": 18095,
+    "walk": 14169,
     "ref": {
-     "id": "1318861",
-     "art": "4890",
-     "tech": "4952820"
+     "id": "689846",
+     "art": "15457",
+     "tech": "4415734"
     },
     "alts": [
      {
-      "price": 14.73,
-      "pack": 6.63,
-      "article": "Filet de poulet 450g",
+      "price": 2.35,
+      "pack": 4.69,
+      "article": "ARLA Skyr nature 1kg",
       "ref": {
-       "id": "1320265",
-       "art": "13933",
-       "tech": "4954465"
+       "id": "1298989",
+       "art": "1456",
+       "tech": "4930551"
       }
      },
      {
-      "price": 14.98,
-      "pack": 7.49,
-      "article": "WAHID filet de poulet 500g",
+      "price": 2.35,
+      "pack": 3.99,
+      "article": "YOPLAIT SKYR yaourt nature 850g",
       "ref": {
-       "id": "1339960",
-       "art": "10218",
-       "tech": "4976954"
+       "id": "1269363",
+       "art": "14028",
+       "tech": "4893999"
+      }
+     },
+     {
+      "price": 3.43,
+      "pack": 5.49,
+      "article": "YOPLAIT SKYR Skyr rouge Vru.Bosb 8x100g",
+      "ref": {
+       "id": "1322172",
+       "art": "6373",
+       "tech": "4956461"
+      }
+     },
+     {
+      "price": 3.74,
+      "pack": 2.99,
+      "article": "YOPLAIT SKYR yaourt nature 4x100g",
+      "ref": {
+       "id": "1269364",
+       "art": "14123",
+       "tech": "4894005"
       }
      }
     ]
-   },
+   }
+  },
+  "poulet": {
    "aldi": {
     "price": 6.5,
     "article": "Belgisch kwaliteitsvlees, 100 % Kippenborstfilet 2 kg",
@@ -2465,31 +2410,44 @@
     "promo": "promo",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 8.9,
+    "article": "Filet de poulet 1kg",
+    "pack": 8.9,
+    "unitPrice": 8.9,
+    "unit": "kg",
+    "walk": 18095,
+    "ref": {
+     "id": "1318861",
+     "art": "4890",
+     "tech": "4952820"
+    },
+    "alts": [
+     {
+      "price": 14.73,
+      "pack": 6.63,
+      "article": "Filet de poulet 450g",
+      "ref": {
+       "id": "1320265",
+       "art": "13933",
+       "tech": "4954465"
+      }
+     },
+     {
+      "price": 14.98,
+      "pack": 7.49,
+      "article": "WAHID filet de poulet 500g",
+      "ref": {
+       "id": "1339960",
+       "art": "10218",
+       "tech": "4976954"
+      }
+     }
+    ]
    }
   },
   "hache": {
-   "colruyt": {
-    "price": 3.75,
-    "article": "Haché porc bœuf ±500g",
-    "pack": 7.49,
-    "unitPrice": 7.49,
-    "unit": "kg",
-    "deal": {
-     "k": "f",
-     "q": 2,
-     "d": 0.2724,
-     "m": 0,
-     "r": 0,
-     "end": null,
-     "txt": "5,45 € pièce dès 2"
-    },
-    "walk": 18634,
-    "ref": {
-     "id": "899412",
-     "art": "21300",
-     "tech": "4757142"
-    }
-   },
    "aldi": {
     "price": 3.75,
     "article": "Haché préparé porc/bœuf 1 kg",
@@ -2514,9 +2472,65 @@
     "promo": "percentage",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 3.75,
+    "article": "Haché porc bœuf ±500g",
+    "pack": 7.49,
+    "unitPrice": 7.49,
+    "unit": "kg",
+    "deal": {
+     "k": "f",
+     "q": 2,
+     "d": 0.2724,
+     "m": 0,
+     "r": 0,
+     "end": null,
+     "txt": "5,45 € pièce dès 2"
+    },
+    "walk": 18634,
+    "ref": {
+     "id": "899412",
+     "art": "21300",
+     "tech": "4757142"
+    }
    }
   },
   "jambon": {
+   "delhaize": {
+    "price": 2.71,
+    "article": "DELHAIZE Jambon cuit, degraisse, MP 420 gr",
+    "pack": 5.69,
+    "unitPrice": 13.548,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-Degraisse-MP/p/F2021011800074880000",
+    "alts": [
+     {
+      "price": 3.05,
+      "pack": 2.29,
+      "article": "DELHAIZE Jambon cuit à l'os, artisanal, tranches 150 gr",
+      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-a-l-os-Artisanal-Tranches/p/F2006110200592200000"
+     },
+     {
+      "price": 3.07,
+      "pack": 3.45,
+      "article": "DELHAIZE Jambon cuit, degraisse 225 gr",
+      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-Degraisse/p/F2021011800074870000"
+     },
+     {
+      "price": 4.38,
+      "pack": 7.45,
+      "article": "HERTA Jambon Superieur Nature, 10 Tranches, MP 340 gr",
+      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-Superieur-Nature-10-Tranches-MP/p/F2019020800031140000"
+     },
+     {
+      "price": 5.14,
+      "pack": 4.29,
+      "article": "HERTA Jambon superieur nature, 5 tranches 167 gr",
+      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-superieur-nature-5-tranches/p/F2019020700031120000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 3.12,
     "article": "BONI jambon à l'os sans gluten 150g",
@@ -2551,56 +2565,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 2.71,
-    "article": "DELHAIZE Jambon cuit, degraisse, MP 420 gr",
-    "pack": 5.69,
-    "unitPrice": 13.548,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-Degraisse-MP/p/F2021011800074880000",
-    "alts": [
-     {
-      "price": 3.05,
-      "pack": 2.29,
-      "article": "DELHAIZE Jambon cuit à l'os, artisanal, tranches 150 gr",
-      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-a-l-os-Artisanal-Tranches/p/F2006110200592200000"
-     },
-     {
-      "price": 3.07,
-      "pack": 3.45,
-      "article": "DELHAIZE Jambon cuit, degraisse 225 gr",
-      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-cuit-Degraisse/p/F2021011800074870000"
-     },
-     {
-      "price": 4.38,
-      "pack": 7.45,
-      "article": "HERTA Jambon Superieur Nature, 10 Tranches, MP 340 gr",
-      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-Superieur-Nature-10-Tranches-MP/p/F2019020800031140000"
-     },
-     {
-      "price": 5.14,
-      "pack": 4.29,
-      "article": "HERTA Jambon superieur nature, 5 tranches 167 gr",
-      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Charcuterie/Jambons-cuits/Jambon-classique/Jambon-superieur-nature-5-tranches/p/F2019020700031120000"
-     }
-    ]
    }
   },
   "saumon": {
-   "colruyt": {
-    "price": 5.99,
-    "article": "BONI filet de saumon Atl. Graatls 2x125g",
-    "pack": 5.99,
-    "unitPrice": 23.96,
-    "unit": "kg",
-    "walk": 15249,
-    "ref": {
-     "id": "1265769",
-     "art": "39482",
-     "tech": "4889402"
-    }
-   },
    "delhaize": {
     "price": 5.3,
     "article": "DELHAIZE Filet de saumon, avec peau +/- 260 gr",
@@ -2688,64 +2655,22 @@
     "promo": "percentage",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 5.99,
+    "article": "BONI filet de saumon Atl. Graatls 2x125g",
+    "pack": 5.99,
+    "unitPrice": 23.96,
+    "unit": "kg",
+    "walk": 15249,
+    "ref": {
+     "id": "1265769",
+     "art": "39482",
+     "tech": "4889402"
+    }
    }
   },
   "thon": {
-   "colruyt": {
-    "price": 1.93,
-    "article": "EVERYDAY thon zonnebloemolie MSC 200g",
-    "pack": 1.61,
-    "unitPrice": 8.05,
-    "unit": "kg",
-    "walk": 15031,
-    "ref": {
-     "id": "16029",
-     "art": "10955",
-     "tech": "1459668"
-    },
-    "alts": [
-     {
-      "price": 2,
-      "pack": 1.29,
-      "article": "EVERYDAY thon en propre nat MSC 155g",
-      "ref": {
-       "id": "16028",
-       "art": "10950",
-       "tech": "1459658"
-      }
-     },
-     {
-      "price": 2.51,
-      "pack": 3.14,
-      "article": "BONI thon en propre nat MSC 300g",
-      "ref": {
-       "id": "783",
-       "art": "9818",
-       "tech": "9818"
-      }
-     },
-     {
-      "price": 3.69,
-      "pack": 2.15,
-      "article": "BONI thon en propre nat MSC 140g",
-      "ref": {
-       "id": "606754",
-       "art": "23133",
-       "tech": "4277111"
-      }
-     },
-     {
-      "price": 5.36,
-      "pack": 6.25,
-      "article": "SAUPIQUET thon en propre nat 280g",
-      "ref": {
-       "id": "18664",
-       "art": "9511",
-       "tech": "1770236"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.8,
     "article": "DELHAIZE Thon, huile de tournesol 3 x 200 gr",
@@ -2852,9 +2777,111 @@
       "url": "https://www.aldi.be/fr/produits/thon-a-nageoires-jaunes-au-naturel-1312.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 1.93,
+    "article": "EVERYDAY thon zonnebloemolie MSC 200g",
+    "pack": 1.61,
+    "unitPrice": 8.05,
+    "unit": "kg",
+    "walk": 15031,
+    "ref": {
+     "id": "16029",
+     "art": "10955",
+     "tech": "1459668"
+    },
+    "alts": [
+     {
+      "price": 2,
+      "pack": 1.29,
+      "article": "EVERYDAY thon en propre nat MSC 155g",
+      "ref": {
+       "id": "16028",
+       "art": "10950",
+       "tech": "1459658"
+      }
+     },
+     {
+      "price": 2.51,
+      "pack": 3.14,
+      "article": "BONI thon en propre nat MSC 300g",
+      "ref": {
+       "id": "783",
+       "art": "9818",
+       "tech": "9818"
+      }
+     },
+     {
+      "price": 3.69,
+      "pack": 2.15,
+      "article": "BONI thon en propre nat MSC 140g",
+      "ref": {
+       "id": "606754",
+       "art": "23133",
+       "tech": "4277111"
+      }
+     },
+     {
+      "price": 5.36,
+      "pack": 6.25,
+      "article": "SAUPIQUET thon en propre nat 280g",
+      "ref": {
+       "id": "18664",
+       "art": "9511",
+       "tech": "1770236"
+      }
+     }
+    ]
    }
   },
   "pates": {
+   "delhaize": {
+    "price": 0.9,
+    "article": "DELHAIZE Pâtes, spaghetti 500 gr",
+    "pack": 0.45,
+    "unitPrice": 0.9,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Spaghetti/p/S2023112700732170000",
+    "deal": {
+     "k": "g",
+     "q": 1,
+     "d": 0.1111,
+     "m": 1,
+     "r": 0,
+     "end": null,
+     "txt": "11 % carte Plus"
+    },
+    "alts": [
+     {
+      "price": 8.73,
+      "pack": 3.49,
+      "article": "DELHAIZE Spaghetti, légume, tricolor 400 gr",
+      "url": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Legumes-et-fruits/Spaghetti-legume-tricolor/p/F2022041100098590000"
+     },
+     {
+      "price": 10.08,
+      "pack": 6.15,
+      "article": "MIRACOLI Pâtes, spaghetti, italiano 610 gr",
+      "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Pates-Spaghetti-Italiano/p/S2017082504174570000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1008,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
+      }
+     }
+    ]
+   },
+   "aldi": {
+    "price": 0.9,
+    "article": "Spaghetti 500 g",
+    "pack": 0.45,
+    "unitPrice": 0.9,
+    "unit": "kg"
+   },
    "colruyt": {
     "price": 0.9,
     "article": "EVERYDAY spaghetti 500g",
@@ -2909,101 +2936,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 0.9,
-    "article": "DELHAIZE Pâtes, spaghetti 500 gr",
-    "pack": 0.45,
-    "unitPrice": 0.9,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Pates/Pates-blanches/Pates-Spaghetti/p/S2023112700732170000",
-    "deal": {
-     "k": "g",
-     "q": 1,
-     "d": 0.1111,
-     "m": 1,
-     "r": 0,
-     "end": null,
-     "txt": "11 % carte Plus"
-    },
-    "alts": [
-     {
-      "price": 8.73,
-      "pack": 3.49,
-      "article": "DELHAIZE Spaghetti, légume, tricolor 400 gr",
-      "url": "https://www.delhaize.be/fr/shop/Vite-et-vraiment-bon/Pret-a-cuisiner/Composants-du-repas/Legumes-et-fruits/Spaghetti-legume-tricolor/p/F2022041100098590000"
-     },
-     {
-      "price": 10.08,
-      "pack": 6.15,
-      "article": "MIRACOLI Pâtes, spaghetti, italiano 610 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-salee/Pates-riz-et-autres-feculents/Solution-repas/Prets-a-manger/Pates-Spaghetti-Italiano/p/S2017082504174570000",
-      "deal": {
-       "k": "g",
-       "q": 1,
-       "d": 0.1008,
-       "m": 1,
-       "r": 0,
-       "end": null,
-       "txt": "10 % carte Plus"
-      }
-     }
-    ]
-   },
-   "aldi": {
-    "price": 0.9,
-    "article": "Spaghetti 500 g",
-    "pack": 0.45,
-    "unitPrice": 0.9,
-    "unit": "kg"
    }
   },
   "riz": {
-   "colruyt": {
-    "price": 1.79,
-    "article": "BONI riz basmati 2kg",
-    "pack": 3.58,
-    "unitPrice": 1.79,
-    "unit": "kg",
-    "walk": 10947,
-    "ref": {
-     "id": "1122680",
-     "art": "12919",
-     "tech": "4817831"
-    },
-    "alts": [
-     {
-      "price": 2.3,
-      "pack": 1.15,
-      "article": "BONI riz basmati 4x125g",
-      "ref": {
-       "id": "23634",
-       "art": "14546",
-       "tech": "1951271"
-      }
-     },
-     {
-      "price": 2.99,
-      "pack": 2.99,
-      "article": "BOSTO riz basmati 8x125g",
-      "ref": {
-       "id": "78",
-       "art": "14204",
-       "tech": "14204"
-      }
-     },
-     {
-      "price": 7.62,
-      "pack": 3.05,
-      "article": "BOSTO Steamed Rice Basmati 2x200g",
-      "ref": {
-       "id": "1334394",
-       "art": "16698",
-       "tech": "4970516"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 1.84,
     "article": "DELHAIZE Riz, basmati 1 kg",
@@ -3051,34 +2986,54 @@
     "unitPrice": 1.79,
     "unit": "kg",
     "url": "https://www.aldi.be/fr/produits/riz-basmati-3011332.html"
-   }
-  },
-  "farine": {
+   },
    "colruyt": {
-    "price": 0.35,
-    "article": "EVERYDAY farine froment 1kg",
-    "pack": 0.35,
-    "unitPrice": 0.35,
+    "price": 1.79,
+    "article": "BONI riz basmati 2kg",
+    "pack": 3.58,
+    "unitPrice": 1.79,
     "unit": "kg",
-    "walk": 11901,
+    "walk": 10947,
     "ref": {
-     "id": "2856",
-     "art": "14865",
-     "tech": "1014608"
+     "id": "1122680",
+     "art": "12919",
+     "tech": "4817831"
     },
     "alts": [
      {
-      "price": 3.65,
-      "pack": 7.29,
-      "article": "SOUBRY farine 9-céréales rouge 2kg",
+      "price": 2.3,
+      "pack": 1.15,
+      "article": "BONI riz basmati 4x125g",
       "ref": {
-       "id": "112035",
-       "art": "21644",
-       "tech": "3045484"
+       "id": "23634",
+       "art": "14546",
+       "tech": "1951271"
+      }
+     },
+     {
+      "price": 2.99,
+      "pack": 2.99,
+      "article": "BOSTO riz basmati 8x125g",
+      "ref": {
+       "id": "78",
+       "art": "14204",
+       "tech": "14204"
+      }
+     },
+     {
+      "price": 7.62,
+      "pack": 3.05,
+      "article": "BOSTO Steamed Rice Basmati 2x200g",
+      "ref": {
+       "id": "1334394",
+       "art": "16698",
+       "tech": "4970516"
       }
      }
     ]
-   },
+   }
+  },
+  "farine": {
    "delhaize": {
     "price": 0.39,
     "article": "DELHAIZE Farine, de blé 1 kg",
@@ -3141,9 +3096,42 @@
     "unitPrice": 0.39,
     "unit": "kg",
     "url": "https://www.aldi.be/fr/produits/farine-de-ble-0528.html"
+   },
+   "colruyt": {
+    "price": 0.35,
+    "article": "EVERYDAY farine froment 1kg",
+    "pack": 0.35,
+    "unitPrice": 0.35,
+    "unit": "kg",
+    "walk": 11901,
+    "ref": {
+     "id": "2856",
+     "art": "14865",
+     "tech": "1014608"
+    },
+    "alts": [
+     {
+      "price": 3.65,
+      "pack": 7.29,
+      "article": "SOUBRY farine 9-céréales rouge 2kg",
+      "ref": {
+       "id": "112035",
+       "art": "21644",
+       "tech": "3045484"
+      }
+     }
+    ]
    }
   },
   "sucre": {
+   "aldi": {
+    "price": 0.69,
+    "article": "MOUNTAIN Sucre cristallisé 1 kg",
+    "pack": 0.69,
+    "unitPrice": 0.69,
+    "unit": "kg",
+    "url": "https://www.aldi.be/fr/produits/sucre-cristallise-0506.html"
+   },
    "colruyt": {
     "price": 0.69,
     "article": "EVERYDAY sucre cristallisé fin 1kg",
@@ -3168,72 +3156,9 @@
       }
      }
     ]
-   },
-   "aldi": {
-    "price": 0.69,
-    "article": "MOUNTAIN Sucre cristallisé 1 kg",
-    "pack": 0.69,
-    "unitPrice": 0.69,
-    "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/sucre-cristallise-0506.html"
    }
   },
   "huile": {
-   "colruyt": {
-    "price": 5.99,
-    "article": "EVERYDAY huile d'olive bakken & braden 1L",
-    "pack": 5.99,
-    "unitPrice": 5.99,
-    "unit": "l",
-    "walk": 11488,
-    "ref": {
-     "id": "134864",
-     "art": "7032",
-     "tech": "3204523"
-    },
-    "alts": [
-     {
-      "price": 8.78,
-      "pack": 4.39,
-      "article": "BERTOLLI bakken&br.olijfolie vl. 500ml",
-      "ref": {
-       "id": "12487",
-       "art": "13940",
-       "tech": "1332393"
-      }
-     },
-     {
-      "price": 9.99,
-      "pack": 19.99,
-      "article": "BORGES huile d'olive extra vierge 2L",
-      "ref": {
-       "id": "13757",
-       "art": "13148",
-       "tech": "1230455"
-      }
-     },
-     {
-      "price": 11.66,
-      "pack": 34.99,
-      "article": "CORICELLI huile d'olive extra vierge 3L",
-      "ref": {
-       "id": "838",
-       "art": "13123",
-       "tech": "13123"
-      }
-     },
-     {
-      "price": 11.77,
-      "pack": 8.83,
-      "article": "BONI huile d'olive extra vierge grec 75cl",
-      "ref": {
-       "id": "33961",
-       "art": "13137",
-       "tech": "1684369"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 5.99,
     "article": "DELHAIZE Huile d'Olive, culinaire 1 l",
@@ -3292,9 +3217,123 @@
       "url": "https://www.aldi.be/fr/produits/huile-dolive-extra-vierge-0860.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 5.99,
+    "article": "EVERYDAY huile d'olive bakken & braden 1L",
+    "pack": 5.99,
+    "unitPrice": 5.99,
+    "unit": "l",
+    "walk": 11488,
+    "ref": {
+     "id": "134864",
+     "art": "7032",
+     "tech": "3204523"
+    },
+    "alts": [
+     {
+      "price": 8.78,
+      "pack": 4.39,
+      "article": "BERTOLLI bakken&br.olijfolie vl. 500ml",
+      "ref": {
+       "id": "12487",
+       "art": "13940",
+       "tech": "1332393"
+      }
+     },
+     {
+      "price": 9.99,
+      "pack": 19.99,
+      "article": "BORGES huile d'olive extra vierge 2L",
+      "ref": {
+       "id": "13757",
+       "art": "13148",
+       "tech": "1230455"
+      }
+     },
+     {
+      "price": 11.66,
+      "pack": 34.99,
+      "article": "CORICELLI huile d'olive extra vierge 3L",
+      "ref": {
+       "id": "838",
+       "art": "13123",
+       "tech": "13123"
+      }
+     },
+     {
+      "price": 11.77,
+      "pack": 8.83,
+      "article": "BONI huile d'olive extra vierge grec 75cl",
+      "ref": {
+       "id": "33961",
+       "art": "13137",
+       "tech": "1684369"
+      }
+     }
+    ]
    }
   },
   "tomates-conc": {
+   "delhaize": {
+    "price": 1.49,
+    "article": "DELHAIZE Passata 700 gr",
+    "pack": 1.49,
+    "unitPrice": 2.129,
+    "unit": "kg",
+    "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata/p/S2025080800886990000",
+    "deal": {
+     "k": "g",
+     "q": 1,
+     "d": 0.1007,
+     "m": 1,
+     "r": 0,
+     "end": null,
+     "txt": "10 % carte Plus"
+    },
+    "alts": [
+     {
+      "price": 1.97,
+      "pack": 1.46,
+      "article": "HEINZ Passata, tomato Frito 520 gr",
+      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Tomato-Frito/p/S2023050400699750000"
+     },
+     {
+      "price": 2.27,
+      "pack": 1.75,
+      "article": "CIRIO Passata, classique 540 gr",
+      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Classique/p/S2018011800016770000"
+     },
+     {
+      "price": 3.55,
+      "pack": 2.15,
+      "article": "HEINZ Passata, tomato frito 2 x 212 gr",
+      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Tomato-frito/p/S2023050400699680000"
+     },
+     {
+      "price": 4.05,
+      "pack": 3.99,
+      "article": "ELVEA Passata, bouquet garni 690 gr",
+      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Bouquet-garni/p/S2017081104172190000"
+     }
+    ]
+   },
+   "aldi": {
+    "price": 0.91,
+    "article": "CUCINA Passata 500 g",
+    "pack": 0.65,
+    "unitPrice": 1.3,
+    "unit": "kg",
+    "url": "https://www.aldi.be/fr/produits/passata-7108.html",
+    "alts": [
+     {
+      "price": 1.51,
+      "pack": 1.49,
+      "article": "CUCINA Passata rustica 690 g",
+      "url": "https://www.aldi.be/fr/produits/passata-rustica-3000372.html"
+     }
+    ]
+   },
    "colruyt": {
     "price": 0.83,
     "article": "EVERYDAY passata gezeefde tom. brique 500g",
@@ -3358,93 +3397,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 1.49,
-    "article": "DELHAIZE Passata 700 gr",
-    "pack": 1.49,
-    "unitPrice": 2.129,
-    "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata/p/S2025080800886990000",
-    "deal": {
-     "k": "g",
-     "q": 1,
-     "d": 0.1007,
-     "m": 1,
-     "r": 0,
-     "end": null,
-     "txt": "10 % carte Plus"
-    },
-    "alts": [
-     {
-      "price": 1.97,
-      "pack": 1.46,
-      "article": "HEINZ Passata, tomato Frito 520 gr",
-      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Tomato-Frito/p/S2023050400699750000"
-     },
-     {
-      "price": 2.27,
-      "pack": 1.75,
-      "article": "CIRIO Passata, classique 540 gr",
-      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Classique/p/S2018011800016770000"
-     },
-     {
-      "price": 3.55,
-      "pack": 2.15,
-      "article": "HEINZ Passata, tomato frito 2 x 212 gr",
-      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Tomato-frito/p/S2023050400699680000"
-     },
-     {
-      "price": 4.05,
-      "pack": 3.99,
-      "article": "ELVEA Passata, bouquet garni 690 gr",
-      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Bouquet-garni/p/S2017081104172190000"
-     }
-    ]
-   },
-   "aldi": {
-    "price": 0.91,
-    "article": "CUCINA Passata 500 g",
-    "pack": 0.65,
-    "unitPrice": 1.3,
-    "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/passata-7108.html",
-    "alts": [
-     {
-      "price": 1.51,
-      "pack": 1.49,
-      "article": "CUCINA Passata rustica 690 g",
-      "url": "https://www.aldi.be/fr/produits/passata-rustica-3000372.html"
-     }
-    ]
    }
   },
   "cafe": {
-   "colruyt": {
-    "price": 2.49,
-    "article": "EVERYDAY café moulu Moka RFA 500g",
-    "pack": 2.49,
-    "unitPrice": 4.98,
-    "unit": "kg",
-    "walk": 1203,
-    "ref": {
-     "id": "1285683",
-     "art": "8645",
-     "tech": "4914721"
-    },
-    "alts": [
-     {
-      "price": 7.18,
-      "pack": 3.59,
-      "article": "GRAINDOR moulu dessert RFA 250g",
-      "ref": {
-       "id": "335938",
-       "art": "51210",
-       "tech": "3814364"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 3.85,
     "article": "CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr",
@@ -3497,6 +3452,31 @@
       "url": "https://www.aldi.be/fr/produits/cafe-moulu-gold-excellence-3012068.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 2.49,
+    "article": "EVERYDAY café moulu Moka RFA 500g",
+    "pack": 2.49,
+    "unitPrice": 4.98,
+    "unit": "kg",
+    "walk": 1203,
+    "ref": {
+     "id": "1285683",
+     "art": "8645",
+     "tech": "4914721"
+    },
+    "alts": [
+     {
+      "price": 7.18,
+      "pack": 3.59,
+      "article": "GRAINDOR moulu dessert RFA 250g",
+      "ref": {
+       "id": "335938",
+       "art": "51210",
+       "tech": "3814364"
+      }
+     }
+    ]
    }
   },
   "the": {
@@ -3547,61 +3527,6 @@
    }
   },
   "confiture": {
-   "colruyt": {
-    "price": 0.86,
-    "article": "EVERYDAY confiture fraise 50% 700g",
-    "pack": 1.33,
-    "unitPrice": 1.9,
-    "unit": "kg",
-    "walk": 17033,
-    "ref": {
-     "id": "592471",
-     "art": "20348",
-     "tech": "4251556"
-    },
-    "alts": [
-     {
-      "price": 1.55,
-      "pack": 1.55,
-      "article": "BONI confiture fraise 61% 450g",
-      "ref": {
-       "id": "219383",
-       "art": "50569",
-       "tech": "3505847"
-      }
-     },
-     {
-      "price": 1.98,
-      "pack": 1.63,
-      "article": "BONI confiture fraise-rabarber 370g",
-      "ref": {
-       "id": "458334",
-       "art": "1972",
-       "tech": "3953503"
-      }
-     },
-     {
-      "price": 2.09,
-      "pack": 3.34,
-      "article": "MATERNE confiture fraise 720g",
-      "ref": {
-       "id": "12609",
-       "art": "16282",
-       "tech": "1336876"
-      }
-     },
-     {
-      "price": 4.77,
-      "pack": 3.55,
-      "article": "MATERNE confiture fraise-38%suik 335g",
-      "ref": {
-       "id": "1315789",
-       "art": "40948",
-       "tech": "4949288"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 0.94,
     "article": "DELHAIZE Confiture, fraises 450 gr",
@@ -3660,73 +3585,64 @@
       "url": "https://www.aldi.be/fr/produits/confiture-de-fraises-4596.html"
      }
     ]
-   }
-  },
-  "chocolat": {
+   },
    "colruyt": {
-    "price": 1.32,
-    "article": "BONI Choconimo chocolat noir 225g",
-    "pack": 1.49,
-    "unitPrice": 6.622,
+    "price": 0.86,
+    "article": "EVERYDAY confiture fraise 50% 700g",
+    "pack": 1.33,
+    "unitPrice": 1.9,
     "unit": "kg",
-    "walk": 2106,
+    "walk": 17033,
     "ref": {
-     "id": "1294174",
-     "art": "23571",
-     "tech": "4925259"
+     "id": "592471",
+     "art": "20348",
+     "tech": "4251556"
     },
     "alts": [
      {
-      "price": 1.64,
-      "pack": 1.64,
-      "article": "EVERYDAY chocolat noir 200g",
+      "price": 1.55,
+      "pack": 1.55,
+      "article": "BONI confiture fraise 61% 450g",
       "ref": {
-       "id": "114766",
-       "art": "1545",
-       "tech": "3037133"
+       "id": "219383",
+       "art": "50569",
+       "tech": "3505847"
       }
      },
      {
-      "price": 2.26,
-      "pack": 5.65,
-      "article": "SPECIAL K chocolat noir 500g",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.085,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "5,17 € pièce dès 3"
-      },
+      "price": 1.98,
+      "pack": 1.63,
+      "article": "BONI confiture fraise-rabarber 370g",
       "ref": {
-       "id": "857514",
-       "art": "31540",
-       "tech": "4707541"
+       "id": "458334",
+       "art": "1972",
+       "tech": "3953503"
       }
      },
      {
-      "price": 3.32,
-      "pack": 2.49,
-      "article": "LU Scholiertje chocolat noir 150g",
+      "price": 2.09,
+      "pack": 3.34,
+      "article": "MATERNE confiture fraise 720g",
       "ref": {
-       "id": "1322492",
-       "art": "13753",
-       "tech": "4956847"
+       "id": "12609",
+       "art": "16282",
+       "tech": "1336876"
       }
      },
      {
-      "price": 3.98,
-      "pack": 1.99,
-      "article": "BONI chocolat noir Ivoorkust 80% 100g",
+      "price": 4.77,
+      "pack": 3.55,
+      "article": "MATERNE confiture fraise-38%suik 335g",
       "ref": {
-       "id": "1299061",
-       "art": "3005",
-       "tech": "4930678"
+       "id": "1315789",
+       "art": "40948",
+       "tech": "4949288"
       }
      }
     ]
-   },
+   }
+  },
+  "chocolat": {
    "delhaize": {
     "price": 1.65,
     "article": "DELHAIZE Chocolat, noir 200 gr",
@@ -3794,73 +3710,73 @@
       "url": "https://www.aldi.be/fr/produits/chocolat-petit-dejeuner-noir-3934.html"
      }
     ]
-   }
-  },
-  "pois-chiches": {
+   },
    "colruyt": {
-    "price": 0.85,
-    "article": "BONI PLAN'T pois chiches 200g",
-    "pack": 0.43,
-    "unitPrice": 2.135,
+    "price": 1.32,
+    "article": "BONI Choconimo chocolat noir 225g",
+    "pack": 1.49,
+    "unitPrice": 6.622,
     "unit": "kg",
-    "walk": 15020,
+    "walk": 2106,
     "ref": {
-     "id": "555160",
-     "art": "14476",
-     "tech": "4188887"
+     "id": "1294174",
+     "art": "23571",
+     "tech": "4925259"
     },
     "alts": [
      {
-      "price": 1.25,
-      "pack": 1.25,
-      "article": "BIOITALIA pois chiches en boîte 400g",
+      "price": 1.64,
+      "pack": 1.64,
+      "article": "EVERYDAY chocolat noir 200g",
       "ref": {
-       "id": "10688",
-       "art": "6756",
-       "tech": "1343538"
+       "id": "114766",
+       "art": "1545",
+       "tech": "3037133"
       }
      },
      {
-      "price": 1.72,
-      "pack": 4.29,
-      "article": "BOGRAIN pois chiches Oro 1kg",
+      "price": 2.26,
+      "pack": 5.65,
+      "article": "SPECIAL K chocolat noir 500g",
       "deal": {
        "k": "f",
        "q": 3,
-       "d": 0.0793,
+       "d": 0.085,
        "m": 0,
        "r": 0,
        "end": null,
-       "txt": "3,95 € pièce dès 3"
+       "txt": "5,17 € pièce dès 3"
       },
       "ref": {
-       "id": "685360",
-       "art": "24833",
-       "tech": "4408030"
+       "id": "857514",
+       "art": "31540",
+       "tech": "4707541"
       }
      },
      {
-      "price": 1.78,
-      "pack": 1.69,
-      "article": "HAK brique pois chiches 380g",
+      "price": 3.32,
+      "pack": 2.49,
+      "article": "LU Scholiertje chocolat noir 150g",
       "ref": {
-       "id": "1258983",
-       "art": "39173",
-       "tech": "4880171"
+       "id": "1322492",
+       "art": "13753",
+       "tech": "4956847"
       }
      },
      {
-      "price": 3.08,
-      "pack": 2.39,
-      "article": "BONDUELLE pois chiches en boîte 310g",
+      "price": 3.98,
+      "pack": 1.99,
+      "article": "BONI chocolat noir Ivoorkust 80% 100g",
       "ref": {
-       "id": "82073",
-       "art": "24758",
-       "tech": "2940638"
+       "id": "1299061",
+       "art": "3005",
+       "tech": "4930678"
       }
      }
     ]
-   },
+   }
+  },
+  "pois-chiches": {
    "delhaize": {
     "price": 0.8,
     "article": "Delhaize pois chiches 1 kg",
@@ -3953,64 +3869,73 @@
       "url": "https://www.aldi.be/fr/produits/pois-chiches-ou-lentilles-pack-de-3-2071.html"
      }
     ]
-   }
-  },
-  "mayonnaise": {
+   },
    "colruyt": {
-    "price": 1.15,
-    "article": "EVERYDAY mayonnaise avec œufs 500ml",
-    "pack": 1.15,
-    "unitPrice": 2.3,
-    "unit": "l",
-    "walk": 11458,
+    "price": 0.85,
+    "article": "BONI PLAN'T pois chiches 200g",
+    "pack": 0.43,
+    "unitPrice": 2.135,
+    "unit": "kg",
+    "walk": 15020,
     "ref": {
-     "id": "9819",
-     "art": "13417",
-     "tech": "1400567"
+     "id": "555160",
+     "art": "14476",
+     "tech": "4188887"
     },
     "alts": [
      {
-      "price": 1.99,
-      "pack": 2.19,
-      "article": "DEVOS LEMMENS mayonnaise avec œufs 550ml",
+      "price": 1.25,
+      "pack": 1.25,
+      "article": "BIOITALIA pois chiches en boîte 400g",
       "ref": {
-       "id": "877",
-       "art": "13231",
-       "tech": "13231"
+       "id": "10688",
+       "art": "6756",
+       "tech": "1343538"
       }
      },
      {
-      "price": 2.93,
-      "pack": 4.39,
-      "article": "DEVOS LEMMENS mayonnaise œufs TD 750ml",
+      "price": 1.72,
+      "pack": 4.29,
+      "article": "BOGRAIN pois chiches Oro 1kg",
+      "deal": {
+       "k": "f",
+       "q": 3,
+       "d": 0.0793,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "3,95 € pièce dès 3"
+      },
       "ref": {
-       "id": "44958",
-       "art": "21528",
-       "tech": "2419993"
+       "id": "685360",
+       "art": "24833",
+       "tech": "4408030"
       }
      },
      {
-      "price": 2.94,
-      "pack": 2.65,
-      "article": "DEVOS LEMMENS mayonnaise œufs TD 450ml",
+      "price": 1.78,
+      "pack": 1.69,
+      "article": "HAK brique pois chiches 380g",
       "ref": {
-       "id": "39230",
-       "art": "13277",
-       "tech": "1789370"
+       "id": "1258983",
+       "art": "39173",
+       "tech": "4880171"
       }
      },
      {
-      "price": 4.32,
-      "pack": 2.59,
-      "article": "DEVOS LEMMENS mayonnaise œufs TD 300ml",
+      "price": 3.08,
+      "pack": 2.39,
+      "article": "BONDUELLE pois chiches en boîte 310g",
       "ref": {
-       "id": "285932",
-       "art": "16969",
-       "tech": "3695522"
+       "id": "82073",
+       "art": "24758",
+       "tech": "2940638"
       }
      }
     ]
-   },
+   }
+  },
+  "mayonnaise": {
    "delhaize": {
     "price": 1.65,
     "article": "DELHAIZE Mayonnaise, oeufs 30 cl",
@@ -4078,34 +4003,64 @@
       "url": "https://www.aldi.be/fr/produits/mayonnaise-a-lancienne-1431.html"
      }
     ]
-   }
-  },
-  "nutella": {
+   },
    "colruyt": {
-    "price": 3.66,
-    "article": "NUTELLA pâte à tartiner choco 1kg",
-    "pack": 4.88,
-    "unitPrice": 4.88,
-    "unit": "kg",
-    "walk": 16331,
+    "price": 1.15,
+    "article": "EVERYDAY mayonnaise avec œufs 500ml",
+    "pack": 1.15,
+    "unitPrice": 2.3,
+    "unit": "l",
+    "walk": 11458,
     "ref": {
-     "id": "928010",
-     "art": "23111",
-     "tech": "4764779"
+     "id": "9819",
+     "art": "13417",
+     "tech": "1400567"
     },
     "alts": [
      {
-      "price": 4.78,
-      "pack": 4.78,
-      "article": "NUTELLA pâte à tartiner choco 750g",
+      "price": 1.99,
+      "pack": 2.19,
+      "article": "DEVOS LEMMENS mayonnaise avec œufs 550ml",
       "ref": {
-       "id": "983497",
-       "art": "11684",
-       "tech": "4778754"
+       "id": "877",
+       "art": "13231",
+       "tech": "13231"
+      }
+     },
+     {
+      "price": 2.93,
+      "pack": 4.39,
+      "article": "DEVOS LEMMENS mayonnaise œufs TD 750ml",
+      "ref": {
+       "id": "44958",
+       "art": "21528",
+       "tech": "2419993"
+      }
+     },
+     {
+      "price": 2.94,
+      "pack": 2.65,
+      "article": "DEVOS LEMMENS mayonnaise œufs TD 450ml",
+      "ref": {
+       "id": "39230",
+       "art": "13277",
+       "tech": "1789370"
+      }
+     },
+     {
+      "price": 4.32,
+      "pack": 2.59,
+      "article": "DEVOS LEMMENS mayonnaise œufs TD 300ml",
+      "ref": {
+       "id": "285932",
+       "art": "16969",
+       "tech": "3695522"
       }
      }
     ]
-   },
+   }
+  },
+  "nutella": {
    "delhaize": {
     "price": 3.86,
     "article": "NUTELLA Pâte à tartiner, choco-noisettes 1 kg",
@@ -4161,73 +4116,34 @@
       "url": "https://www.aldi.be/fr/produits/pate-a-tartiner-aux-noisettes-3009628.html"
      }
     ]
-   }
-  },
-  "legumes-surg": {
+   },
    "colruyt": {
-    "price": 1.09,
-    "article": "BONI épinards en branches en porties 1,5kg",
-    "pack": 1.63,
-    "unitPrice": 1.087,
+    "price": 3.66,
+    "article": "NUTELLA pâte à tartiner choco 1kg",
+    "pack": 4.88,
+    "unitPrice": 4.88,
     "unit": "kg",
-    "walk": 15464,
+    "walk": 16331,
     "ref": {
-     "id": "2611",
-     "art": "30038",
-     "tech": "30038"
+     "id": "928010",
+     "art": "23111",
+     "tech": "4764779"
     },
     "alts": [
      {
-      "price": 1.31,
-      "pack": 0.59,
-      "article": "EVERYDAY épinards sauce de crème 450g",
+      "price": 4.78,
+      "pack": 4.78,
+      "article": "NUTELLA pâte à tartiner choco 750g",
       "ref": {
-       "id": "1065",
-       "art": "30013",
-       "tech": "30013"
-      }
-     },
-     {
-      "price": 1.39,
-      "pack": 1.39,
-      "article": "BONI groentenreepjes 1kg",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.0432,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "1,33 € pièce dès 3"
-      },
-      "ref": {
-       "id": "974",
-       "art": "30055",
-       "tech": "30055"
-      }
-     },
-     {
-      "price": 1.98,
-      "pack": 2.38,
-      "article": "IGLO gehakte épinards sauce de crème 1,2kg",
-      "ref": {
-       "id": "616436",
-       "art": "2066",
-       "tech": "4292496"
-      }
-     },
-     {
-      "price": 3.93,
-      "pack": 2.69,
-      "article": "EVERYDAY mini mix 36 st 684g",
-      "ref": {
-       "id": "868840",
-       "art": "16152",
-       "tech": "4721822"
+       "id": "983497",
+       "art": "11684",
+       "tech": "4778754"
       }
      }
     ]
-   },
+   }
+  },
+  "legumes-surg": {
    "delhaize": {
     "price": 1.12,
     "article": "DELHAIZE Epinards, feuilles, portions 1 kg",
@@ -4313,64 +4229,73 @@
       "url": "https://www.aldi.be/fr/produits/puree-depinards-3114.html"
      }
     ]
-   }
-  },
-  "frites": {
+   },
    "colruyt": {
-    "price": 1,
-    "article": "EVERYDAY frites 2,5kg",
-    "pack": 2.49,
-    "unitPrice": 0.996,
+    "price": 1.09,
+    "article": "BONI épinards en branches en porties 1,5kg",
+    "pack": 1.63,
+    "unitPrice": 1.087,
     "unit": "kg",
-    "walk": 14907,
+    "walk": 15464,
     "ref": {
-     "id": "115952",
-     "art": "24677",
-     "tech": "3053696"
+     "id": "2611",
+     "art": "30038",
+     "tech": "30038"
     },
     "alts": [
      {
-      "price": 1.19,
-      "pack": 1.19,
-      "article": "BONI frites 1kg",
+      "price": 1.31,
+      "pack": 0.59,
+      "article": "EVERYDAY épinards sauce de crème 450g",
       "ref": {
-       "id": "6675",
-       "art": "30267",
-       "tech": "30267"
+       "id": "1065",
+       "art": "30013",
+       "tech": "30013"
       }
      },
      {
-      "price": 1.29,
-      "pack": 2.58,
-      "article": "BONI frites fin 2kg",
+      "price": 1.39,
+      "pack": 1.39,
+      "article": "BONI groentenreepjes 1kg",
+      "deal": {
+       "k": "f",
+       "q": 3,
+       "d": 0.0432,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "1,33 € pièce dès 3"
+      },
       "ref": {
-       "id": "113343",
-       "art": "24659",
-       "tech": "3052553"
+       "id": "974",
+       "art": "30055",
+       "tech": "30055"
       }
      },
      {
-      "price": 3.04,
-      "pack": 3.19,
-      "article": "MCCAIN frites allumettes 1050g",
+      "price": 1.98,
+      "pack": 2.38,
+      "article": "IGLO gehakte épinards sauce de crème 1,2kg",
       "ref": {
-       "id": "1338080",
-       "art": "41914",
-       "tech": "4974596"
+       "id": "616436",
+       "art": "2066",
+       "tech": "4292496"
       }
      },
      {
-      "price": 4.56,
-      "pack": 7.29,
-      "article": "BELVIVA frites belge 1,6kg",
+      "price": 3.93,
+      "pack": 2.69,
+      "article": "EVERYDAY mini mix 36 st 684g",
       "ref": {
-       "id": "866031",
-       "art": "6324",
-       "tech": "4718519"
+       "id": "868840",
+       "art": "16152",
+       "tech": "4721822"
       }
      }
     ]
-   },
+   }
+  },
+  "frites": {
    "delhaize": {
     "price": 1.29,
     "article": "DELHAIZE Frites, pommes allumettes, surgelés 1 kg",
@@ -4483,44 +4408,64 @@
       "url": "https://www.aldi.be/fr/produits/frites-belges-3006769.html"
      }
     ]
-   }
-  },
-  "pizza": {
+   },
    "colruyt": {
-    "price": 1.47,
-    "article": "BONI Pizza Mozzarella 2x335g",
-    "pack": 2.82,
-    "unitPrice": 4.209,
+    "price": 1,
+    "article": "EVERYDAY frites 2,5kg",
+    "pack": 2.49,
+    "unitPrice": 0.996,
     "unit": "kg",
-    "walk": 17091,
+    "walk": 14907,
     "ref": {
-     "id": "1256888",
-     "art": "39045",
-     "tech": "4877420"
+     "id": "115952",
+     "art": "24677",
+     "tech": "3053696"
     },
     "alts": [
      {
-      "price": 4.54,
-      "pack": 5.45,
-      "article": "BONI pizza margherita deluxe 420g",
+      "price": 1.19,
+      "pack": 1.19,
+      "article": "BONI frites 1kg",
       "ref": {
-       "id": "696184",
-       "art": "26009",
-       "tech": "4425873"
+       "id": "6675",
+       "art": "30267",
+       "tech": "30267"
       }
      },
      {
-      "price": 6.08,
-      "pack": 5.99,
-      "article": "REPOMODORO Pizza Margherita 345g",
+      "price": 1.29,
+      "pack": 2.58,
+      "article": "BONI frites fin 2kg",
       "ref": {
-       "id": "1263644",
-       "art": "36530",
-       "tech": "4886553"
+       "id": "113343",
+       "art": "24659",
+       "tech": "3052553"
+      }
+     },
+     {
+      "price": 3.04,
+      "pack": 3.19,
+      "article": "MCCAIN frites allumettes 1050g",
+      "ref": {
+       "id": "1338080",
+       "art": "41914",
+       "tech": "4974596"
+      }
+     },
+     {
+      "price": 4.56,
+      "pack": 7.29,
+      "article": "BELVIVA frites belge 1,6kg",
+      "ref": {
+       "id": "866031",
+       "art": "6324",
+       "tech": "4718519"
       }
      }
     ]
-   },
+   }
+  },
+  "pizza": {
    "delhaize": {
     "price": 0.97,
     "article": "DELHAIZE Pizza, margherita 2 x 270 gr",
@@ -4570,54 +4515,44 @@
       "url": "https://www.aldi.be/fr/produits/pizza-quattro-formaggi-3006318.html"
      }
     ]
-   }
-  },
-  "glace": {
+   },
    "colruyt": {
-    "price": 1.19,
-    "article": "BONI Vanille glace 1,5L",
-    "pack": 1.78,
-    "unitPrice": 1.187,
-    "unit": "l",
-    "walk": 16170,
+    "price": 1.47,
+    "article": "BONI Pizza Mozzarella 2x335g",
+    "pack": 2.82,
+    "unitPrice": 4.209,
+    "unit": "kg",
+    "walk": 17091,
     "ref": {
-     "id": "1280191",
-     "art": "16967",
-     "tech": "4908454"
+     "id": "1256888",
+     "art": "39045",
+     "tech": "4877420"
     },
     "alts": [
      {
-      "price": 3.19,
-      "pack": 3.19,
-      "article": "OLA glace Originals Vanille Choco 1L",
+      "price": 4.54,
+      "pack": 5.45,
+      "article": "BONI pizza margherita deluxe 420g",
       "ref": {
-       "id": "1320271",
-       "art": "14021",
-       "tech": "4954471"
+       "id": "696184",
+       "art": "26009",
+       "tech": "4425873"
       }
      },
      {
-      "price": 3.74,
-      "pack": 2.99,
-      "article": "BONI glace Vanille Potje 8x100ml",
+      "price": 6.08,
+      "pack": 5.99,
+      "article": "REPOMODORO Pizza Margherita 345g",
       "ref": {
-       "id": "1302825",
-       "art": "25561",
-       "tech": "4934883"
-      }
-     },
-     {
-      "price": 10.89,
-      "pack": 5.01,
-      "article": "HÄAGEN-DAZS crème glacée vanille 460ml",
-      "ref": {
-       "id": "469028",
-       "art": "6722",
-       "tech": "4058573"
+       "id": "1263644",
+       "art": "36530",
+       "tech": "4886553"
       }
      }
     ]
-   },
+   }
+  },
+  "glace": {
    "delhaize": {
     "price": 2.09,
     "article": "DELHAIZE Crème glace, vanille 1 l",
@@ -4668,64 +4603,54 @@
     "unitPrice": 1.19,
     "unit": "l",
     "url": "https://www.aldi.be/fr/produits/creme-glacee-vanille-premium-7612.html"
-   }
-  },
-  "eau": {
+   },
    "colruyt": {
-    "price": 1.71,
-    "article": "EVERYDAY eau plate 2L",
-    "pack": 0.38,
-    "unitPrice": 0.19,
+    "price": 1.19,
+    "article": "BONI Vanille glace 1,5L",
+    "pack": 1.78,
+    "unitPrice": 1.187,
     "unit": "l",
-    "walk": 10420,
+    "walk": 16170,
     "ref": {
-     "id": "13305",
-     "art": "5125",
-     "tech": "1331384"
+     "id": "1280191",
+     "art": "16967",
+     "tech": "4908454"
     },
     "alts": [
      {
-      "price": 2.28,
-      "pack": 0.38,
-      "article": "BONI eau plate 1,5L",
+      "price": 3.19,
+      "pack": 3.19,
+      "article": "OLA glace Originals Vanille Choco 1L",
       "ref": {
-       "id": "422",
-       "art": "5091",
-       "tech": "5091"
+       "id": "1320271",
+       "art": "14021",
+       "tech": "4954471"
       }
      },
      {
-      "price": 2.61,
-      "pack": 1.45,
-      "article": "EVERYDAY eau plate 5L",
+      "price": 3.74,
+      "pack": 2.99,
+      "article": "BONI glace Vanille Potje 8x100ml",
       "ref": {
-       "id": "9745",
-       "art": "5039",
-       "tech": "1124241"
+       "id": "1302825",
+       "art": "25561",
+       "tech": "4934883"
       }
      },
      {
-      "price": 2.61,
-      "pack": 0.29,
-      "article": "CRISTALINE eau plate 1L",
+      "price": 10.89,
+      "pack": 5.01,
+      "article": "HÄAGEN-DAZS crème glacée vanille 460ml",
       "ref": {
-       "id": "995270",
-       "art": "20971",
-       "tech": "4781624"
-      }
-     },
-     {
-      "price": 7.2,
-      "pack": 1,
-      "article": "BRU léger pétillante eau 1,25L",
-      "ref": {
-       "id": "419",
-       "art": "5084",
-       "tech": "5084"
+       "id": "469028",
+       "art": "6722",
+       "tech": "4058573"
       }
      }
     ]
-   },
+   }
+  },
+  "eau": {
    "delhaize": {
     "price": 7.7,
     "article": "SPA Eau minérale naturelle, plate, 10 L 10 l",
@@ -4823,54 +4748,64 @@
       "url": "https://www.aldi.be/fr/produits/eau-minerale-avec-bouchon-de-sport-12-pcs-7928.html"
      }
     ]
-   }
-  },
-  "eau-gaz": {
+   },
    "colruyt": {
-    "price": 1.92,
-    "article": "EVERYDAY eau pétillante 1,5L",
-    "pack": 0.32,
-    "unitPrice": 0.213,
+    "price": 1.71,
+    "article": "EVERYDAY eau plate 2L",
+    "pack": 0.38,
+    "unitPrice": 0.19,
     "unit": "l",
-    "walk": 10450,
+    "walk": 10420,
     "ref": {
-     "id": "432",
-     "art": "5135",
-     "tech": "5135"
+     "id": "13305",
+     "art": "5125",
+     "tech": "1331384"
     },
     "alts": [
      {
-      "price": 3.14,
-      "pack": 2.09,
-      "article": "ORDAL eau pétillante verre 6x1L",
+      "price": 2.28,
+      "pack": 0.38,
+      "article": "BONI eau plate 1,5L",
       "ref": {
-       "id": "636244",
-       "art": "20702",
-       "tech": "4326132"
+       "id": "422",
+       "art": "5091",
+       "tech": "5091"
       }
      },
      {
-      "price": 4.41,
-      "pack": 0.49,
-      "article": "BONI eau pétillante 1L",
+      "price": 2.61,
+      "pack": 1.45,
+      "article": "EVERYDAY eau plate 5L",
       "ref": {
-       "id": "452834",
-       "art": "5727",
-       "tech": "4032676"
+       "id": "9745",
+       "art": "5039",
+       "tech": "1124241"
       }
      },
      {
-      "price": 11.03,
-      "pack": 1.41,
-      "article": "VICHY CELESTINS eau pétillante 1,15L",
+      "price": 2.61,
+      "pack": 0.29,
+      "article": "CRISTALINE eau plate 1L",
       "ref": {
-       "id": "784752",
-       "art": "12213",
-       "tech": "4584747"
+       "id": "995270",
+       "art": "20971",
+       "tech": "4781624"
+      }
+     },
+     {
+      "price": 7.2,
+      "pack": 1,
+      "article": "BRU léger pétillante eau 1,25L",
+      "ref": {
+       "id": "419",
+       "art": "5084",
+       "tech": "5084"
       }
      }
     ]
-   },
+   }
+  },
+  "eau-gaz": {
    "delhaize": {
     "price": 6.29,
     "article": "SPA Eau Minérale, pétillante Intense 6 x 1,5 l",
@@ -4968,44 +4903,54 @@
       "url": "https://www.aldi.be/fr/produits/eau-gazeuse-a-la-framboise-et-a-la-fraise-3011039.html"
      }
     ]
-   }
-  },
-  "jus": {
+   },
    "colruyt": {
-    "price": 1.23,
-    "article": "EVERYDAY jus d'orange brique 1L",
-    "pack": 1.23,
-    "unitPrice": 1.23,
+    "price": 1.92,
+    "article": "EVERYDAY eau pétillante 1,5L",
+    "pack": 0.32,
+    "unitPrice": 0.213,
     "unit": "l",
-    "walk": 10145,
+    "walk": 10450,
     "ref": {
-     "id": "1455",
-     "art": "19668",
-     "tech": "19668"
+     "id": "432",
+     "art": "5135",
+     "tech": "5135"
     },
     "alts": [
      {
-      "price": 1.29,
-      "pack": 2.58,
-      "article": "BONI jus d'orange brique 10x20cl",
+      "price": 3.14,
+      "pack": 2.09,
+      "article": "ORDAL eau pétillante verre 6x1L",
       "ref": {
-       "id": "1317880",
-       "art": "41327",
-       "tech": "4951510"
+       "id": "636244",
+       "art": "20702",
+       "tech": "4326132"
       }
      },
      {
-      "price": 1.66,
-      "pack": 2.49,
-      "article": "BONI jus d'orange PET 1,5L",
+      "price": 4.41,
+      "pack": 0.49,
+      "article": "BONI eau pétillante 1L",
       "ref": {
-       "id": "189955",
-       "art": "15619",
-       "tech": "3465895"
+       "id": "452834",
+       "art": "5727",
+       "tech": "4032676"
+      }
+     },
+     {
+      "price": 11.03,
+      "pack": 1.41,
+      "article": "VICHY CELESTINS eau pétillante 1,15L",
+      "ref": {
+       "id": "784752",
+       "art": "12213",
+       "tech": "4584747"
       }
      }
     ]
-   },
+   }
+  },
+  "jus": {
    "delhaize": {
     "price": 1.3,
     "article": "DELHAIZE Jus d'orange 10 x 20 cl",
@@ -5058,44 +5003,44 @@
       "url": "https://www.aldi.be/fr/produits/jus-dorange-premium-6902.html"
      }
     ]
-   }
-  },
-  "coca": {
+   },
    "colruyt": {
-    "price": 2.96,
-    "article": "COCA-COLA Regular Original Taste 2L",
-    "pack": 2.99,
-    "unitPrice": 1.495,
+    "price": 1.23,
+    "article": "EVERYDAY jus d'orange brique 1L",
+    "pack": 1.23,
+    "unitPrice": 1.23,
     "unit": "l",
-    "walk": 10571,
+    "walk": 10145,
     "ref": {
-     "id": "380",
-     "art": "5055",
-     "tech": "5055"
+     "id": "1455",
+     "art": "19668",
+     "tech": "19668"
     },
     "alts": [
      {
-      "price": 3.19,
-      "pack": 2.42,
-      "article": "COCA-COLA Regular Original Taste 1,5L",
+      "price": 1.29,
+      "pack": 2.58,
+      "article": "BONI jus d'orange brique 10x20cl",
       "ref": {
-       "id": "103333",
-       "art": "42810",
-       "tech": "3096343"
+       "id": "1317880",
+       "art": "41327",
+       "tech": "4951510"
       }
      },
      {
-      "price": 7.75,
-      "pack": 18.79,
-      "article": "COCA-COLA Regular Orig.Taste casier 24x20cl",
+      "price": 1.66,
+      "pack": 2.49,
+      "article": "BONI jus d'orange PET 1,5L",
       "ref": {
-       "id": "435",
-       "art": "5142",
-       "tech": "5142"
+       "id": "189955",
+       "art": "15619",
+       "tech": "3465895"
       }
      }
     ]
-   },
+   }
+  },
+  "coca": {
    "delhaize": {
     "price": 3.61,
     "article": "COCA-COLA Cola, regular, PET 4 x 1 l",
@@ -5157,55 +5102,44 @@
     "promo": "promo",
     "until": "2026-12-12",
     "promoOnly": true
+   },
+   "colruyt": {
+    "price": 2.96,
+    "article": "COCA-COLA Regular Original Taste 2L",
+    "pack": 2.99,
+    "unitPrice": 1.495,
+    "unit": "l",
+    "walk": 10571,
+    "ref": {
+     "id": "380",
+     "art": "5055",
+     "tech": "5055"
+    },
+    "alts": [
+     {
+      "price": 3.19,
+      "pack": 2.42,
+      "article": "COCA-COLA Regular Original Taste 1,5L",
+      "ref": {
+       "id": "103333",
+       "art": "42810",
+       "tech": "3096343"
+      }
+     },
+     {
+      "price": 7.75,
+      "pack": 18.79,
+      "article": "COCA-COLA Regular Orig.Taste casier 24x20cl",
+      "ref": {
+       "id": "435",
+       "art": "5142",
+       "tech": "5142"
+      }
+     }
+    ]
    }
   },
   "biere": {
-   "colruyt": {
-    "price": 11.74,
-    "article": "Jupiler pils 5,2% casier 24x33cl",
-    "pack": 15.5,
-    "unitPrice": 1.957,
-    "unit": "l",
-    "url": "https://www.colruyt.be/nl/producten/5037",
-    "promo": "percentage",
-    "until": "2026-12-15",
-    "regular": {
-     "price": 14.69,
-     "article": "JUPILER pils 5,2% casier 24x33cl",
-     "pack": 19.39,
-     "unitPrice": 2.448,
-     "unit": "l",
-     "walk": 10388,
-     "ref": {
-      "id": "8174",
-      "art": "5037",
-      "tech": "1165525"
-     },
-     "promo": true,
-     "until": null,
-     "alts": [
-      {
-       "price": 15.29,
-       "pack": 15.29,
-       "article": "JUPILER pils 5,2% casier 24x25cl",
-       "deal": {
-        "k": "f",
-        "q": 2,
-        "d": 0.1635,
-        "m": 0,
-        "r": 0,
-        "end": null,
-        "txt": "12,79 € pièce dès 2"
-       },
-       "ref": {
-        "id": "375",
-        "art": "5030",
-        "tech": "5030"
-       }
-      }
-     ]
-    }
-   },
    "delhaize": {
     "price": 11.75,
     "article": "Jupiler Blond bière | pils | 5,2% alc. | Jumbo | casier 24 x 33 cl",
@@ -5280,9 +5214,95 @@
       "url": "https://www.aldi.be/fr/produits/pils-3011015.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 14.69,
+    "article": "JUPILER pils 5,2% casier 24x33cl",
+    "pack": 19.39,
+    "unitPrice": 2.448,
+    "unit": "l",
+    "walk": 10388,
+    "ref": {
+     "id": "8174",
+     "art": "5037",
+     "tech": "1165525"
+    },
+    "promo": true,
+    "until": null,
+    "alts": [
+     {
+      "price": 15.29,
+      "pack": 15.29,
+      "article": "JUPILER pils 5,2% casier 24x25cl",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.1635,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "12,79 € pièce dès 2"
+      },
+      "ref": {
+       "id": "375",
+       "art": "5030",
+       "tech": "5030"
+      }
+     }
+    ]
    }
   },
   "pq": {
+   "delhaize": {
+    "price": 4.79,
+    "article": "NALYS Papier toilette, soft, eco, family Pack 18 pc",
+    "pack": 7.19,
+    "unitPrice": 0.399,
+    "unit": "pc",
+    "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Soft-Eco-Family-Pack/p/S2016042003646030000",
+    "alts": [
+     {
+      "price": 4.99,
+      "pack": 4.99,
+      "article": "DELHAIZE Papier Toilette, confort, 2 plis, eco 12 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-Confort-2-plis-Eco/p/S2023111500730040000"
+     },
+     {
+      "price": 5.38,
+      "pack": 2.69,
+      "article": "DELHAIZE Papier Toilette, 4 plis, eco 6 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-4-plis-Eco/p/S2025032400833350000"
+     },
+     {
+      "price": 7.2,
+      "pack": 14.39,
+      "article": "SCOTTEX Papier toilette, regular, decor, eco 24 pc",
+      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Regular-Decor-Eco/p/S2021012700501530000"
+     },
+     {
+      "price": 8.79,
+      "pack": 6.59,
+      "article": "COSYNEL Papier toilette, bleu, eco 9 pc",
+      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Bleu-Eco/p/S2015041300189920000"
+     }
+    ]
+   },
+   "aldi": {
+    "price": 4.29,
+    "article": "SUBLIMO Papier toilette confort, 12 pcs le paquet",
+    "pack": 4.29,
+    "unitPrice": 0.358,
+    "unit": "pc",
+    "url": "https://www.aldi.be/fr/produits/papier-toilette-confort-12-pcs-2778.html",
+    "alts": [
+     {
+      "price": 4.73,
+      "pack": 3.55,
+      "article": "SUBLIMO Papier toilette avec motif, 9 pcs 9 pcs, le paquet",
+      "url": "https://www.aldi.be/fr/produits/papier-toilette-avec-motif-9-pcs-3004320.html"
+     }
+    ]
+   },
    "colruyt": {
     "price": 3.84,
     "article": "EVERYDAY papier toilette sterk 3l 180v 12r",
@@ -5337,59 +5357,37 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 4.79,
-    "article": "NALYS Papier toilette, soft, eco, family Pack 18 pc",
-    "pack": 7.19,
-    "unitPrice": 0.399,
-    "unit": "pc",
-    "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Soft-Eco-Family-Pack/p/S2016042003646030000",
-    "alts": [
-     {
-      "price": 4.99,
-      "pack": 4.99,
-      "article": "DELHAIZE Papier Toilette, confort, 2 plis, eco 12 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-Confort-2-plis-Eco/p/S2023111500730040000"
-     },
-     {
-      "price": 5.38,
-      "pack": 2.69,
-      "article": "DELHAIZE Papier Toilette, 4 plis, eco 6 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-4-plis-Eco/p/S2025032400833350000"
-     },
-     {
-      "price": 7.2,
-      "pack": 14.39,
-      "article": "SCOTTEX Papier toilette, regular, decor, eco 24 pc",
-      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Regular-Decor-Eco/p/S2021012700501530000"
-     },
-     {
-      "price": 8.79,
-      "pack": 6.59,
-      "article": "COSYNEL Papier toilette, bleu, eco 9 pc",
-      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Bleu-Eco/p/S2015041300189920000"
-     }
-    ]
-   },
-   "aldi": {
-    "price": 4.29,
-    "article": "SUBLIMO Papier toilette confort, 12 pcs le paquet",
-    "pack": 4.29,
-    "unitPrice": 0.358,
-    "unit": "pc",
-    "url": "https://www.aldi.be/fr/produits/papier-toilette-confort-12-pcs-2778.html",
-    "alts": [
-     {
-      "price": 4.73,
-      "pack": 3.55,
-      "article": "SUBLIMO Papier toilette avec motif, 9 pcs 9 pcs, le paquet",
-      "url": "https://www.aldi.be/fr/produits/papier-toilette-avec-motif-9-pcs-3004320.html"
-     }
-    ]
    }
   },
   "essuie-tout": {
+   "delhaize": {
+    "price": 2.85,
+    "article": "DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc",
+    "pack": 2.85,
+    "unitPrice": 0.713,
+    "unit": "pc",
+    "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-4x64-Feuillles-3plis-Eco/p/S2023021000680470000",
+    "alts": [
+     {
+      "price": 4.12,
+      "pack": 3.09,
+      "article": "LOTUS 3 Rouleaux, essuie-Tout, 2 Plis 3 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/3-Rouleaux-Essuie-Tout-2-Plis/p/S2024012300745970000"
+     },
+     {
+      "price": 4.18,
+      "pack": 2.09,
+      "article": "DELHAIZE Essuie-tout, ultra, decor, 3 plis, eco 2 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-Ultra-Decor-3-plis-Eco/p/S2015091800395230000"
+     },
+     {
+      "price": 4.7,
+      "pack": 7.05,
+      "article": "OKAY Essuie-tout, original, eco 6 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-Original-Eco/p/S2012011100185290000"
+     }
+    ]
+   },
    "colruyt": {
     "price": 2.72,
     "article": "BONI essuie-tout classic 3l 64v 6r",
@@ -5443,81 +5441,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 2.85,
-    "article": "DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc",
-    "pack": 2.85,
-    "unitPrice": 0.713,
-    "unit": "pc",
-    "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-4x64-Feuillles-3plis-Eco/p/S2023021000680470000",
-    "alts": [
-     {
-      "price": 4.12,
-      "pack": 3.09,
-      "article": "LOTUS 3 Rouleaux, essuie-Tout, 2 Plis 3 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/3-Rouleaux-Essuie-Tout-2-Plis/p/S2024012300745970000"
-     },
-     {
-      "price": 4.18,
-      "pack": 2.09,
-      "article": "DELHAIZE Essuie-tout, ultra, decor, 3 plis, eco 2 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-Ultra-Decor-3-plis-Eco/p/S2015091800395230000"
-     },
-     {
-      "price": 4.7,
-      "pack": 7.05,
-      "article": "OKAY Essuie-tout, original, eco 6 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Essuie-tout/Essuie-tout-Original-Eco/p/S2012011100185290000"
-     }
-    ]
    }
   },
   "dentifrice": {
-   "colruyt": {
-    "price": 0.35,
-    "article": "BONI dentifrice coolmint 125ml",
-    "pack": 0.59,
-    "unitPrice": 4.72,
-    "unit": "l",
-    "walk": 3876,
-    "ref": {
-     "id": "1284980",
-     "art": "378158",
-     "tech": "4913868"
-    },
-    "alts": [
-     {
-      "price": 1.99,
-      "pack": 1.99,
-      "article": "SIGNAL dentifrice noir adem 75ml",
-      "ref": {
-       "id": "971080",
-       "art": "378070",
-       "tech": "4775351"
-      }
-     },
-     {
-      "price": 2.84,
-      "pack": 3.79,
-      "article": "SIGNAL dentifrice Protection Caries 100ml",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.4934,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "1,92 € pièce dès 3"
-      },
-      "ref": {
-       "id": "971093",
-       "art": "378117",
-       "tech": "4775364"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 2.15,
     "article": "Oral-B dentifrice | Professional protection 7,5 cl",
@@ -5565,73 +5491,53 @@
       "url": "https://www.aldi.be/fr/produits/dentifrice-haleine-pure-3014102.html"
      }
     ]
-   }
-  },
-  "gel-douche": {
+   },
    "colruyt": {
-    "price": 0.6,
-    "article": "EVERYDAY gel douche Marine 300ml",
-    "pack": 0.71,
-    "unitPrice": 2.38,
+    "price": 0.35,
+    "article": "BONI dentifrice coolmint 125ml",
+    "pack": 0.59,
+    "unitPrice": 4.72,
     "unit": "l",
-    "walk": 2342,
+    "walk": 3876,
     "ref": {
-     "id": "865305",
-     "art": "3052",
-     "tech": "4717432"
+     "id": "1284980",
+     "art": "378158",
+     "tech": "4913868"
     },
     "alts": [
      {
-      "price": 0.61,
-      "pack": 1.22,
-      "article": "BONI gel douche noir 500ml",
+      "price": 1.99,
+      "pack": 1.99,
+      "article": "SIGNAL dentifrice noir adem 75ml",
       "ref": {
-       "id": "1312177",
-       "art": "40435",
-       "tech": "4945193"
+       "id": "971080",
+       "art": "378070",
+       "tech": "4775351"
       }
      },
      {
-      "price": 1.34,
-      "pack": 2.14,
-      "article": "SUNLIGHT gel douche 0% 400ml",
-      "ref": {
-       "id": "1287459",
-       "art": "4454",
-       "tech": "4917049"
-      }
-     },
-     {
-      "price": 1.71,
-      "pack": 2.15,
-      "article": "TAHITI gel douche coconut milk 315ml",
+      "price": 2.84,
+      "pack": 3.79,
+      "article": "SIGNAL dentifrice Protection Caries 100ml",
       "deal": {
        "k": "f",
-       "q": 4,
-       "d": 0.4884,
+       "q": 3,
+       "d": 0.4934,
        "m": 0,
        "r": 0,
        "end": null,
-       "txt": "1,10 € pièce dès 4"
+       "txt": "1,92 € pièce dès 3"
       },
       "ref": {
-       "id": "1284778",
-       "art": "2351",
-       "tech": "4913591"
-      }
-     },
-     {
-      "price": 1.76,
-      "pack": 5.29,
-      "article": "PALMOLIVE gel douche lait & miel 750ml",
-      "ref": {
-       "id": "1190279",
-       "art": "23421",
-       "tech": "4834562"
+       "id": "971093",
+       "art": "378117",
+       "tech": "4775364"
       }
      }
     ]
-   },
+   }
+  },
+  "gel-douche": {
    "delhaize": {
     "price": 1.71,
     "article": "TAHITI Gel douche, coco 31,5 cl",
@@ -5710,82 +5616,73 @@
     "promo": "promo",
     "until": "2026-12-15",
     "promoOnly": true
-   }
-  },
-  "shampoing": {
+   },
    "colruyt": {
-    "price": 0.29,
-    "article": "EVERYDAY shampoo oranjebloesem 500ml",
-    "pack": 0.49,
-    "unitPrice": 0.98,
+    "price": 0.6,
+    "article": "EVERYDAY gel douche Marine 300ml",
+    "pack": 0.71,
+    "unitPrice": 2.38,
     "unit": "l",
-    "walk": 2520,
+    "walk": 2342,
     "ref": {
-     "id": "87928",
-     "art": "4251",
-     "tech": "2988753"
+     "id": "865305",
+     "art": "3052",
+     "tech": "4717432"
     },
     "alts": [
      {
-      "price": 3.4,
-      "pack": 4.99,
-      "article": "SYOSS shampoo intense repair 440ml",
+      "price": 0.61,
+      "pack": 1.22,
+      "article": "BONI gel douche noir 500ml",
+      "ref": {
+       "id": "1312177",
+       "art": "40435",
+       "tech": "4945193"
+      }
+     },
+     {
+      "price": 1.34,
+      "pack": 2.14,
+      "article": "SUNLIGHT gel douche 0% 400ml",
+      "ref": {
+       "id": "1287459",
+       "art": "4454",
+       "tech": "4917049"
+      }
+     },
+     {
+      "price": 1.71,
+      "pack": 2.15,
+      "article": "TAHITI gel douche coconut milk 315ml",
       "deal": {
        "k": "f",
-       "q": 2,
-       "d": 0.501,
+       "q": 4,
+       "d": 0.4884,
        "m": 0,
        "r": 0,
        "end": null,
-       "txt": "2,49 € pièce dès 2"
+       "txt": "1,10 € pièce dès 4"
       },
       "ref": {
-       "id": "1253115",
-       "art": "26184",
-       "tech": "4871667"
+       "id": "1284778",
+       "art": "2351",
+       "tech": "4913591"
       }
      },
      {
-      "price": 3.83,
-      "pack": 4.98,
-      "article": "ULTRA DOUX shampoo miel/avoine 390ml",
+      "price": 1.76,
+      "pack": 5.29,
+      "article": "PALMOLIVE gel douche lait & miel 750ml",
       "ref": {
-       "id": "1257754",
-       "art": "39085",
-       "tech": "4878391"
-      }
-     },
-     {
-      "price": 3.91,
-      "pack": 3.91,
-      "article": "ULTRA DOUX shampoo grape moisture 300ml",
-      "ref": {
-       "id": "1322111",
-       "art": "5056",
-       "tech": "4956396"
-      }
-     },
-     {
-      "price": 4.19,
-      "pack": 5.59,
-      "article": "PANTENE shampoo classic 400ml",
-      "deal": {
-       "k": "f",
-       "q": 6,
-       "d": 0.415,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "3,27 € pièce dès 6"
-      },
-      "ref": {
-       "id": "1228310",
-       "art": "38239",
-       "tech": "4845382"
+       "id": "1190279",
+       "art": "23421",
+       "tech": "4834562"
       }
      }
     ]
-   },
+   }
+  },
+  "shampoing": {
    "delhaize": {
     "price": 2.95,
     "article": "Ultra Doux avocat | Shampoo | EcoPack 25 cl",
@@ -5865,9 +5762,120 @@
       "url": "https://www.aldi.be/fr/produits/shampoing-3010708.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 0.29,
+    "article": "EVERYDAY shampoo oranjebloesem 500ml",
+    "pack": 0.49,
+    "unitPrice": 0.98,
+    "unit": "l",
+    "walk": 2520,
+    "ref": {
+     "id": "87928",
+     "art": "4251",
+     "tech": "2988753"
+    },
+    "alts": [
+     {
+      "price": 3.4,
+      "pack": 4.99,
+      "article": "SYOSS shampoo intense repair 440ml",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.501,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "2,49 € pièce dès 2"
+      },
+      "ref": {
+       "id": "1253115",
+       "art": "26184",
+       "tech": "4871667"
+      }
+     },
+     {
+      "price": 3.83,
+      "pack": 4.98,
+      "article": "ULTRA DOUX shampoo miel/avoine 390ml",
+      "ref": {
+       "id": "1257754",
+       "art": "39085",
+       "tech": "4878391"
+      }
+     },
+     {
+      "price": 3.91,
+      "pack": 3.91,
+      "article": "ULTRA DOUX shampoo grape moisture 300ml",
+      "ref": {
+       "id": "1322111",
+       "art": "5056",
+       "tech": "4956396"
+      }
+     },
+     {
+      "price": 4.19,
+      "pack": 5.59,
+      "article": "PANTENE shampoo classic 400ml",
+      "deal": {
+       "k": "f",
+       "q": 6,
+       "d": 0.415,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "3,27 € pièce dès 6"
+      },
+      "ref": {
+       "id": "1228310",
+       "art": "38239",
+       "tech": "4845382"
+      }
+     }
+    ]
    }
   },
   "deodorant": {
+   "delhaize": {
+    "price": 2.59,
+    "article": "FA Deo, divine Moments 15 cl",
+    "pack": 2.59,
+    "unitPrice": 17.267,
+    "unit": "l",
+    "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-femmes/Deo-Divine-Moments/p/S2017030903695240000",
+    "alts": [
+     {
+      "price": 3.34,
+      "pack": 4.45,
+      "article": "SANEX Deo, mannen, a la pierre d'aluin 20 cl",
+      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-hommes/Deo-Mannen-A-la-pierre-d-aluin/p/S2016020203624120000"
+     },
+     {
+      "price": 7.57,
+      "pack": 5.05,
+      "article": "DOVE Deospray, original 10 cl",
+      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-femmes/Deospray-Original/p/S2026033100951210000"
+     }
+    ]
+   },
+   "aldi": {
+    "price": 1.19,
+    "article": "LACURA Déodorant 200 ml",
+    "pack": 1.59,
+    "unitPrice": 7.95,
+    "unit": "l",
+    "url": "https://www.aldi.be/fr/produits/deodorant-2308.html",
+    "alts": [
+     {
+      "price": 3.19,
+      "pack": 3.19,
+      "article": "DOVE Déodorant 150 ml",
+      "url": "https://www.aldi.be/fr/produits/deodorant-3005061.html"
+     }
+    ]
+   },
    "colruyt": {
     "price": 1.19,
     "article": "BONI deo Woman fris gevoel 200ml",
@@ -5912,82 +5920,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 2.59,
-    "article": "FA Deo, divine Moments 15 cl",
-    "pack": 2.59,
-    "unitPrice": 17.267,
-    "unit": "l",
-    "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-femmes/Deo-Divine-Moments/p/S2017030903695240000",
-    "alts": [
-     {
-      "price": 3.34,
-      "pack": 4.45,
-      "article": "SANEX Deo, mannen, a la pierre d'aluin 20 cl",
-      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-hommes/Deo-Mannen-A-la-pierre-d-aluin/p/S2016020203624120000"
-     },
-     {
-      "price": 7.57,
-      "pack": 5.05,
-      "article": "DOVE Deospray, original 10 cl",
-      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Deodorants/Deospray-femmes/Deospray-Original/p/S2026033100951210000"
-     }
-    ]
-   },
-   "aldi": {
-    "price": 1.19,
-    "article": "LACURA Déodorant 200 ml",
-    "pack": 1.59,
-    "unitPrice": 7.95,
-    "unit": "l",
-    "url": "https://www.aldi.be/fr/produits/deodorant-2308.html",
-    "alts": [
-     {
-      "price": 3.19,
-      "pack": 3.19,
-      "article": "DOVE Déodorant 150 ml",
-      "url": "https://www.aldi.be/fr/produits/deodorant-3005061.html"
-     }
-    ]
    }
   },
   "mouchoirs": {
-   "colruyt": {
-    "price": 0.39,
-    "article": "EVERYDAY mouchoirs box 2l 150st",
-    "pack": 0.59,
-    "unitPrice": 0.004,
-    "unit": "pc",
-    "walk": 10619,
-    "ref": {
-     "id": "623",
-     "art": "6814",
-     "tech": "6814"
-    },
-    "alts": [
-     {
-      "price": 1.83,
-      "pack": 1.1,
-      "article": "BONI mouchoirs 3 lagen Cube 60st",
-      "ref": {
-       "id": "1048216",
-       "art": "9929",
-       "tech": "4799022"
-      }
-     },
-     {
-      "price": 1.89,
-      "pack": 2.42,
-      "article": "KLEENEX mouchoirs family box 128st",
-      "ref": {
-       "id": "756406",
-       "art": "9921",
-       "tech": "4531222"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 0.4,
     "article": "DELHAIZE Mouchoirs, boite, 2-plis 200 pc",
@@ -6029,9 +5964,73 @@
     "unitPrice": 0.008,
     "unit": "pc",
     "url": "https://www.aldi.be/fr/produits/mouchoirs-120-pcs-3008248.html"
+   },
+   "colruyt": {
+    "price": 0.39,
+    "article": "EVERYDAY mouchoirs box 2l 150st",
+    "pack": 0.59,
+    "unitPrice": 0.004,
+    "unit": "pc",
+    "walk": 10619,
+    "ref": {
+     "id": "623",
+     "art": "6814",
+     "tech": "6814"
+    },
+    "alts": [
+     {
+      "price": 1.83,
+      "pack": 1.1,
+      "article": "BONI mouchoirs 3 lagen Cube 60st",
+      "ref": {
+       "id": "1048216",
+       "art": "9929",
+       "tech": "4799022"
+      }
+     },
+     {
+      "price": 1.89,
+      "pack": 2.42,
+      "article": "KLEENEX mouchoirs family box 128st",
+      "ref": {
+       "id": "756406",
+       "art": "9921",
+       "tech": "4531222"
+      }
+     }
+    ]
    }
   },
   "lessive": {
+   "aldi": {
+    "price": 2.87,
+    "article": "Lessive liquide 50 wasbeurten",
+    "pack": 3.59,
+    "unitPrice": 0.072,
+    "unit": "dose",
+    "alts": [
+     {
+      "price": 4.31,
+      "pack": 3.99,
+      "article": "Lessive pour donkere was 37 wasbeurten"
+     },
+     {
+      "price": 5.62,
+      "pack": 8.99,
+      "article": "Lessive liquide 64 wasbeurten"
+     },
+     {
+      "price": 5.7,
+      "pack": 3.99,
+      "article": "Lessive liquide short cycle 28 wasbeurten"
+     },
+     {
+      "price": 5.88,
+      "pack": 5.59,
+      "article": "Lessive liquide 38 wasbeurten"
+     }
+    ]
+   },
    "colruyt": {
     "price": 3.03,
     "article": "EVERYDAY lessive white 45d 2,475L",
@@ -6095,92 +6094,9 @@
       }
      }
     ]
-   },
-   "aldi": {
-    "price": 2.87,
-    "article": "Lessive liquide 50 wasbeurten",
-    "pack": 3.59,
-    "unitPrice": 0.072,
-    "unit": "dose",
-    "alts": [
-     {
-      "price": 4.31,
-      "pack": 3.99,
-      "article": "Lessive pour donkere was 37 wasbeurten"
-     },
-     {
-      "price": 5.62,
-      "pack": 8.99,
-      "article": "Lessive liquide 64 wasbeurten"
-     },
-     {
-      "price": 5.7,
-      "pack": 3.99,
-      "article": "Lessive liquide short cycle 28 wasbeurten"
-     },
-     {
-      "price": 5.88,
-      "pack": 5.59,
-      "article": "Lessive liquide 38 wasbeurten"
-     }
-    ]
    }
   },
   "vaisselle": {
-   "colruyt": {
-    "price": 0.43,
-    "article": "ACTAE liquide vaisselle citron 1L",
-    "pack": 0.85,
-    "unitPrice": 0.85,
-    "unit": "l",
-    "walk": 9024,
-    "ref": {
-     "id": "1334023",
-     "art": "11335",
-     "tech": "4970134"
-    },
-    "alts": [
-     {
-      "price": 0.89,
-      "pack": 1.33,
-      "article": "BONI liquide vaisselle original 750ml",
-      "ref": {
-       "id": "1164014",
-       "art": "15937",
-       "tech": "4827227"
-      }
-     },
-     {
-      "price": 4.1,
-      "pack": 3.69,
-      "article": "ECOVER liquide vaisselle zero 450ml",
-      "ref": {
-       "id": "349714",
-       "art": "14125",
-       "tech": "3868410"
-      }
-     },
-     {
-      "price": 4.35,
-      "pack": 4.35,
-      "article": "FROSCH liquide vaisselle Aloe Vera 500ml",
-      "deal": {
-       "k": "f",
-       "q": 2,
-       "d": 0.5011,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "2,17 € pièce dès 2"
-      },
-      "ref": {
-       "id": "1154303",
-       "art": "10561",
-       "tech": "4824920"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 0.43,
     "article": "DELHAIZE Liquide vaisselle, citron 1 l",
@@ -6241,46 +6157,63 @@
       "article": "Liquide vaisselle 2 x 730 ml"
      }
     ]
+   },
+   "colruyt": {
+    "price": 0.43,
+    "article": "ACTAE liquide vaisselle citron 1L",
+    "pack": 0.85,
+    "unitPrice": 0.85,
+    "unit": "l",
+    "walk": 9024,
+    "ref": {
+     "id": "1334023",
+     "art": "11335",
+     "tech": "4970134"
+    },
+    "alts": [
+     {
+      "price": 0.89,
+      "pack": 1.33,
+      "article": "BONI liquide vaisselle original 750ml",
+      "ref": {
+       "id": "1164014",
+       "art": "15937",
+       "tech": "4827227"
+      }
+     },
+     {
+      "price": 4.1,
+      "pack": 3.69,
+      "article": "ECOVER liquide vaisselle zero 450ml",
+      "ref": {
+       "id": "349714",
+       "art": "14125",
+       "tech": "3868410"
+      }
+     },
+     {
+      "price": 4.35,
+      "pack": 4.35,
+      "article": "FROSCH liquide vaisselle Aloe Vera 500ml",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.5011,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "2,17 € pièce dès 2"
+      },
+      "ref": {
+       "id": "1154303",
+       "art": "10561",
+       "tech": "4824920"
+      }
+     }
+    ]
    }
   },
   "tablettes-lv": {
-   "colruyt": {
-    "price": 8,
-    "article": "Finish Quantum vaatwas tabs regular 31st",
-    "pack": 6.2,
-    "unitPrice": 0.2,
-    "unit": "pc",
-    "url": "https://www.colruyt.be/nl/producten/3922",
-    "promo": "one_plus_one",
-    "until": "2026-12-15",
-    "regular": {
-     "price": 15.99,
-     "article": "FINISH QUANTUM vaatwas tabs regular 31st",
-     "pack": 12.39,
-     "unitPrice": 0.4,
-     "unit": "pc",
-     "walk": 9109,
-     "ref": {
-      "id": "1318648",
-      "art": "3922",
-      "tech": "4952556"
-     },
-     "promo": true,
-     "until": null,
-     "alts": [
-      {
-       "price": 18.04,
-       "pack": 17.59,
-       "article": "DREFT vaatwas tabs plat.citroen 39st",
-       "ref": {
-        "id": "1312301",
-        "art": "40450",
-        "tech": "4945328"
-       }
-      }
-     ]
-    }
-   },
    "delhaize": {
     "price": 2.39,
     "article": "DELHAIZE Tablettes Lave-Vaisselle, all-in-One 50 pc",
@@ -6351,9 +6284,74 @@
       "url": "https://www.aldi.be/fr/produits/tablettes-platinum-plus-pour-lave-vaisselle-25-pcs-3010400.html"
      }
     ]
+   },
+   "colruyt": {
+    "price": 15.99,
+    "article": "FINISH QUANTUM vaatwas tabs regular 31st",
+    "pack": 12.39,
+    "unitPrice": 0.4,
+    "unit": "pc",
+    "walk": 9109,
+    "ref": {
+     "id": "1318648",
+     "art": "3922",
+     "tech": "4952556"
+    },
+    "promo": true,
+    "until": null,
+    "alts": [
+     {
+      "price": 18.04,
+      "pack": 17.59,
+      "article": "DREFT vaatwas tabs plat.citroen 39st",
+      "ref": {
+       "id": "1312301",
+       "art": "40450",
+       "tech": "4945328"
+      }
+     }
+    ]
    }
   },
   "eponges": {
+   "delhaize": {
+    "price": 0.18,
+    "article": "DELHAIZE Eponges à récrurer 10 pc",
+    "pack": 0.59,
+    "unitPrice": 0.059,
+    "unit": "pc",
+    "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-a-recrurer/p/S2026091700992850000",
+    "alts": [
+     {
+      "price": 4.19,
+      "pack": 5.59,
+      "article": "VILEDA Eponges, slalom Soft, 3+1 gratuit 4 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-Slalom-Soft-3-1-gratuit/p/S2008091800173730099"
+     },
+     {
+      "price": 4.64,
+      "pack": 3.09,
+      "article": "VILEDA Eponges à récurer, pro Clean 2 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-a-recurer-Pro-Clean/p/S2025071100879360000"
+     }
+    ]
+   },
+   "aldi": {
+    "price": 0.24,
+    "article": "POWER FORCE Éponges à récurer, 10 pcs le lot",
+    "pack": 0.79,
+    "unitPrice": 0.079,
+    "unit": "pc",
+    "url": "https://www.aldi.be/fr/produits/eponges-a-recurer-10-pcs-4644.html",
+    "alts": [
+     {
+      "price": 0.99,
+      "pack": 0.99,
+      "article": "TWIDO HOUSEHOLD Éponges à récurer, 3 pcs le lot",
+      "url": "https://www.aldi.be/fr/produits/eponges-a-recurer-3-pcs-1868.html"
+     }
+    ]
+   },
    "colruyt": {
     "price": 0.15,
     "article": "EVERYDAY éponges à récurer 10st",
@@ -6408,72 +6406,9 @@
       }
      }
     ]
-   },
-   "delhaize": {
-    "price": 0.18,
-    "article": "DELHAIZE Eponges à récrurer 10 pc",
-    "pack": 0.59,
-    "unitPrice": 0.059,
-    "unit": "pc",
-    "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-a-recrurer/p/S2026091700992850000",
-    "alts": [
-     {
-      "price": 4.19,
-      "pack": 5.59,
-      "article": "VILEDA Eponges, slalom Soft, 3+1 gratuit 4 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-Slalom-Soft-3-1-gratuit/p/S2008091800173730099"
-     },
-     {
-      "price": 4.64,
-      "pack": 3.09,
-      "article": "VILEDA Eponges à récurer, pro Clean 2 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Accessoires-de-nettoyage/Lavettes-chiffons-et-eponges/Eponges/Eponges-a-recurer-Pro-Clean/p/S2025071100879360000"
-     }
-    ]
-   },
-   "aldi": {
-    "price": 0.24,
-    "article": "POWER FORCE Éponges à récurer, 10 pcs le lot",
-    "pack": 0.79,
-    "unitPrice": 0.079,
-    "unit": "pc",
-    "url": "https://www.aldi.be/fr/produits/eponges-a-recurer-10-pcs-4644.html",
-    "alts": [
-     {
-      "price": 0.99,
-      "pack": 0.99,
-      "article": "TWIDO HOUSEHOLD Éponges à récurer, 3 pcs le lot",
-      "url": "https://www.aldi.be/fr/produits/eponges-a-recurer-3-pcs-1868.html"
-     }
-    ]
    }
   },
   "croquettes": {
-   "colruyt": {
-    "price": 7.12,
-    "article": "WHISKAS Dry thon +1jaar 1,9kg",
-    "pack": 6.76,
-    "unitPrice": 3.558,
-    "unit": "kg",
-    "walk": 9631,
-    "ref": {
-     "id": "307104",
-     "art": "13716",
-     "tech": "3743695"
-    },
-    "alts": [
-     {
-      "price": 12.42,
-      "pack": 17.39,
-      "article": "PERFECT FIT dry chat sterile 1+ poulet 2,8kg",
-      "ref": {
-       "id": "1328190",
-       "art": "40388",
-       "tech": "4963446"
-      }
-     }
-    ]
-   },
    "delhaize": {
     "price": 7.36,
     "article": "WHISKAS Aliment chat, croquettes, poulet 1,9 kg",
@@ -6535,44 +6470,34 @@
       "url": "https://www.aldi.be/fr/produits/croquettes-pour-chats-1-kg-2116.html"
      }
     ]
-   }
-  },
-  "litiere": {
+   },
    "colruyt": {
-    "price": 1.99,
-    "article": "EVERYDAY litière pour chat ±7L",
-    "pack": 1.39,
-    "unitPrice": 0.199,
-    "unit": "l",
-    "walk": 9668,
+    "price": 7.12,
+    "article": "WHISKAS Dry thon +1jaar 1,9kg",
+    "pack": 6.76,
+    "unitPrice": 3.558,
+    "unit": "kg",
+    "walk": 9631,
     "ref": {
-     "id": "435965",
-     "art": "4111",
-     "tech": "3988731"
+     "id": "307104",
+     "art": "13716",
+     "tech": "3743695"
     },
     "alts": [
      {
-      "price": 4.49,
-      "pack": 4.49,
-      "article": "BONI litière pour chat hygiëne+ 10L",
+      "price": 12.42,
+      "pack": 17.39,
+      "article": "PERFECT FIT dry chat sterile 1+ poulet 2,8kg",
       "ref": {
-       "id": "33343",
-       "art": "9656",
-       "tech": "1668967"
-      }
-     },
-     {
-      "price": 13.99,
-      "pack": 11.19,
-      "article": "YANA litière pour chat 8L",
-      "ref": {
-       "id": "842867",
-       "art": "30628",
-       "tech": "4687917"
+       "id": "1328190",
+       "art": "40388",
+       "tech": "4963446"
       }
      }
     ]
-   },
+   }
+  },
+  "litiere": {
    "delhaize": {
     "price": 2.65,
     "article": "DELHAIZE Litière, non-Agglomérante 6 l",
@@ -6614,6 +6539,41 @@
       "pack": 3.49,
       "article": "CACHET Litière agglomérante pour chats 6 l",
       "url": "https://www.aldi.be/fr/produits/litiere-agglomerante-pour-chats-6079.html"
+     }
+    ]
+   },
+   "colruyt": {
+    "price": 1.99,
+    "article": "EVERYDAY litière pour chat ±7L",
+    "pack": 1.39,
+    "unitPrice": 0.199,
+    "unit": "l",
+    "walk": 9668,
+    "ref": {
+     "id": "435965",
+     "art": "4111",
+     "tech": "3988731"
+    },
+    "alts": [
+     {
+      "price": 4.49,
+      "pack": 4.49,
+      "article": "BONI litière pour chat hygiëne+ 10L",
+      "ref": {
+       "id": "33343",
+       "art": "9656",
+       "tech": "1668967"
+      }
+     },
+     {
+      "price": 13.99,
+      "pack": 11.19,
+      "article": "YANA litière pour chat 8L",
+      "ref": {
+       "id": "842867",
+       "art": "30628",
+       "tech": "4687917"
+      }
      }
     ]
    }
