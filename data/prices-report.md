@@ -1,12 +1,7 @@
-# Prix réels — 2026-12-16 00:24 UTC
+# Prix réels — 2026-12-16 07:27 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
-- **delhaize** : 61 produits au 2026-12-16
-- **delhaize** : catalogue complet de 14664 articles
-- **aldi** : 54 produits au 2026-12-16
-- **aldi** : catalogue complet de 2428 articles
-- **promos** : 7 promotions utiles
 - **même produit** : 832 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
