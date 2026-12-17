@@ -1,29 +1,34 @@
-# Prix réels — 2026-12-16 22:46 UTC
+# Prix réels — 2026-12-17 10:59 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
-- **même produit** : 830 articles identiques Colruyt / Delhaize
+- **delhaize** : 61 produits au 2026-12-17
+- **delhaize** : catalogue complet de 14601 articles
+- **aldi** : 54 produits au 2026-12-17
+- **aldi** : catalogue complet de 2442 articles
+- **promos** : 7 promotions utiles
+- **même produit** : 826 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
 
 | Produit | colruyt | delhaize | aldi | lidl |
 |---|---|---|---|---|
-| Bananes (1 kg) | 1.13 € — EVERYDAY bananes ±1kg | 1.29 € — DELHAIZE Bananes 1 kg | — | — |
+| Bananes (1 kg) | 1.13 € — EVERYDAY bananes ±1kg | 1.25 € — DELHAIZE Bananes 1 kg | — | — |
 | Pommes Jonagold (1 kg) | 1.70 € — BONI pomme jonagold 6st | 1.46 € — DELHAIZE Pommes drôles, emballé 1,5 kg | 1.15 € — Pommes de table 2 kg | — |
 | Oranges à jus (2 kg) | 2.66 € — EVERYDAY orange / à presser 4kg | 3.49 € — DELHAIZE Oranges, de table 2 kg | 1.99 € — Oranges d'à presser 3 kg | — |
 | Citrons (500 g) | 0.99 € — BONI citrons 1kg | 1.10 € — DELHAIZE Citrons 1 kg | 1.04 € — Citrons 2 x 500 g | — |
-| Tomates (1 kg) | 2.19 € — trostomaten | 5.78 € — DELHAIZE Tomates, san Marzano 500 gr | 2.99 € — Tomates bonbon 1 kg | — |
+| Tomates (1 kg) | 2.19 € — trostomaten | 6.98 € — DELHAIZE Tomates, san Marzano 500 gr | 2.99 € — Tomates bonbon 1 kg | — |
 | Concombre | 0.89 € — Concombre | 0.99 € — DELHAIZE Concombre 1 pc | — | — |
 | Salade (laitue) | 0.99 € — Salade uit serre 1st | 1.09 € — DELHAIZE Laitue pommée, racines 1 pc | — | — |
-| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | 3.32 € — Petits pois et carottes 3-pack 3 x 200 g | — |
+| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | — | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
-| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 3.75 € 🏷️ — Delhaize pommes de terre / Om te bakken 1 kg | — | — |
+| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | — | — |
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | 2.15 € 🏷️ — Courgette 1 kg |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.90 € — Brocoli 1 kg | — |
 | Champignons (500 g) | 1.68 € — EVERYDAY champignons middelgroot 500g | 1.89 € — DELHAIZE Champignons blancs, belges 500 gr | 3.98 € — DAYLICIOUS Champignons coupés 300 g | — |
-| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 3.98 € — TASTE OF INSPIRATIONS Avocat XL 1 pc | 1.29 € — Avocat 2 x 1 st | — |
+| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 2.98 € 🏷️ — Taste ou Inspirations avocat XL 1 st | 1.29 € — Avocat 2 x 1 st | — |
 | Pain gris tranché (800 g) | 0.99 € — EVERYDAY pain gris coupé 800g | 1.85 € — DELHAIZE Pain de campagne, gris, pré-emballé 800 gr | 0.99 € — DÉLIPAIN Pain gris 800 g | — |
 | Baguette | 0.46 € — EVERYDAY 1/2 baguette blanc 4x150g | 0.46 € — DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr | 0.62 € — Baguette blanche Parisienne 400 g | — |
 | Pistolets (6) | — | — | — | — |
@@ -53,8 +58,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Thé noir (20 sachets) | 0.50 € — BONI Earl Grey thé noir 25st | — | — | — |
 | Confiture de fraises (450 g) | 0.86 € — EVERYDAY confiture fraise 50% 700g | 0.94 € — DELHAIZE Confiture, fraises 450 gr | 0.87 € — GRANDESSA Confiture aux fraises 700 g | — |
 | Chocolat noir (200 g) | 1.32 € — BONI Choconimo chocolat noir 225g | 1.65 € — DELHAIZE Chocolat, noir 200 gr | 1.65 € — CHOCEUR Chocolat fondant 2 x 200 g | — |
-| Pois chiches (400 g) | 0.85 € — BONI PLAN'T pois chiches 200g | 0.80 € 🏷️ — Delhaize pois chiches 1 kg | 1.19 € — TAGINE Pois chiches cuits 400 g | — |
-| Mayonnaise (500 ml) | 1.15 € — EVERYDAY mayonnaise avec œufs 500ml | 1.65 € — DELHAIZE Mayonnaise, oeufs 30 cl | 1.25 € — LE GUSTO Mayonnaise aux œufs 2 x 500 ml | — |
+| Pois chiches (400 g) | 0.85 € — BONI PLAN'T pois chiches 200g | 1.19 € — LUENGO Pois chiches, cuit 570 gr | 1.19 € — TAGINE Pois chiches cuits 400 g | — |
+| Mayonnaise (500 ml) | 1.15 € — EVERYDAY mayonnaise avec œufs 500ml | 1.53 € 🏷️ — Devos & Lemmens mayonnaise / œufs 1,1 l | 1.25 € — LE GUSTO Mayonnaise aux œufs 2 x 500 ml | — |
 | Nutella (750 g) | 3.66 € — NUTELLA pâte à tartiner choco 1kg | 3.86 € — NUTELLA Pâte à tartiner, choco-noisettes 1 kg | 3.66 € — NUTELLA Pâte à tartiner aux noisettes 1 kg | — |
 | Biscuits (Lu / Délacre) | — | — | — | — |
 | Épices / sel / poivre | — | — | — | — |
@@ -65,14 +70,14 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 5.04 € — COCA-COLA Coca-Cola regular, 8 pcs 8 x 25 cl | — |
-| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 11.75 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / Jumbo / casier 24 x 33 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.51 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 5.04 € — COCA-COLA Coca-Cola regular, 8 pcs 8 x 25 cl | — |
+| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
-| Dentifrice | 0.35 € — BONI dentifrice coolmint 125ml | 2.15 € 🏷️ — Oral-B dentifrice / Professional protection 7,5 cl | 0.35 € — DENTITEX Dentifrice 125 ml | — |
+| Dentifrice | 0.35 € — BONI dentifrice coolmint 125ml | 2.24 € — THERAMED Dentifrice, original, triple protection 10 cl | 0.35 € — DENTITEX Dentifrice 125 ml | — |
 | Gel douche (250 ml) | 0.60 € — EVERYDAY gel douche Marine 300ml | 1.71 € — TAHITI Gel douche, coco 31,5 cl | 0.75 € — LACURA Gel douche hydratant 500 ml | — |
-| Shampoing (300 ml) | 0.29 € — EVERYDAY shampoo oranjebloesem 500ml | 2.95 € 🏷️ — Ultra Doux avocat / Shampoo / EcoPack 25 cl | 0.30 € — LACURA Shampoing, 750 ml | — |
+| Shampoing (300 ml) | 0.29 € — EVERYDAY shampoo oranjebloesem 500ml | 4.34 € — NIVEA Shampoing, care Express, 2en1, 400ML 40 cl | 0.30 € — LACURA Shampoing, 750 ml | — |
 | Déodorant | 1.19 € — BONI deo Woman fris gevoel 200ml | 2.59 € — FA Deo, divine Moments 15 cl | 1.19 € — LACURA Déodorant 200 ml | — |
 | Mouchoirs (boîte de 100) | 0.39 € — EVERYDAY mouchoirs box 2l 150st | 0.40 € — DELHAIZE Mouchoirs, boite, 2-plis 200 pc | 0.83 € — SUBLIMO Mouchoirs, 120 pcs par boîte | — |
 | Lessive liquide (40 lavages) | 3.03 € — EVERYDAY lessive white 45d 2,475L | — | 2.87 € — Lessive liquide 50 wasbeurten | — |
