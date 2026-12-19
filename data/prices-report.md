@@ -1,13 +1,13 @@
-# Prix réels — 2026-12-18 10:34 UTC
+# Prix réels — 2026-12-19 10:04 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
-- **delhaize** : 61 produits au 2026-12-18
-- **delhaize** : catalogue complet de 14604 articles
-- **aldi** : 55 produits au 2026-12-18
-- **aldi** : catalogue complet de 2417 articles
-- **promos** : 10 promotions utiles
-- **même produit** : 829 articles identiques Colruyt / Delhaize
+- **delhaize** : 61 produits au 2026-12-19
+- **delhaize** : catalogue complet de 14587 articles
+- **aldi** : 55 produits au 2026-12-19
+- **aldi** : catalogue complet de 2422 articles
+- **promos** : 11 promotions utiles
+- **même produit** : 828 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
 
@@ -23,12 +23,12 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | 3.32 € — Petits pois et carottes 3-pack 3 x 200 g | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
-| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, farineuses, primeur 2 kg | — | — |
+| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | — | — |
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | 2.15 € 🏷️ — Courgette 1 kg |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.90 € — Brocoli 1 kg | — |
 | Champignons (500 g) | 1.68 € — EVERYDAY champignons middelgroot 500g | 1.89 € — DELHAIZE Champignons blancs, belges 500 gr | 3.98 € — DAYLICIOUS Champignons coupés 300 g | — |
-| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 3.98 € — TASTE OF INSPIRATIONS Avocat XL 1 pc | 1.29 € — Avocat 2 x 1 st | — |
+| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 2.98 € 🏷️ — Taste ou Inspirations avocat XL 1 st | 1.29 € — Avocat 2 x 1 st | — |
 | Pain gris tranché (800 g) | 0.99 € — EVERYDAY pain gris coupé 800g | 1.85 € — DELHAIZE Pain de campagne, gris, pré-emballé 800 gr | 0.99 € — DÉLIPAIN Pain gris 800 g | — |
 | Baguette | 0.46 € — EVERYDAY 1/2 baguette blanc 4x150g | 0.46 € — DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr | 0.62 € — Baguette blanche Parisienne 400 g | — |
 | Pistolets (6) | — | — | — | — |

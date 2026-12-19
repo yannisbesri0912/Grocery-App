@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:34:55.227Z",
+ "updatedAt": "2026-12-19T10:04:30.638Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -8,20 +8,20 @@
    "note": "catalogue colruyt-products/2026-12-02-08-03-19.json"
   },
   "delhaize": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "matched": 61,
    "ok": true,
-   "note": "catalogue complet (14604 articles)"
+   "note": "catalogue complet (14587 articles)"
   },
   "aldi": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "matched": 55,
    "ok": true,
-   "note": "catalogue complet (2417 articles)"
+   "note": "catalogue complet (2422 articles)"
   },
   "promos": {
-   "date": "2026-12-18",
-   "matched": 10,
+   "date": "2026-12-19",
+   "matched": 11,
    "ok": true,
    "note": "PrijsProfeet"
   }
@@ -866,11 +866,20 @@
    },
    "delhaize": {
     "price": 4.99,
-    "article": "DELHAIZE Pommes de terre, farineuses, primeur 2 kg",
+    "article": "DELHAIZE Pommes de terre, nicola 2 kg",
     "pack": 3.99,
     "unitPrice": 1.995,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-farineuses/Pommes-de-terre-Farineuses-Primeur/p/F1986053100381300000",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-a-chair-ferme/Pommes-de-terre-Nicola/p/F1989011800378500000",
+    "deal": {
+     "k": "g",
+     "q": 1,
+     "d": 0.1003,
+     "m": 1,
+     "r": 0,
+     "end": null,
+     "txt": "10 % carte Plus"
+    },
     "alts": [
      {
       "price": 7.48,
@@ -1195,20 +1204,30 @@
     ]
    },
    "delhaize": {
-    "price": 3.98,
-    "article": "TASTE OF INSPIRATIONS Avocat XL 1 pc",
-    "pack": 1.99,
-    "unitPrice": 1.99,
+    "price": 2.98,
+    "article": "Taste ou Inspirations avocat XL 1 st",
+    "pack": 1.49,
+    "unitPrice": 1.49,
     "unit": "pc",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Fruits-exotiques/Avocats/Avocat-XL/p/F2025081800161810000",
-    "deal": {
-     "k": "g",
-     "q": 2,
-     "d": 0.25,
-     "m": 1,
-     "r": 1,
-     "end": "2026-12-25",
-     "txt": "2ème à -50%"
+    "url": "https://www.delhaize.be/nl/shop/Verse-groenten-en-fruit/Vers-fruit/Exotische-fruitsoorten/Avocado/Avocado-XL/p/F2025081800161810000",
+    "promo": "one_plus_one",
+    "until": "2026-12-25",
+    "regular": {
+     "price": 3.98,
+     "article": "TASTE OF INSPIRATIONS Avocat XL 1 pc",
+     "pack": 1.99,
+     "unitPrice": 1.99,
+     "unit": "pc",
+     "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Fruits-frais/Fruits-exotiques/Avocats/Avocat-XL/p/F2025081800161810000",
+     "deal": {
+      "k": "g",
+      "q": 2,
+      "d": 0.25,
+      "m": 1,
+      "r": 1,
+      "end": "2026-12-25",
+      "txt": "2ème à -50%"
+     }
     }
    },
    "aldi": {
@@ -1216,7 +1235,15 @@
     "article": "Avocat 2 x 1 st",
     "pack": 1.29,
     "unitPrice": 0.645,
-    "unit": "pc"
+    "unit": "pc",
+    "alts": [
+     {
+      "price": 2.79,
+      "pack": 4.19,
+      "article": "Avocats, 3 pcs 2 x 1 pce",
+      "url": "https://www.aldi.be/fr/produits/avocats-3-pcs-3008680.html"
+     }
+    ]
    }
   },
   "pain": {
@@ -4967,21 +4994,6 @@
     "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Jus-de-fruits/Oranges/Jus-d-orange/p/S2025121800914300000",
     "alts": [
      {
-      "price": 1.58,
-      "pack": 1.89,
-      "article": "DELHAIZE Jus d'orange 6 x 20 cl",
-      "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Jus-de-fruits/Oranges/Jus-d-orange/p/S2020123100484360000",
-      "deal": {
-       "k": "g",
-       "q": 1,
-       "d": 0.1005,
-       "m": 1,
-       "r": 0,
-       "end": null,
-       "txt": "10 % carte Plus"
-      }
-     },
-     {
       "price": 3.99,
       "pack": 3.99,
       "article": "DELHAIZE Jus d'orange, kiwi, 1l 1 l",
@@ -5175,6 +5187,12 @@
      "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Jumbo-Caisse/p/S2002070900195850000",
      "alts": [
       {
+       "price": 15.63,
+       "pack": 16.65,
+       "article": "JUPILER Pils, 5,2% alc, 15+3 18 x 35,5 cl",
+       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc-15-3/p/S2025011600819110000"
+      },
+      {
        "price": 15.99,
        "pack": 15.99,
        "article": "JUPILER Bière Blonde, pils, 5,2% alc., caisse 24 x 25 cl",
@@ -5194,12 +5212,6 @@
        "pack": 11.19,
        "article": "JUPILER Bière Blonde, pils, 5,2% alc., canette 8 x 50 cl",
        "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Canette/p/S2011041300195940001"
-      },
-      {
-       "price": 18.64,
-       "pack": 19.85,
-       "article": "JUPILER Pils, 5,2% alc 18 x 35,5 cl",
-       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc/p/S2024123000815360099"
       },
       {
        "price": 19.83,
@@ -6275,19 +6287,10 @@
       }
      },
      {
-      "price": 34.73,
-      "pack": 32.99,
-      "article": "FINISH Capsules Lave Vaisselle, regular 38 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Capsules-Lave-Vaisselle-Regular/p/S2026092300993770000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.5,
-       "m": 1,
-       "r": 1,
-       "end": "2026-12-25",
-       "txt": "1+1 gratis"
-      }
+      "price": 27.62,
+      "pack": 17.95,
+      "article": "SUN Capsules Lave-Vaisselle, brillant Shine, 26t 26 pc",
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Capsules-Lave-Vaisselle-Brillant-Shine-26t/p/S2023051500701830000"
      }
     ]
    },
