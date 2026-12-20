@@ -1,7 +1,12 @@
-# Prix réels — 2026-12-19 19:16 UTC
+# Prix réels — 2026-12-20 10:10 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
+- **delhaize** : 61 produits au 2026-12-20
+- **delhaize** : catalogue complet de 14599 articles
+- **aldi** : 53 produits au 2026-12-20
+- **aldi** : catalogue complet de 2447 articles
+- **promos** : 6 promotions utiles
 - **même produit** : 828 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
@@ -10,20 +15,20 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 |---|---|---|---|---|
 | Bananes (1 kg) | 1.13 € — EVERYDAY bananes ±1kg | 1.25 € — DELHAIZE Bananes 1 kg | — | — |
 | Pommes Jonagold (1 kg) | 1.70 € — BONI pomme jonagold 6st | 1.46 € — DELHAIZE Pommes drôles, emballé 1,5 kg | 1.15 € — Pommes de table 2 kg | — |
-| Oranges à jus (2 kg) | 2.66 € — EVERYDAY orange / à presser 4kg | 3.49 € — DELHAIZE Oranges, de table 2 kg | 1.99 € — Oranges d'à presser 3 kg | — |
-| Citrons (500 g) | 0.99 € — BONI citrons 1kg | 1.10 € — DELHAIZE Citrons 1 kg | 1.04 € — Citrons 2 x 500 g | — |
+| Oranges à jus (2 kg) | 2.66 € — EVERYDAY orange / à presser 4kg | 3.49 € — DELHAIZE Oranges, de table 2 kg | 1.99 € — Oranges 2 kg | — |
+| Citrons (500 g) | 0.99 € — BONI citrons 1kg | 1.10 € — DELHAIZE Citrons 1 kg | — | — |
 | Tomates (1 kg) | 2.19 € — trostomaten | 6.98 € — DELHAIZE Tomates, san Marzano 500 gr | 2.99 € — Tomates bonbon 1 kg | — |
 | Concombre | 0.89 € — Concombre | 0.99 € — DELHAIZE Concombre 1 pc | — | — |
 | Salade (laitue) | 0.99 € — Salade uit serre 1st | 1.09 € — DELHAIZE Laitue pommée, racines 1 pc | — | — |
-| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | 3.32 € — Petits pois et carottes 3-pack 3 x 200 g | — |
+| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | — | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
 | Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | — | — |
-| Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | 2.15 € 🏷️ — Courgette 1 kg |
+| Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | — |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
-| Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.90 € — Brocoli 1 kg | — |
+| Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.99 € — Brocoli 500 g | — |
 | Champignons (500 g) | 1.68 € — EVERYDAY champignons middelgroot 500g | 1.89 € — DELHAIZE Champignons blancs, belges 500 gr | 3.98 € — DAYLICIOUS Champignons coupés 300 g | — |
-| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 2.98 € 🏷️ — Taste ou Inspirations avocat XL 1 st | 1.29 € — Avocat 2 x 1 st | — |
+| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | 3.98 € — TASTE OF INSPIRATIONS Avocat XL 1 pc | 1.29 € — Avocat 2 x 1 st | — |
 | Pain gris tranché (800 g) | 0.99 € — EVERYDAY pain gris coupé 800g | 1.85 € — DELHAIZE Pain de campagne, gris, pré-emballé 800 gr | 0.99 € — DÉLIPAIN Pain gris 800 g | — |
 | Baguette | 0.46 € — EVERYDAY 1/2 baguette blanc 4x150g | 0.46 € — DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr | 0.62 € — Baguette blanche Parisienne 400 g | — |
 | Pistolets (6) | — | — | — | — |
@@ -37,17 +42,17 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Mozzarella (125 g) | 0.69 € — EVERYDAY mozzarella 125g | 0.69 € — DELHAIZE Mozzarella, boule 125 gr | 0.69 € — CUCINA Mozzarella 125 g | — |
 | Crème fraîche (20 cl) | 1.09 € — BONI crème aigre 15% vet 20cl | 1.08 € — DELHAIZE Crème fraîche 25 cl | 0.79 € — MILSANI Crème fraîche 200 ml | — |
 | Skyr / fromage blanc (500 g) | 1.39 € — BONI Skyr nature 500g | 1.40 € — DELHAIZE Skyr, nature, high Protein, 0%, FP 1 kg | 1.39 € — MILSANI Skyr nature 500 g | — |
-| Filet de poulet (1 kg) | 8.90 € — Filet de poulet 1kg | — | 9.98 € — Kippenborstfilet 2 x 600 g | 6.66 € 🏷️ — Kippenborstfilet XXL 1,5 kg |
-| Haché bœuf-porc (500 g) | 3.75 € — Haché porc bœuf ±500g | — | 3.75 € — Haché préparé porc/bœuf 1 kg | — |
+| Filet de poulet (1 kg) | 8.90 € — Filet de poulet 1kg | — | 12.98 € — Filet de poulet à la minute 600 g | — |
+| Haché bœuf-porc (500 g) | 3.75 € — Haché porc bœuf ±500g | — | 3.29 € — Haché préparé porc/veau 500 g | — |
 | Jambon cuit (200 g) | 3.12 € — BONI jambon à l'os sans gluten 150g | 2.71 € — DELHAIZE Jambon cuit, degraisse, MP 420 gr | — | — |
-| Filet de saumon frais (250 g) | 5.99 € — BONI filet de saumon Atl. Graatls 2x125g | 5.30 € — DELHAIZE Filet de saumon, avec peau +/- 260 gr | 3.43 € — GOLDEN SEAFOOD Filet de saumon frais 2 x 200 g | 5.99 € 🏷️ — OCEAN SEA filet de saumon sans huid 2 x 125 g |
+| Filet de saumon frais (250 g) | 5.99 € — BONI filet de saumon Atl. Graatls 2x125g | 5.30 € — DELHAIZE Filet de saumon, avec peau +/- 260 gr | 3.43 € — GOLDEN SEAFOOD Filet de saumon frais 2 x 200 g | — |
 | Thon en boîte (3×80 g) | 1.93 € — EVERYDAY thon zonnebloemolie MSC 200g | 1.80 € — DELHAIZE Thon, huile de tournesol 3 x 200 gr | 1.93 € — GOLDEN SEAFOOD Thon à l'huile 185 g | — |
 | Saucisses / merguez (6) | — | — | — | — |
 | Spaghetti (1 kg) | 0.90 € — EVERYDAY spaghetti 500g | 0.90 € — DELHAIZE Pâtes, spaghetti 500 gr | 0.94 € — Spaghetti 500 g | — |
 | Riz basmati (1 kg) | 1.79 € — BONI riz basmati 2kg | 1.84 € — DELHAIZE Riz, basmati 1 kg | 1.79 € — BON-RI Riz basmati 1 kg | — |
 | Farine (1 kg) | 0.35 € — EVERYDAY farine froment 1kg | 0.39 € — DELHAIZE Farine, de blé 1 kg | 0.39 € — ALBONA Farine de blé 1 kg | — |
 | Sucre (1 kg) | 0.69 € — EVERYDAY sucre cristallisé fin 1kg | — | 0.69 € — MOUNTAIN Sucre cristallisé 1 kg | — |
-| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | 5.99 € 🏷️ — PRIMADONNA Klassieke huile d'olive 2 x 1 l |
+| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | — |
 | Sauce tomate / passata (700 g) | 0.83 € — EVERYDAY passata gezeefde tom. brique 500g | 1.49 € — DELHAIZE Passata 700 gr | 0.91 € — CUCINA Passata 500 g | — |
 | Café moulu (500 g) | 2.49 € — EVERYDAY café moulu Moka RFA 500g | 3.85 € — CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr | 3.89 € — Café moulu dessert 500 g | — |
 | Thé noir (20 sachets) | 0.50 € — BONI Earl Grey thé noir 25st | — | — | — |
@@ -65,8 +70,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 5.04 € — COCA-COLA Coca-Cola regular, 8 pcs 8 x 25 cl | — |
-| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.51 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 5.04 € — COCA-COLA Coca-Cola regular, 8 pcs 8 x 25 cl | — |
+| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
