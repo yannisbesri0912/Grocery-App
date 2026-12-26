@@ -1,12 +1,7 @@
-# Prix réels — 2026-12-26 10:59 UTC
+# Prix réels — 2026-12-26 19:40 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
-- **delhaize** : 61 produits au 2026-12-26
-- **delhaize** : catalogue complet de 14550 articles
-- **aldi** : 53 produits au 2026-12-26
-- **aldi** : catalogue complet de 2440 articles
-- **promos** : 9 promotions utiles
 - **même produit** : 824 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
@@ -70,8 +65,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.40 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
-| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
+| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
