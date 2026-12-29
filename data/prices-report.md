@@ -1,7 +1,12 @@
-# Prix réels — 2026-12-29 00:17 UTC
+# Prix réels — 2026-12-29 12:35 UTC
 
 - **colruyt** : 68 produits au 2026-12-02
 - **colruyt** : catalogue complet de 9691 articles
+- **delhaize** : 60 produits au 2026-12-29
+- **delhaize** : catalogue complet de 14488 articles
+- **aldi** : 53 produits au 2026-12-29
+- **aldi** : catalogue complet de 2461 articles
+- **promos** : 13 promotions utiles
 - **même produit** : 825 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
@@ -49,7 +54,7 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Sucre (1 kg) | 0.69 € — EVERYDAY sucre cristallisé fin 1kg | — | 0.69 € — MOUNTAIN Sucre cristallisé 1 kg | — |
 | Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | 15.98 € 🏷️ — Deluxe huile d'olive eerste persing 3 varianten - en designerfles 500 ml |
 | Sauce tomate / passata (700 g) | 0.83 € — EVERYDAY passata gezeefde tom. brique 500g | 1.49 € — DELHAIZE Passata 700 gr | 0.91 € — CUCINA Passata 500 g | — |
-| Café moulu (500 g) | 2.49 € — EVERYDAY café moulu Moka RFA 500g | 3.85 € — CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr | 3.89 € — Café moulu dessert 500 g | — |
+| Café moulu (500 g) | 2.49 € — EVERYDAY café moulu Moka RFA 500g | 3.79 € 🏷️ — Delhaize café / moulu / Dessert 2 x 500 gr | 3.89 € — Café moulu dessert 500 g | — |
 | Thé noir (20 sachets) | 0.50 € — BONI Earl Grey thé noir 25st | — | — | — |
 | Confiture de fraises (450 g) | 0.86 € — EVERYDAY confiture fraise 50% 700g | 0.94 € — DELHAIZE Confiture, fraises 450 gr | 0.87 € — GRANDESSA Confiture aux fraises 700 g | — |
 | Chocolat noir (200 g) | 1.32 € — BONI Choconimo chocolat noir 225g | 1.65 € — DELHAIZE Chocolat, noir 200 gr | 1.65 € — CHOCEUR Chocolat fondant 2 x 200 g | — |
@@ -65,8 +70,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
-| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.51 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
+| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
