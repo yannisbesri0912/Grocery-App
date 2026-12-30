@@ -1,8 +1,12 @@
-# Prix réels — 2026-12-29 21:54 UTC
+# Prix réels — 2026-12-30 11:54 UTC
 
-- **colruyt** : 68 produits au 2026-12-02
-- **colruyt** : catalogue complet de 9691 articles
-- **même produit** : 825 articles identiques Colruyt / Delhaize
+- **colruyt** : échec (Liste du bucket : HTTP 404) — prix précédents conservés
+- **delhaize** : 60 produits au 2026-12-30
+- **delhaize** : catalogue complet de 14445 articles
+- **aldi** : 53 produits au 2026-12-30
+- **aldi** : catalogue complet de 2461 articles
+- **promos** : 13 promotions utiles
+- **même produit** : 820 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
 
@@ -18,7 +22,7 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | — | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
-| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, farineuses, primeur 2 kg | — | — |
+| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | — | — |
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | — |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.99 € — Brocoli 500 g | — |
@@ -65,8 +69,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
-| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.51 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
+| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
@@ -80,5 +84,5 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Tablettes lave-vaisselle (40) | 15.99 € 🏷️ — FINISH QUANTUM vaatwas tabs regular 31st | 2.39 € — DELHAIZE Tablettes Lave-Vaisselle, all-in-One 50 pc | 2.45 € — POWER FORCE Tablettes tout-en-un pour lave-vaisselle, 70 pcs 70 cycles | — |
 | Sacs poubelle blancs (20) | — | — | — | — |
 | Éponges (3) | 0.15 € — EVERYDAY éponges à récurer 10st | 0.18 € — DELHAIZE Eponges à récrurer 10 pc | 0.24 € — POWER FORCE Éponges à récurer, 10 pcs le lot | — |
-| Croquettes chat adulte (2 kg) | 7.12 € — WHISKAS Dry thon +1jaar 1,9kg | 7.36 € — WHISKAS Aliment chat, croquettes, boeuf 1,9 kg | 2.59 € — CACHET Croquettes pour chats, 2 kg | — |
+| Croquettes chat adulte (2 kg) | 7.12 € — WHISKAS Dry thon +1jaar 1,9kg | 7.36 € — WHISKAS Aliment chat, croquettes, poulet 1,9 kg | 2.59 € — CACHET Croquettes pour chats, 2 kg | — |
 | Litière (10 L) | 1.99 € — EVERYDAY litière pour chat ±7L | 2.65 € — DELHAIZE Litière, non-Agglomérante 6 l | 5.82 € — CACHET Litière agglomérante pour chats 6 l | — |
