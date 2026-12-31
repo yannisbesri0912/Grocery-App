@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T21:39:11.915Z",
+ "updatedAt": "2026-12-31T12:22:05.401Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -7,22 +7,24 @@
    "ok": false,
    "note": "catalogue colruyt-products/2026-12-02-08-03-19.json",
    "error": "Liste du bucket : HTTP 404",
-   "failedAt": "2026-12-30T21:39:11.915Z"
+   "failedAt": "2026-12-31T12:22:05.401Z"
   },
   "delhaize": {
    "date": "2026-12-30",
    "matched": 60,
-   "ok": true,
-   "note": "catalogue complet (14445 articles)"
+   "ok": false,
+   "note": "catalogue complet (14445 articles)",
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.delhaize.be/fr/shop/search?text=laitue\", waiting until \"domcontentloaded\"\n",
+   "failedAt": "2026-12-31T12:22:05.401Z"
   },
   "aldi": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "matched": 53,
    "ok": true,
-   "note": "catalogue complet (2461 articles)"
+   "note": "catalogue complet (2441 articles)"
   },
   "promos": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "matched": 13,
    "ok": true,
    "note": "PrijsProfeet"
@@ -1114,17 +1116,17 @@
    },
    "aldi": {
     "price": 3.98,
-    "article": "Champignons blonds 250 g",
-    "pack": 1.99,
-    "unitPrice": 7.96,
+    "article": "DAYLICIOUS Champignons coupés 300 g",
+    "pack": 2.39,
+    "unitPrice": 7.967,
     "unit": "kg",
-    "url": "https://www.aldi.be/fr/produits/champignons-blonds-6145.html",
+    "url": "https://www.aldi.be/fr/produits/champignons-coupes-1152.html",
     "alts": [
      {
-      "price": 3.98,
-      "pack": 2.39,
-      "article": "DAYLICIOUS Champignons coupés 300 g",
-      "url": "https://www.aldi.be/fr/produits/champignons-coupes-1152.html"
+      "price": 5.98,
+      "pack": 2.99,
+      "article": "DAYLICIOUS Mélange de champignons coupés 250 g",
+      "url": "https://www.aldi.be/fr/produits/melange-de-champignons-coupes-8593.html"
      }
     ]
    }
@@ -1156,12 +1158,19 @@
     ]
    },
    "aldi": {
-    "price": 2.79,
-    "article": "Avocats, 3 pcs 2 x 1 pce",
+    "price": 1.4,
+    "article": "Avocats, 3 pcs 2 x 3 pcs",
     "pack": 4.19,
-    "unitPrice": 1.397,
+    "unitPrice": 0.698,
     "unit": "pc",
-    "url": "https://www.aldi.be/fr/produits/avocats-3-pcs-3008680.html"
+    "url": "https://www.aldi.be/fr/produits/avocats-3-pcs-3008680.html",
+    "alts": [
+     {
+      "price": 2.79,
+      "pack": 4.19,
+      "article": "Avocado's, 3 st."
+     }
+    ]
    }
   },
   "pain": {
@@ -1767,6 +1776,12 @@
       "url": "https://www.aldi.be/fr/produits/yaourt-nature-maigre-5893.html"
      },
      {
+      "price": 1.99,
+      "pack": 2.98,
+      "article": "MILSANI Yaourt sans lactose 3 x 500 g",
+      "url": "https://www.aldi.be/fr/produits/yaourt-sans-lactose-3011900.html"
+     },
+     {
       "price": 3.32,
       "pack": 1.99,
       "article": "MILSANI Yaourt à boire, 6 pcs 6 x 100 g",
@@ -2319,16 +2334,16 @@
     }
    },
    "aldi": {
-    "price": 3.29,
-    "article": "Haché préparé porc/veau 500 g",
-    "pack": 3.29,
-    "unitPrice": 6.58,
+    "price": 2.13,
+    "article": "Haché préparé porc/veau 2 x 500 g",
+    "pack": 4.25,
+    "unitPrice": 4.25,
     "unit": "kg",
     "alts": [
      {
-      "price": 3.75,
-      "pack": 7.49,
-      "article": "Haché préparé porc/bœuf 1 kg"
+      "price": 3.29,
+      "pack": 3.29,
+      "article": "Haché préparé porc/veau 500 g"
      }
     ]
    }
@@ -3652,16 +3667,16 @@
       "url": "https://www.aldi.be/fr/produits/granules-de-chocolat-noir-2563.html"
      },
      {
-      "price": 3.14,
-      "pack": 3.14,
-      "article": "CHOCEUR Chocolat noir 2 x 100 g",
-      "url": "https://www.aldi.be/fr/produits/chocolat-noir-3011251.html"
-     },
-     {
       "price": 3.36,
       "pack": 2.15,
       "article": "CHOCEUR Chocolat petit-déjeuner noir 16 x 8 g",
       "url": "https://www.aldi.be/fr/produits/chocolat-petit-dejeuner-noir-3934.html"
+     },
+     {
+      "price": 3.7,
+      "pack": 1.85,
+      "article": "CHOCEUR Chocolat noir 100 g",
+      "url": "https://www.aldi.be/fr/produits/chocolat-noir-3011251.html"
      }
     ]
    }
@@ -5549,6 +5564,12 @@
       "url": "https://www.aldi.be/fr/produits/gel-douche-aromatique-2962.html"
      },
      {
+      "price": 1.71,
+      "pack": 2.15,
+      "article": "TAHITI Gel douche 315 ml",
+      "url": "https://www.aldi.be/fr/produits/gel-douche-3011105.html"
+     },
+     {
       "price": 2.69,
       "pack": 2.69,
       "article": "Le petit Marseillais Gel douche 250 ml",
@@ -5656,8 +5677,8 @@
      {
       "price": 6.11,
       "pack": 5.7,
-      "article": "Dessange Shampoo | Nutri Extrême 28 cl",
-      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Nutri-Extreme/p/S2025122300915260000"
+      "article": "Dessange Shampoo | doux Klei 28 cl",
+      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Zachte-Klei/p/S2025122300915160000"
      },
      {
       "price": 9.99,

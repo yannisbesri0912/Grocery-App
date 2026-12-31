@@ -1,6 +1,13 @@
-# Prix réels — 2026-12-30 21:39 UTC
+# Prix réels — 2026-12-31 12:22 UTC
 
 - **colruyt** : échec (Liste du bucket : HTTP 404) — prix précédents conservés
+- **delhaize** : échec (page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.delhaize.be/fr/shop/search?text=laitue", waiting until "domcontentloaded"
+) — prix précédents conservés
+- **aldi** : 53 produits au 2026-12-31
+- **aldi** : catalogue complet de 2441 articles
+- **promos** : 13 promotions utiles
 - **même produit** : 820 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
@@ -21,8 +28,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | — |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.99 € — Brocoli 500 g | — |
-| Champignons (500 g) | 1.68 € — EVERYDAY champignons middelgroot 500g | 1.89 € — DELHAIZE Champignons blancs, belges 500 gr | 3.98 € — Champignons blonds 250 g | — |
-| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | — | 2.79 € — Avocats, 3 pcs 2 x 1 pce | — |
+| Champignons (500 g) | 1.68 € — EVERYDAY champignons middelgroot 500g | 1.89 € — DELHAIZE Champignons blancs, belges 500 gr | 3.98 € — DAYLICIOUS Champignons coupés 300 g | — |
+| Avocats (2 pièces) | 0.98 € — BONI hass avocat 5st | — | 1.40 € — Avocats, 3 pcs 2 x 3 pcs | — |
 | Pain gris tranché (800 g) | 0.99 € — EVERYDAY pain gris coupé 800g | 1.85 € — DELHAIZE Pain de campagne, gris, pré-emballé 800 gr | 0.99 € — DÉLIPAIN Pain gris 800 g | — |
 | Baguette | 0.46 € — EVERYDAY 1/2 baguette blanc 4x150g | 0.46 € — DELHAIZE Baguette, blanc, 2 pièces 2 x 150 gr | 0.49 € — Baguette blanche Parisienne 400 g | — |
 | Pistolets (6) | — | — | — | — |
@@ -37,7 +44,7 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Crème fraîche (20 cl) | 1.09 € — BONI crème aigre 15% vet 20cl | 1.08 € — DELHAIZE Crème fraîche 25 cl | 0.79 € — MILSANI Crème fraîche 200 ml | — |
 | Skyr / fromage blanc (500 g) | 1.39 € — BONI Skyr nature 500g | 1.40 € — DELHAIZE Skyr, nature, high Protein, 0%, FP 1 kg | 1.39 € — MILSANI Skyr nature 500 g | — |
 | Filet de poulet (1 kg) | 8.90 € — Filet de poulet 1kg | — | 6.99 € 🏷️ — Kippenborstfilet 1 kg | 8.98 € 🏷️ — MCENNEDY filet de poulet avec dipsaus 500 g |
-| Haché bœuf-porc (500 g) | 3.75 € — Haché porc bœuf ±500g | — | 3.29 € — Haché préparé porc/veau 500 g | — |
+| Haché bœuf-porc (500 g) | 3.75 € — Haché porc bœuf ±500g | — | 2.13 € — Haché préparé porc/veau 2 x 500 g | — |
 | Jambon cuit (200 g) | 3.12 € — BONI jambon à l'os sans gluten 150g | 2.71 € — DELHAIZE Jambon cuit, degraisse, MP 420 gr | — | — |
 | Filet de saumon frais (250 g) | 5.99 € — BONI filet de saumon Atl. Graatls 2x125g | 5.30 € — DELHAIZE Filet de saumon, avec peau +/- 260 gr | 3.97 € — GOLDEN SEAFOOD Filet de saumon frais avec peau, 3 pcs 3 x 125 g | 6.66 € 🏷️ — Filet de saumon 450 g |
 | Thon en boîte (3×80 g) | 1.93 € — EVERYDAY thon zonnebloemolie MSC 200g | 1.80 € — DELHAIZE Thon, huile de tournesol 3 x 200 gr | 1.93 € — GOLDEN SEAFOOD Thon à l'huile 185 g | — |
