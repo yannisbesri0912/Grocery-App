@@ -1,13 +1,6 @@
-# Prix réels — 2026-12-31 12:22 UTC
+# Prix réels — 2026-12-31 21:30 UTC
 
 - **colruyt** : échec (Liste du bucket : HTTP 404) — prix précédents conservés
-- **delhaize** : échec (page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "https://www.delhaize.be/fr/shop/search?text=laitue", waiting until "domcontentloaded"
-) — prix précédents conservés
-- **aldi** : 53 produits au 2026-12-31
-- **aldi** : catalogue complet de 2441 articles
-- **promos** : 13 promotions utiles
 - **même produit** : 820 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).

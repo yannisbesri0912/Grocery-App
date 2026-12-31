@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:22:05.401Z",
+ "updatedAt": "2026-12-31T21:30:41.762Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -7,7 +7,7 @@
    "ok": false,
    "note": "catalogue colruyt-products/2026-12-02-08-03-19.json",
    "error": "Liste du bucket : HTTP 404",
-   "failedAt": "2026-12-31T12:22:05.401Z"
+   "failedAt": "2026-12-31T21:30:41.762Z"
   },
   "delhaize": {
    "date": "2026-12-30",
