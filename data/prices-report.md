@@ -1,11 +1,6 @@
-# Prix réels — 2027-01-01 12:51 UTC
+# Prix réels — 2027-01-01 21:49 UTC
 
 - **colruyt** : échec (Liste du bucket : HTTP 404) — prix précédents conservés
-- **delhaize** : 60 produits au 2027-01-01
-- **delhaize** : catalogue complet de 14485 articles
-- **aldi** : 54 produits au 2027-01-01
-- **aldi** : catalogue complet de 2259 articles
-- **promos** : 10 promotions utiles
 - **même produit** : 821 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
