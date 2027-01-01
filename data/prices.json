@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:30:41.762Z",
+ "updatedAt": "2027-01-01T12:51:21.720Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -7,25 +7,23 @@
    "ok": false,
    "note": "catalogue colruyt-products/2026-12-02-08-03-19.json",
    "error": "Liste du bucket : HTTP 404",
-   "failedAt": "2026-12-31T21:30:41.762Z"
+   "failedAt": "2027-01-01T12:51:21.720Z"
   },
   "delhaize": {
-   "date": "2026-12-30",
+   "date": "2027-01-01",
    "matched": 60,
-   "ok": false,
-   "note": "catalogue complet (14445 articles)",
-   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.delhaize.be/fr/shop/search?text=laitue\", waiting until \"domcontentloaded\"\n",
-   "failedAt": "2026-12-31T12:22:05.401Z"
+   "ok": true,
+   "note": "catalogue complet (14485 articles)"
   },
   "aldi": {
-   "date": "2026-12-31",
-   "matched": 53,
+   "date": "2027-01-01",
+   "matched": 54,
    "ok": true,
-   "note": "catalogue complet (2441 articles)"
+   "note": "catalogue complet (2259 articles)"
   },
   "promos": {
-   "date": "2026-12-31",
-   "matched": 13,
+   "date": "2027-01-01",
+   "matched": 10,
    "ok": true,
    "note": "PrijsProfeet"
   }
@@ -517,6 +515,13 @@
       "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Colorees/p/F2023082800125380000"
      }
     ]
+   },
+   "aldi": {
+    "price": 3.32,
+    "article": "Petits pois et carottes 3-pack 3 x 200 g",
+    "pack": 1.99,
+    "unitPrice": 3.317,
+    "unit": "kg"
    }
   },
   "oignons": {
@@ -812,11 +817,11 @@
    },
    "delhaize": {
     "price": 4.99,
-    "article": "DELHAIZE Pommes de terre, nicola 2 kg",
+    "article": "DELHAIZE Pommes de terre, farineuses, primeur 2 kg",
     "pack": 3.99,
     "unitPrice": 1.995,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-a-chair-ferme/Pommes-de-terre-Nicola/p/F1989011800378500000",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-farineuses/Pommes-de-terre-Farineuses-Primeur/p/F1986053100381300000",
     "deal": {
      "k": "g",
      "q": 1,
@@ -3115,17 +3120,6 @@
       "url": "https://www.aldi.be/fr/produits/huile-dolive-extra-vierge-0860.html"
      }
     ]
-   },
-   "lidl": {
-    "price": 15.98,
-    "article": "Deluxe huile d'olive eerste persing 3 varianten - en designerfles 500 ml",
-    "pack": 7.99,
-    "unitPrice": 15.98,
-    "unit": "l",
-    "url": "https://www.lidl.be/p/nl-BE/deluxe-olijfolie-eerste-persing-3-varianten-in-designerfles/p10032428",
-    "promo": "promo",
-    "until": "2026-12-31",
-    "promoOnly": true
    }
   },
   "tomates-conc": {
@@ -4951,49 +4945,39 @@
   },
   "coca": {
    "colruyt": {
-    "price": 2.51,
-    "article": "Coca-Cola Original Taste Regular Original Taste 1,5L",
-    "pack": 1.9,
-    "unitPrice": 1.267,
+    "price": 2.96,
+    "article": "COCA-COLA Regular Original Taste 2L",
+    "pack": 2.99,
+    "unitPrice": 1.495,
     "unit": "l",
-    "url": "https://www.colruyt.be/nl/producten/42810",
-    "promo": "percentage",
-    "until": "2026-12-31",
-    "regular": {
-     "price": 2.96,
-     "article": "COCA-COLA Regular Original Taste 2L",
-     "pack": 2.99,
-     "unitPrice": 1.495,
-     "unit": "l",
-     "walk": 10571,
-     "ref": {
-      "id": "380",
-      "art": "5055",
-      "tech": "5055"
-     },
-     "alts": [
-      {
-       "price": 3.19,
-       "pack": 2.42,
-       "article": "COCA-COLA Regular Original Taste 1,5L",
-       "ref": {
-        "id": "103333",
-        "art": "42810",
-        "tech": "3096343"
-       }
-      },
-      {
-       "price": 7.75,
-       "pack": 18.79,
-       "article": "COCA-COLA Regular Orig.Taste casier 24x20cl",
-       "ref": {
-        "id": "435",
-        "art": "5142",
-        "tech": "5142"
-       }
+    "walk": 10571,
+    "ref": {
+     "id": "380",
+     "art": "5055",
+     "tech": "5055"
+    },
+    "alts": [
+     {
+      "price": 3.19,
+      "pack": 2.42,
+      "article": "COCA-COLA Regular Original Taste 1,5L",
+      "ref": {
+       "id": "103333",
+       "art": "42810",
+       "tech": "3096343"
       }
-     ]
-    }
+     },
+     {
+      "price": 7.75,
+      "pack": 18.79,
+      "article": "COCA-COLA Regular Orig.Taste casier 24x20cl",
+      "ref": {
+       "id": "435",
+       "art": "5142",
+       "tech": "5142"
+      }
+     }
+    ]
    },
    "delhaize": {
     "price": 3.61,
@@ -5040,50 +5024,40 @@
   },
   "biere": {
    "colruyt": {
-    "price": 12.78,
-    "article": "Jupiler pils 5,2% casier 24x25cl",
-    "pack": 12.78,
-    "unitPrice": 2.13,
+    "price": 14.69,
+    "article": "JUPILER pils 5,2% casier 24x33cl",
+    "pack": 19.39,
+    "unitPrice": 2.448,
     "unit": "l",
-    "url": "https://www.colruyt.be/nl/producten/5030",
-    "promo": "percentage",
-    "until": "2026-12-31",
-    "regular": {
-     "price": 14.69,
-     "article": "JUPILER pils 5,2% casier 24x33cl",
-     "pack": 19.39,
-     "unitPrice": 2.448,
-     "unit": "l",
-     "walk": 10388,
-     "ref": {
-      "id": "8174",
-      "art": "5037",
-      "tech": "1165525"
-     },
-     "promo": true,
-     "until": null,
-     "alts": [
-      {
-       "price": 15.29,
-       "pack": 15.29,
-       "article": "JUPILER pils 5,2% casier 24x25cl",
-       "deal": {
-        "k": "f",
-        "q": 2,
-        "d": 0.1635,
-        "m": 0,
-        "r": 0,
-        "end": null,
-        "txt": "12,79 € pièce dès 2"
-       },
-       "ref": {
-        "id": "375",
-        "art": "5030",
-        "tech": "5030"
-       }
+    "walk": 10388,
+    "ref": {
+     "id": "8174",
+     "art": "5037",
+     "tech": "1165525"
+    },
+    "promo": true,
+    "until": null,
+    "alts": [
+     {
+      "price": 15.29,
+      "pack": 15.29,
+      "article": "JUPILER pils 5,2% casier 24x25cl",
+      "deal": {
+       "k": "f",
+       "q": 2,
+       "d": 0.1635,
+       "m": 0,
+       "r": 0,
+       "end": null,
+       "txt": "12,79 € pièce dès 2"
+      },
+      "ref": {
+       "id": "375",
+       "art": "5030",
+       "tech": "5030"
       }
-     ]
-    }
+     }
+    ]
    },
    "delhaize": {
     "price": 12.79,
@@ -6377,11 +6351,11 @@
    },
    "delhaize": {
     "price": 7.36,
-    "article": "WHISKAS Aliment chat, croquettes, poulet 1,9 kg",
+    "article": "WHISKAS Aliment chat, croquettes, boeuf 1,9 kg",
     "pack": 6.99,
     "unitPrice": 3.679,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Animaux/Chats/Aliments-secs/Aliment-chat-Croquettes-Poulet/p/S2017070604159680000",
+    "url": "https://www.delhaize.be/fr/shop/Animaux/Chats/Aliments-secs/Aliment-chat-Croquettes-Boeuf/p/S2017070604159580000",
     "alts": [
      {
       "price": 7.45,

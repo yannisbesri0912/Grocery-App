@@ -1,7 +1,12 @@
-# Prix réels — 2026-12-31 21:30 UTC
+# Prix réels — 2027-01-01 12:51 UTC
 
 - **colruyt** : échec (Liste du bucket : HTTP 404) — prix précédents conservés
-- **même produit** : 820 articles identiques Colruyt / Delhaize
+- **delhaize** : 60 produits au 2027-01-01
+- **delhaize** : catalogue complet de 14485 articles
+- **aldi** : 54 produits au 2027-01-01
+- **aldi** : catalogue complet de 2259 articles
+- **promos** : 10 promotions utiles
+- **même produit** : 821 articles identiques Colruyt / Delhaize
 
 Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours (source PrijsProfeet).
 
@@ -14,10 +19,10 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Tomates (1 kg) | 2.19 € — trostomaten | 6.98 € — DELHAIZE Tomates, san Marzano 500 gr | 6.38 € — Tomates bonbons 500 g | — |
 | Concombre | 0.89 € — Concombre | 0.99 € — DELHAIZE Concombre 1 pc | — | — |
 | Salade (laitue) | 0.99 € — Salade uit serre 1st | 1.09 € — DELHAIZE Laitue pommée, racines 1 pc | — | — |
-| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | — | — |
+| Carottes (1 kg) | 0.72 € — EVERYDAY carottes 2kg | 1.49 € — DELHAIZE Carottes 1 kg | 3.32 € — Petits pois et carottes 3-pack 3 x 200 g | — |
 | Oignons (1 kg) | 0.90 € — EVERYDAY oignons 2kg | 1.00 € — DELHAIZE Oignons, jaunes, filet 2 kg | — | — |
 | Ail (250 g) | 1.34 € — EVERYDAY ail 250g | 1.49 € — DELHAIZE Ail, filet 250 gr | — | — |
-| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, nicola 2 kg | — | — |
+| Pommes de terre (2,5 kg) | 2.38 € — Pommes de terre matig vastkokend | 4.99 € — DELHAIZE Pommes de terre, farineuses, primeur 2 kg | — | — |
 | Courgettes (1 kg) | 3.98 € — BONI BIO courgette | — | — | — |
 | Poivrons (500 g) | 1.62 € — Poivron rouge | 2.79 € — DELHAIZE Poivrons, mix 500 gr | 4.22 € — SUNTAT Saucisson de volaille en tranches au poivron 200 g | — |
 | Brocoli (500 g) | 1.29 € — Brocoli 1st 500g | — | 0.99 € — Brocoli 500 g | — |
@@ -46,7 +51,7 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Riz basmati (1 kg) | 1.79 € — BONI riz basmati 2kg | 1.84 € — DELHAIZE Riz, basmati 1 kg | 1.79 € — BON-RI Riz basmati 1 kg | — |
 | Farine (1 kg) | 0.35 € — EVERYDAY farine froment 1kg | 0.39 € — DELHAIZE Farine, de blé 1 kg | 0.39 € — ALBONA Farine de blé 1 kg | — |
 | Sucre (1 kg) | 0.69 € — EVERYDAY sucre cristallisé fin 1kg | — | 0.69 € — MOUNTAIN Sucre cristallisé 1 kg | — |
-| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | 15.98 € 🏷️ — Deluxe huile d'olive eerste persing 3 varianten - en designerfles 500 ml |
+| Huile d'olive (1 L) | 5.99 € — EVERYDAY huile d'olive bakken & braden 1L | 5.99 € — DELHAIZE Huile d'Olive, culinaire 1 l | 5.99 € — BELLASAN Huile d'olive culinaire 1 l | — |
 | Sauce tomate / passata (700 g) | 0.83 € — EVERYDAY passata gezeefde tom. brique 500g | 1.49 € — DELHAIZE Passata 700 gr | 0.91 € — CUCINA Passata 500 g | — |
 | Café moulu (500 g) | 2.49 € — EVERYDAY café moulu Moka RFA 500g | 3.79 € 🏷️ — Delhaize café / moulu / Dessert 2 x 500 gr | 3.89 € — Café moulu dessert 500 g | — |
 | Thé noir (20 sachets) | 0.50 € — BONI Earl Grey thé noir 25st | — | — | — |
@@ -64,8 +69,8 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Eau plate (6×1,5 L) | 1.71 € — EVERYDAY eau plate 2L | 7.70 € — SPA Eau minérale naturelle, plate, 10 L 10 l | 2.69 € — ROCHEVAL Eau minérale naturelle, 12 pcs 12 x 50 cl | — |
 | Eau pétillante (6×1,5 L) | 1.92 € — EVERYDAY eau pétillante 1,5L | 6.29 € — SPA Eau Minérale, pétillante Intense 6 x 1,5 l | 1.92 € — ROCHEVAL Eau pétillante 1.5 l | — |
 | Jus d'orange (1 L) | 1.23 € — EVERYDAY jus d'orange brique 1L | 1.30 € — DELHAIZE Jus d'orange 10 x 20 cl | 1.23 € — RIO D'ORO Jus d'orange 1.5 l | — |
-| Coca-Cola (6×33 cl) | 2.51 € 🏷️ — Coca-Cola Original Taste Regular Original Taste 1,5L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
-| Bière Jupiler (24×25 cl) | 12.78 € 🏷️ — Jupiler pils 5,2% casier 24x25cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
+| Coca-Cola (6×33 cl) | 2.96 € — COCA-COLA Regular Original Taste 2L | 3.61 € — COCA-COLA Cola, regular, PET 4 x 1 l | 2.96 € — COCA-COLA Coca-Cola regular 2 l | — |
+| Bière Jupiler (24×25 cl) | 14.69 € 🏷️ — JUPILER pils 5,2% casier 24x33cl | 12.79 € 🏷️ — Jupiler Blond bière / pils / 5,2% alc. / casier 24 x 25 cl | 16.79 € — JUPILER Pils, 8 pcs 8 x 50 cl | — |
 | Vin rouge (75 cl) | — | — | — | — |
 | Papier toilette (12 rouleaux) | 3.84 € — EVERYDAY papier toilette sterk 3l 180v 12r | 4.79 € — NALYS Papier toilette, soft, eco, family Pack 18 pc | 4.29 € — SUBLIMO Papier toilette confort, 12 pcs le paquet | — |
 | Essuie-tout (4 rouleaux) | 2.72 € — BONI essuie-tout classic 3l 64v 6r | 2.85 € — DELHAIZE Essuie-tout, 4x64 Feuillles, 3plis, eco 4 pc | — | — |
@@ -79,5 +84,5 @@ Prix ramené au format de la liste (ex. 1 L, 1 kg). 🏷️ = promotion en cours
 | Tablettes lave-vaisselle (40) | 15.99 € 🏷️ — FINISH QUANTUM vaatwas tabs regular 31st | 2.39 € — DELHAIZE Tablettes Lave-Vaisselle, all-in-One 50 pc | 2.45 € — POWER FORCE Tablettes tout-en-un pour lave-vaisselle, 70 pcs 70 cycles | — |
 | Sacs poubelle blancs (20) | — | — | — | — |
 | Éponges (3) | 0.15 € — EVERYDAY éponges à récurer 10st | 0.18 € — DELHAIZE Eponges à récrurer 10 pc | 0.24 € — POWER FORCE Éponges à récurer, 10 pcs le lot | — |
-| Croquettes chat adulte (2 kg) | 7.12 € — WHISKAS Dry thon +1jaar 1,9kg | 7.36 € — WHISKAS Aliment chat, croquettes, poulet 1,9 kg | 2.59 € — CACHET Croquettes pour chats, 2 kg | — |
+| Croquettes chat adulte (2 kg) | 7.12 € — WHISKAS Dry thon +1jaar 1,9kg | 7.36 € — WHISKAS Aliment chat, croquettes, boeuf 1,9 kg | 2.59 € — CACHET Croquettes pour chats, 2 kg | — |
 | Litière (10 L) | 1.99 € — EVERYDAY litière pour chat ±7L | 2.65 € — DELHAIZE Litière, non-Agglomérante 6 l | 5.82 € — CACHET Litière agglomérante pour chats 6 l | — |
