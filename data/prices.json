@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:49:02.998Z",
+ "updatedAt": "2027-01-02T11:30:44.544Z",
  "sources": {
   "colruyt": {
    "date": "2026-12-02",
@@ -7,23 +7,23 @@
    "ok": false,
    "note": "catalogue colruyt-products/2026-12-02-08-03-19.json",
    "error": "Liste du bucket : HTTP 404",
-   "failedAt": "2027-01-01T21:49:02.998Z"
+   "failedAt": "2027-01-02T11:30:44.544Z"
   },
   "delhaize": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "matched": 60,
    "ok": true,
-   "note": "catalogue complet (14485 articles)"
+   "note": "catalogue complet (14392 articles)"
   },
   "aldi": {
-   "date": "2027-01-01",
-   "matched": 54,
+   "date": "2027-01-02",
+   "matched": 53,
    "ok": true,
-   "note": "catalogue complet (2259 articles)"
+   "note": "catalogue complet (2258 articles)"
   },
   "promos": {
-   "date": "2027-01-01",
-   "matched": 10,
+   "date": "2027-01-02",
+   "matched": 12,
    "ok": true,
    "note": "PrijsProfeet"
   }
@@ -515,13 +515,6 @@
       "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Carottes-et-legumes-racines/Carottes/Carottes-Colorees/p/F2023082800125380000"
      }
     ]
-   },
-   "aldi": {
-    "price": 3.32,
-    "article": "Petits pois et carottes 3-pack 3 x 200 g",
-    "pack": 1.99,
-    "unitPrice": 3.317,
-    "unit": "kg"
    }
   },
   "oignons": {
@@ -817,11 +810,11 @@
    },
    "delhaize": {
     "price": 4.99,
-    "article": "DELHAIZE Pommes de terre, farineuses, primeur 2 kg",
+    "article": "DELHAIZE Pommes de terre, nicola 2 kg",
     "pack": 3.99,
     "unitPrice": 1.995,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-farineuses/Pommes-de-terre-Farineuses-Primeur/p/F1986053100381300000",
+    "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Pommes-de-terre/Pommes-de-terre-a-chair-ferme/Pommes-de-terre-Nicola/p/F1989011800378500000",
     "deal": {
      "k": "g",
      "q": 1,
@@ -1099,8 +1092,8 @@
      {
       "price": 4.98,
       "pack": 2.99,
-      "article": "DELHAIZE Champignons blancs, belges, coupés 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Champignons/Autres-champignons/Champignons-blancs-Belges-Coupes/p/F2026060100336460000"
+      "article": "DELHAIZE Champignons, brun, coupes, belges 300 gr",
+      "url": "https://www.delhaize.be/fr/shop/Fruits-et-legumes-frais/Legumes-frais/Champignons/Autres-champignons/Champignons-brun-coupes-Belges/p/F2026060100336470000"
      },
      {
       "price": 6.1,
@@ -1213,7 +1206,16 @@
       "price": 3.32,
       "pack": 2.49,
       "article": "DELHAIZE Pain, multicéréales, rond, pré-emballé 600 gr",
-      "url": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-multi-cereales/Pain-Multicereales-Rond-Pre-emballe/p/S2026021000933940000"
+      "url": "https://www.delhaize.be/fr/shop/Boulangerie-et-patisserie/Pain-frais-baguettes-et-petits-pains/Pain-frais/Pain-multi-cereales/Pain-Multicereales-Rond-Pre-emballe/p/S2026021000933940000",
+      "deal": {
+       "k": "g",
+       "q": 2,
+       "d": 0.25,
+       "m": 1,
+       "r": 0,
+       "end": "2027-01-06",
+       "txt": "2ème à -50%"
+      }
      },
      {
       "price": 3.82,
@@ -1335,26 +1337,62 @@
     ]
    },
    "delhaize": {
-    "price": 0.89,
-    "article": "DELHAIZE Céréales, corn flakes 2 x 375 gr",
-    "pack": 1.34,
-    "unitPrice": 1.787,
+    "price": 0.67,
+    "article": "Delhaize céréales | Cornflakes 2 x 375 gr",
+    "pack": 1.01,
+    "unitPrice": 1.347,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cereales-Corn-flakes/p/S2025112600906970000",
+    "url": "https://www.delhaize.be/nl/shop/Zoete-kruidenierswaren/Ontbijt/Ontbijtgranen/Klassieke-ontbijtgranen/Ontbijtgranen-Cornflakes/p/S2025112600906970000",
+    "promo": "one_plus_one",
+    "until": "2027-01-06",
     "alts": [
      {
-      "price": 3.32,
-      "pack": 2.49,
-      "article": "KELLOGG'S Corn Flakes, org 375 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Corn-Flakes-Org/p/S2022022500609840000"
-     },
-     {
-      "price": 3.75,
-      "pack": 2.25,
-      "article": "DELHAIZE Cornflakes, sans gluten, bio 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cornflakes-Sans-gluten-Bio/p/S2018091200115610000"
+      "price": 2.82,
+      "pack": 1.69,
+      "article": "Delhaize Cornflakes | sans gluten | Bio 300 gr",
+      "url": "https://www.delhaize.be/nl/shop/Zoete-kruidenierswaren/Ontbijt/Ontbijtgranen/Klassieke-ontbijtgranen/Cornflakes-Glutenvrij-Bio/p/S2018091200115610000"
      }
-    ]
+    ],
+    "regular": {
+     "price": 0.89,
+     "article": "DELHAIZE Céréales, corn flakes 2 x 375 gr",
+     "pack": 1.34,
+     "unitPrice": 1.787,
+     "unit": "kg",
+     "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cereales-Corn-flakes/p/S2025112600906970000",
+     "deal": {
+      "k": "g",
+      "q": 2,
+      "d": 0.25,
+      "m": 1,
+      "r": 1,
+      "end": "2027-01-06",
+      "txt": "2ème à -50%"
+     },
+     "alts": [
+      {
+       "price": 3.32,
+       "pack": 2.49,
+       "article": "KELLOGG'S Corn Flakes, org 375 gr",
+       "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Corn-Flakes-Org/p/S2022022500609840000"
+      },
+      {
+       "price": 3.75,
+       "pack": 2.25,
+       "article": "DELHAIZE Cornflakes, sans gluten, bio 300 gr",
+       "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Petit-dejeuner/Cereales/Cereales-classiques/Cornflakes-Sans-gluten-Bio/p/S2018091200115610000",
+       "deal": {
+        "k": "g",
+        "q": 2,
+        "d": 0.25,
+        "m": 1,
+        "r": 1,
+        "end": "2027-01-06",
+        "txt": "2ème à -50%"
+       }
+      }
+     ]
+    }
    }
   },
   "lait": {
@@ -1616,7 +1654,16 @@
       "price": 2.24,
       "pack": 1.79,
       "article": "DELHAIZE Galettes, beurre 200 gr",
-      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Gaufres/Galettes-Beurre/p/S2014052800054580000"
+      "url": "https://www.delhaize.be/fr/shop/Epicerie-sucree/Biscuits/Gaufres/Galettes-Beurre/p/S2014052800054580000",
+      "deal": {
+       "k": "g",
+       "q": 4,
+       "d": 0.25,
+       "m": 1,
+       "r": 1,
+       "end": "2027-01-06",
+       "txt": "3+1 gratis"
+      }
      },
      {
       "price": 2.74,
@@ -2034,16 +2081,7 @@
       "price": 1.25,
       "pack": 2.99,
       "article": "DELHAIZE Focaccia, mozzarella 300 gr",
-      "url": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Focaccia/Focaccia-Mozzarella/p/F2023120100127930000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.25,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "2ème à -50%"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Apero-et-entrees/Entrees/Focaccia/Focaccia-Mozzarella/p/F2023120100127930000"
      },
      {
       "price": 1.43,
@@ -3226,16 +3264,7 @@
       "price": 4.05,
       "pack": 3.99,
       "article": "ELVEA Passata, bouquet garni 690 gr",
-      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Bouquet-garni/p/S2017081104172190000",
-      "deal": {
-       "k": "g",
-       "q": 3,
-       "d": 0.3333,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "2+1 Gratis"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Conserves/Legumes-en-conserve/Tomates-en-conserve/Pulpe-et-passata-de-tomates-en-conserve/Passata-Bouquet-garni/p/S2017081104172190000"
      }
     ]
    },
@@ -3283,83 +3312,41 @@
     ]
    },
    "delhaize": {
-    "price": 3.79,
-    "article": "Delhaize café | moulu | Dessert 2 x 500 gr",
-    "pack": 7.57,
-    "unitPrice": 7.57,
+    "price": 3.85,
+    "article": "CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr",
+    "pack": 3.85,
+    "unitPrice": 7.7,
     "unit": "kg",
-    "url": "https://www.delhaize.be/nl/shop/Koude-en-warme-dranken/Koffie/Gemalen/Koffie-Gemalen-Dessert/p/S2024051400767840000",
-    "promo": "one_plus_one",
-    "until": "2027-01-01",
+    "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Tradition-Moulu/p/S2022062200633260000",
     "alts": [
      {
-      "price": 3.99,
-      "pack": 3.99,
-      "article": "Delhaize café | Dessert | moulu 500 gr",
-      "url": "https://www.delhaize.be/nl/shop/Koude-en-warme-dranken/Koffie/Gemalen/Koffie-Dessert-Gemalen/p/S2019073000285950000"
+      "price": 5.68,
+      "pack": 11.35,
+      "article": "DELHAIZE Café, moulu, dessert 2 x 500 gr",
+      "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Moulu-Dessert/p/S2024051400767840000"
      },
      {
-      "price": 4.38,
-      "pack": 2.19,
-      "article": "Delhaize café | doux | moulu 250 gr",
-      "url": "https://www.delhaize.be/nl/shop/Koude-en-warme-dranken/Koffie/Gemalen/Koffie-Mild-Gemalen/p/S2019073000286070000"
-     }
-    ],
-    "regular": {
-     "price": 3.85,
-     "article": "CAFFÈ GONDOLIERE Café, tradition, moulu 500 gr",
-     "pack": 3.85,
-     "unitPrice": 7.7,
-     "unit": "kg",
-     "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Tradition-Moulu/p/S2022062200633260000",
-     "alts": [
-      {
-       "price": 5.68,
-       "pack": 11.35,
-       "article": "DELHAIZE Café, moulu, dessert 2 x 500 gr",
-       "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Moulu-Dessert/p/S2024051400767840000",
-       "deal": {
-        "k": "g",
-        "q": 3,
-        "d": 0.3333,
-        "m": 1,
-        "r": 1,
-        "end": "2027-01-01",
-        "txt": "2+1 Gratis"
-       }
-      },
-      {
-       "price": 6.58,
-       "pack": 3.29,
-       "article": "DELHAIZE Café, mild, moulu 250 gr",
-       "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Mild-Moulu/p/S2019073000286070000",
-       "deal": {
-        "k": "g",
-        "q": 3,
-        "d": 0.3333,
-        "m": 1,
-        "r": 1,
-        "end": "2027-01-01",
-        "txt": "2+1 Gratis"
-       }
-      },
-      {
-       "price": 10,
-       "pack": 5.2,
-       "article": "DELHAIZE Steak, moulu, 100% Boeuf +/- 260 gr",
-       "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Steak-Moulu-100-Boeuf/p/F2024080100144090000",
-       "deal": {
-        "k": "g",
-        "q": 1,
-        "d": 0.1,
-        "m": 1,
-        "r": 0,
-        "end": null,
-        "txt": "10 % carte Plus"
-       }
+      "price": 6.58,
+      "pack": 3.29,
+      "article": "DELHAIZE Café, mild, moulu 250 gr",
+      "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Cafe/Moulus/Cafe-Mild-Moulu/p/S2019073000286070000"
+     },
+     {
+      "price": 10,
+      "pack": 5.2,
+      "article": "DELHAIZE Steak, moulu, 100% Boeuf +/- 260 gr",
+      "url": "https://www.delhaize.be/fr/shop/Viandes-poissons-et-produits-vegetariens/Preparations/Burger/Steak-Moulu-100-Boeuf/p/F2024080100144090000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
       }
-     ]
-    }
+     }
+    ]
    },
    "aldi": {
     "price": 3.89,
@@ -3677,68 +3664,86 @@
   },
   "pois-chiches": {
    "colruyt": {
-    "price": 0.85,
-    "article": "BONI PLAN'T pois chiches 200g",
-    "pack": 0.43,
-    "unitPrice": 2.135,
+    "price": 0.56,
+    "article": "Boni Selection Plan't pois chiches 200g",
+    "pack": 0.28,
+    "unitPrice": 1.4,
     "unit": "kg",
-    "walk": 15020,
-    "ref": {
-     "id": "555160",
-     "art": "14476",
-     "tech": "4188887"
-    },
+    "url": "https://www.colruyt.be/nl/producten/14476",
+    "promo": "one_plus_one",
+    "until": "2027-01-12",
     "alts": [
      {
-      "price": 1.25,
-      "pack": 1.25,
-      "article": "BIOITALIA pois chiches en boîte 400g",
-      "ref": {
-       "id": "10688",
-       "art": "6756",
-       "tech": "1343538"
-      }
-     },
-     {
-      "price": 1.72,
-      "pack": 4.29,
-      "article": "BOGRAIN pois chiches Oro 1kg",
-      "deal": {
-       "k": "f",
-       "q": 3,
-       "d": 0.0793,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "3,95 € pièce dès 3"
-      },
-      "ref": {
-       "id": "685360",
-       "art": "24833",
-       "tech": "4408030"
-      }
-     },
-     {
-      "price": 1.78,
-      "pack": 1.69,
-      "article": "HAK brique pois chiches 380g",
-      "ref": {
-       "id": "1258983",
-       "art": "39173",
-       "tech": "4880171"
-      }
-     },
-     {
-      "price": 3.08,
-      "pack": 2.39,
-      "article": "BONDUELLE pois chiches en boîte 310g",
-      "ref": {
-       "id": "82073",
-       "art": "24758",
-       "tech": "2940638"
-      }
+      "price": 1.37,
+      "pack": 3.43,
+      "article": "Bograin pois chiches Oro 1kg",
+      "url": "https://www.colruyt.be/nl/producten/24833"
      }
-    ]
+    ],
+    "regular": {
+     "price": 0.85,
+     "article": "BONI PLAN'T pois chiches 200g",
+     "pack": 0.43,
+     "unitPrice": 2.135,
+     "unit": "kg",
+     "walk": 15020,
+     "ref": {
+      "id": "555160",
+      "art": "14476",
+      "tech": "4188887"
+     },
+     "alts": [
+      {
+       "price": 1.25,
+       "pack": 1.25,
+       "article": "BIOITALIA pois chiches en boîte 400g",
+       "ref": {
+        "id": "10688",
+        "art": "6756",
+        "tech": "1343538"
+       }
+      },
+      {
+       "price": 1.72,
+       "pack": 4.29,
+       "article": "BOGRAIN pois chiches Oro 1kg",
+       "deal": {
+        "k": "f",
+        "q": 3,
+        "d": 0.0793,
+        "m": 0,
+        "r": 0,
+        "end": null,
+        "txt": "3,95 € pièce dès 3"
+       },
+       "ref": {
+        "id": "685360",
+        "art": "24833",
+        "tech": "4408030"
+       }
+      },
+      {
+       "price": 1.78,
+       "pack": 1.69,
+       "article": "HAK brique pois chiches 380g",
+       "ref": {
+        "id": "1258983",
+        "art": "39173",
+        "tech": "4880171"
+       }
+      },
+      {
+       "price": 3.08,
+       "pack": 2.39,
+       "article": "BONDUELLE pois chiches en boîte 310g",
+       "ref": {
+        "id": "82073",
+        "art": "24758",
+        "tech": "2940638"
+       }
+      }
+     ]
+    }
    },
    "delhaize": {
     "price": 1.19,
@@ -4448,89 +4453,47 @@
     ]
    },
    "delhaize": {
-    "price": 1.57,
-    "article": "Delhaize crème glacée | Vanille 1 l",
-    "pack": 1.57,
-    "unitPrice": 1.57,
+    "price": 2.09,
+    "article": "DELHAIZE Crème glace, vanille 1 l",
+    "pack": 2.09,
+    "unitPrice": 2.09,
     "unit": "l",
-    "url": "https://www.delhaize.be/nl/shop/Diepvries/Roomijs-en-Desserts/Roomijs/Bakken/Roomijs-Vanille/p/S2022031100613600000",
-    "promo": "one_plus_one",
-    "until": "2027-01-01",
+    "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Raviers/Creme-glace-Vanille/p/S2022031100613600000",
     "alts": [
      {
-      "price": 2.66,
-      "pack": 2.39,
-      "article": "Delhaize glace | cerise | Vanille 90 cl",
-      "url": "https://www.delhaize.be/nl/shop/Diepvries/Roomijs-en-Desserts/Roomijs/Bakken/Ijs-Kers-Vanille/p/S2026022500939620000"
+      "price": 3.54,
+      "pack": 3.19,
+      "article": "DELHAIZE Glace, cerises, vanille 90 cl",
+      "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Raviers/Glace-Cerises-Vanille/p/S2026022500939620000"
      },
      {
-      "price": 4.15,
-      "pack": 3.11,
-      "article": "Delhaize Vanille | crème glacée | Bio 75 cl",
-      "url": "https://www.delhaize.be/nl/shop/Diepvries/Roomijs-en-Desserts/Roomijs/Bakken/Vanille-Roomijs-Bio/p/S2019122400337250000"
-     }
-    ],
-    "regular": {
-     "price": 2.09,
-     "article": "DELHAIZE Crème glace, vanille 1 l",
-     "pack": 2.09,
-     "unitPrice": 2.09,
-     "unit": "l",
-     "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Raviers/Creme-glace-Vanille/p/S2022031100613600000",
-     "deal": {
-      "k": "g",
-      "q": 2,
-      "d": 0.25,
-      "m": 1,
-      "r": 1,
-      "end": "2027-01-01",
-      "txt": "2ème à -50%"
+      "price": 6.29,
+      "pack": 4.09,
+      "article": "OLA Vanille, glace 65 cl",
+      "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Vanille-Glace/p/S2012051400271000000"
      },
-     "alts": [
-      {
-       "price": 3.54,
-       "pack": 3.19,
-       "article": "DELHAIZE Glace, cerises, vanille 90 cl",
-       "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Raviers/Glace-Cerises-Vanille/p/S2026022500939620000",
-       "deal": {
-        "k": "g",
-        "q": 2,
-        "d": 0.25,
-        "m": 1,
-        "r": 1,
-        "end": "2027-01-01",
-        "txt": "2ème à -50%"
-       }
-      },
-      {
-       "price": 6.29,
-       "pack": 4.09,
-       "article": "OLA Vanille, glace 65 cl",
-       "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Patisseries-et-desserts-surgeles/Vanille-Glace/p/S2012051400271000000"
-      },
-      {
-       "price": 9.5,
-       "pack": 4.75,
-       "article": "DELHAIZE Glace, vanille, low sugar 50 cl",
-       "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Pots/Glace-Vanille-Low-sugar/p/S2019021400169840000",
-       "deal": {
-        "k": "g",
-        "q": 1,
-        "d": 0.1011,
-        "m": 1,
-        "r": 0,
-        "end": null,
-        "txt": "10 % carte Plus"
-       }
-      },
-      {
-       "price": 14.67,
-       "pack": 6.75,
-       "article": "HÄAGEN-DAZS Vanille, crème glacée 46 cl",
-       "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Pots/Vanille-Creme-glacee/p/S1992062600283880000"
+     {
+      "price": 9.5,
+      "pack": 4.75,
+      "article": "DELHAIZE Glace, vanille, low sugar 50 cl",
+      "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Pots/Glace-Vanille-Low-sugar/p/S2019021400169840000",
+      "deal": {
+       "k": "g",
+       "q": 1,
+       "d": 0.1011,
+       "m": 1,
+       "r": 0,
+       "end": null,
+       "txt": "10 % carte Plus"
       }
-     ]
-    }
+     },
+     {
+      "price": 14.67,
+      "pack": 6.75,
+      "article": "HÄAGEN-DAZS Vanille, crème glacée 46 cl",
+      "url": "https://www.delhaize.be/fr/shop/Surgeles/Glaces-et-desserts/Glaces/Pots/Vanille-Creme-glacee/p/S1992062600283880000"
+     }
+    ]
    },
    "aldi": {
     "price": 1.19,
@@ -4766,16 +4729,7 @@
       "price": 7.26,
       "pack": 6.05,
       "article": "BRU Eau Minérale, naturellement Pétillante 6 x 1,25 l",
-      "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-legerement-petillante/Eau-Minerale-Naturellement-Petillante/p/S2003070300194820000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.2,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "2ème à -40%"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Boissons-froides-et-chaudes/Eaux/Eau-legerement-petillante/Eau-Minerale-Naturellement-Petillante/p/S2003070300194820000"
      },
      {
       "price": 8.69,
@@ -5060,57 +5014,38 @@
     ]
    },
    "delhaize": {
-    "price": 12.79,
-    "article": "Jupiler Blond bière | pils | 5,2% alc. | casier 24 x 25 cl",
-    "pack": 12.79,
-    "unitPrice": 2.132,
+    "price": 14.69,
+    "article": "JUPILER Bière Blonde, pils, 5,2% alc., jumbo, caisse 24 x 33 cl",
+    "pack": 19.39,
+    "unitPrice": 2.448,
     "unit": "l",
-    "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Pils-and-Tafelbieren/Blond-Bier-Pils-5-2-alc-Bak/p/S1995053000195820000",
-    "promo": "one_plus_one",
-    "until": "2027-01-01",
-    "regular": {
-     "price": 14.69,
-     "article": "JUPILER Bière Blonde, pils, 5,2% alc., jumbo, caisse 24 x 33 cl",
-     "pack": 19.39,
-     "unitPrice": 2.448,
-     "unit": "l",
-     "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Jumbo-Caisse/p/S2002070900195850000",
-     "alts": [
-      {
-       "price": 15.99,
-       "pack": 15.99,
-       "article": "JUPILER Bière Blonde, pils, 5,2% alc., caisse 24 x 25 cl",
-       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Caisse/p/S1995053000195820000",
-       "deal": {
-        "k": "g",
-        "q": 2,
-        "d": 0.2,
-        "m": 1,
-        "r": 0,
-        "end": "2027-01-01",
-        "txt": "2ème à -40%"
-       }
-      },
-      {
-       "price": 16.79,
-       "pack": 11.19,
-       "article": "JUPILER Bière Blonde, pils, 5,2% alc., canette 8 x 50 cl",
-       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Canette/p/S2011041300195940001"
-      },
-      {
-       "price": 18.64,
-       "pack": 19.85,
-       "article": "JUPILER Pils, 5,2% alc 18 x 35,5 cl",
-       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc/p/S2024123000815360099"
-      },
-      {
-       "price": 19.83,
-       "pack": 13.09,
-       "article": "JUPILER Pils, 5,2% alc 12 x 33 cl",
-       "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc/p/S2024122300814630099"
-      }
-     ]
-    }
+    "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Jumbo-Caisse/p/S2002070900195850000",
+    "alts": [
+     {
+      "price": 15.99,
+      "pack": 15.99,
+      "article": "JUPILER Bière Blonde, pils, 5,2% alc., caisse 24 x 25 cl",
+      "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Caisse/p/S1995053000195820000"
+     },
+     {
+      "price": 16.79,
+      "pack": 11.19,
+      "article": "JUPILER Bière Blonde, pils, 5,2% alc., canette 8 x 50 cl",
+      "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Biere-Blonde-Pils-5-2-alc-Canette/p/S2011041300195940001"
+     },
+     {
+      "price": 18.64,
+      "pack": 19.85,
+      "article": "JUPILER Pils, 5,2% alc 18 x 35,5 cl",
+      "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc/p/S2024123000815360099"
+     },
+     {
+      "price": 19.83,
+      "pack": 13.09,
+      "article": "JUPILER Pils, 5,2% alc 12 x 33 cl",
+      "url": "https://www.delhaize.be/fr/shop/Bieres-Alcools-and-Non-Alcoolises/Bieres/Pils-and-Bieres-de-Table/Pils-5-2-alc/p/S2024122300814630099"
+     }
+    ]
    },
    "aldi": {
     "price": 16.79,
@@ -5137,93 +5072,127 @@
   },
   "pq": {
    "colruyt": {
-    "price": 3.84,
-    "article": "EVERYDAY papier toilette sterk 3l 180v 12r",
-    "pack": 3.84,
-    "unitPrice": 0.32,
+    "price": 2.9,
+    "article": "Nalys papier toilette Soft 2l 130v 24r",
+    "pack": 5.79,
+    "unitPrice": 0.241,
     "unit": "pc",
-    "walk": 10382,
-    "ref": {
-     "id": "1024300",
-     "art": "33516",
-     "tech": "4791367"
-    },
-    "alts": [
-     {
-      "price": 4.63,
-      "pack": 9.26,
-      "article": "NALYS papier toilette Soft 2l 130v 24r",
-      "ref": {
-       "id": "180032",
-       "art": "13143",
-       "tech": "3357140"
-      }
+    "url": "https://www.colruyt.be/nl/producten/13143",
+    "promo": "percentage",
+    "until": "2027-01-12",
+    "regular": {
+     "price": 3.84,
+     "article": "EVERYDAY papier toilette sterk 3l 180v 12r",
+     "pack": 3.84,
+     "unitPrice": 0.32,
+     "unit": "pc",
+     "walk": 10382,
+     "ref": {
+      "id": "1024300",
+      "art": "33516",
+      "tech": "4791367"
      },
-     {
-      "price": 4.67,
-      "pack": 6.22,
-      "article": "BONI papier toilette Décor 4l 150v 16r",
-      "ref": {
-       "id": "22435",
-       "art": "6105",
-       "tech": "1924019"
+     "alts": [
+      {
+       "price": 4.63,
+       "pack": 9.26,
+       "article": "NALYS papier toilette Soft 2l 130v 24r",
+       "ref": {
+        "id": "180032",
+        "art": "13143",
+        "tech": "3357140"
+       }
+      },
+      {
+       "price": 4.67,
+       "pack": 6.22,
+       "article": "BONI papier toilette Décor 4l 150v 16r",
+       "ref": {
+        "id": "22435",
+        "art": "6105",
+        "tech": "1924019"
+       }
+      },
+      {
+       "price": 4.7,
+       "pack": 2.35,
+       "article": "EVERYDAY papier toilette 4l 152v 6r",
+       "ref": {
+        "id": "7086",
+        "art": "6061",
+        "tech": "1168689"
+       }
+      },
+      {
+       "price": 5.99,
+       "pack": 3.99,
+       "article": "BONI papier toilette decor 3 lagen 180v 8r",
+       "ref": {
+        "id": "1312250",
+        "art": "40444",
+        "tech": "4945267"
+       }
       }
-     },
-     {
-      "price": 4.7,
-      "pack": 2.35,
-      "article": "EVERYDAY papier toilette 4l 152v 6r",
-      "ref": {
-       "id": "7086",
-       "art": "6061",
-       "tech": "1168689"
-      }
-     },
-     {
-      "price": 5.99,
-      "pack": 3.99,
-      "article": "BONI papier toilette decor 3 lagen 180v 8r",
-      "ref": {
-       "id": "1312250",
-       "art": "40444",
-       "tech": "4945267"
-      }
-     }
-    ]
+     ]
+    }
    },
    "delhaize": {
-    "price": 4.79,
-    "article": "NALYS Papier toilette, soft, eco, family Pack 18 pc",
-    "pack": 7.19,
-    "unitPrice": 0.399,
+    "price": 3.65,
+    "article": "Lotus papier toilette | 2-Laags | Eco 12 st",
+    "pack": 3.65,
+    "unitPrice": 0.304,
     "unit": "pc",
-    "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Soft-Eco-Family-Pack/p/S2016042003646030000",
+    "url": "https://www.delhaize.be/nl/shop/Bio-Eco-en-Fairtrade/Eco/Onderhoud-en-huishouden/Toiletten/Toiletpapier-2-Laags-Eco/p/S2023021500681570000",
+    "promo": "one_plus_one",
+    "until": "2027-01-13",
     "alts": [
      {
-      "price": 4.99,
-      "pack": 4.99,
-      "article": "DELHAIZE Papier Toilette, confort, 2 plis, eco 12 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-Confort-2-plis-Eco/p/S2023111500730040000"
+      "price": 4.67,
+      "pack": 3.5,
+      "article": "Lotus papier toilette | 3-Laags | Eco 9 st",
+      "url": "https://www.delhaize.be/nl/shop/Bio-Eco-en-Fairtrade/Eco/Onderhoud-en-huishouden/Toiletten/Toiletpapier-3-Laags-Eco/p/S2023021500681590000"
      },
      {
-      "price": 5.38,
-      "pack": 2.69,
-      "article": "DELHAIZE Papier Toilette, 4 plis, eco 6 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-4-plis-Eco/p/S2025032400833350000"
-     },
-     {
-      "price": 7.2,
-      "pack": 14.39,
-      "article": "SCOTTEX Papier toilette, regular, decor, eco 24 pc",
-      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Regular-Decor-Eco/p/S2021012700501530000"
-     },
-     {
-      "price": 8.79,
-      "pack": 6.59,
-      "article": "COSYNEL Papier toilette, bleu, eco 9 pc",
-      "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Bleu-Eco/p/S2015041300189920000"
+      "price": 6.5,
+      "pack": 3.25,
+      "article": "Lotus papier toilette | 5-Laags | Eco 6 st",
+      "url": "https://www.delhaize.be/nl/shop/Onderhoud-en-huishouden/Toiletten/Toiletpapier/Toiletpapier-5-Laags-Eco/p/S2023021500681580000"
      }
-    ]
+    ],
+    "regular": {
+     "price": 4.79,
+     "article": "NALYS Papier toilette, soft, eco, family Pack 18 pc",
+     "pack": 7.19,
+     "unitPrice": 0.399,
+     "unit": "pc",
+     "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Soft-Eco-Family-Pack/p/S2016042003646030000",
+     "alts": [
+      {
+       "price": 4.99,
+       "pack": 4.99,
+       "article": "DELHAIZE Papier Toilette, confort, 2 plis, eco 12 pc",
+       "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-Confort-2-plis-Eco/p/S2023111500730040000"
+      },
+      {
+       "price": 5.38,
+       "pack": 2.69,
+       "article": "DELHAIZE Papier Toilette, 4 plis, eco 6 pc",
+       "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Toilettes/Papier-toilette/Papier-Toilette-4-plis-Eco/p/S2025032400833350000"
+      },
+      {
+       "price": 7.2,
+       "pack": 14.39,
+       "article": "SCOTTEX Papier toilette, regular, decor, eco 24 pc",
+       "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Regular-Decor-Eco/p/S2021012700501530000"
+      },
+      {
+       "price": 8.79,
+       "pack": 6.59,
+       "article": "COSYNEL Papier toilette, bleu, eco 9 pc",
+       "url": "https://www.delhaize.be/fr/shop/Bio-Eco-et-Fairtrade/Eco/Entretien-et-menage/Toilettes/Papier-toilette-Bleu-Eco/p/S2015041300189920000"
+      }
+     ]
+    }
    },
    "aldi": {
     "price": 4.29,
@@ -5417,68 +5386,104 @@
   },
   "gel-douche": {
    "colruyt": {
-    "price": 0.6,
-    "article": "EVERYDAY gel douche Marine 300ml",
-    "pack": 0.71,
-    "unitPrice": 2.38,
+    "price": 0.56,
+    "article": "Boni Selection gel douche noir 500ml",
+    "pack": 1.12,
+    "unitPrice": 2.24,
     "unit": "l",
-    "walk": 2342,
-    "ref": {
-     "id": "865305",
-     "art": "3052",
-     "tech": "4717432"
-    },
+    "url": "https://www.colruyt.be/nl/producten/40435",
+    "promo": "percentage",
+    "until": "2027-01-12",
     "alts": [
      {
-      "price": 0.61,
-      "pack": 1.22,
-      "article": "BONI gel douche noir 500ml",
-      "ref": {
-       "id": "1312177",
-       "art": "40435",
-       "tech": "4945193"
-      }
+      "price": 0.99,
+      "pack": 1.19,
+      "article": "Boni Selection gel douche monoï 300ml",
+      "url": "https://www.colruyt.be/nl/producten/40823"
      },
      {
-      "price": 1.34,
-      "pack": 2.14,
-      "article": "SUNLIGHT gel douche 0% 400ml",
-      "ref": {
-       "id": "1287459",
-       "art": "4454",
-       "tech": "4917049"
-      }
+      "price": 1.02,
+      "pack": 1.29,
+      "article": "Tahiti gel douche coconut milk 315ml",
+      "url": "https://www.colruyt.be/nl/producten/2351"
      },
      {
-      "price": 1.71,
-      "pack": 2.15,
-      "article": "TAHITI gel douche coconut milk 315ml",
-      "deal": {
-       "k": "f",
-       "q": 4,
-       "d": 0.4884,
-       "m": 0,
-       "r": 0,
-       "end": null,
-       "txt": "1,10 € pièce dès 4"
-      },
-      "ref": {
-       "id": "1284778",
-       "art": "2351",
-       "tech": "4913591"
-      }
+      "price": 1.28,
+      "pack": 3.59,
+      "article": "Tahiti gel douche coco 700ml",
+      "url": "https://www.colruyt.be/nl/producten/23207"
      },
      {
-      "price": 1.76,
-      "pack": 5.29,
-      "article": "PALMOLIVE gel douche lait & miel 750ml",
-      "ref": {
-       "id": "1190279",
-       "art": "23421",
-       "tech": "4834562"
-      }
+      "price": 2.33,
+      "pack": 2.33,
+      "article": "Tahiti gel douche coco / vanilla 250ml",
+      "url": "https://www.colruyt.be/nl/producten/28742"
      }
-    ]
+    ],
+    "regular": {
+     "price": 0.6,
+     "article": "EVERYDAY gel douche Marine 300ml",
+     "pack": 0.71,
+     "unitPrice": 2.38,
+     "unit": "l",
+     "walk": 2342,
+     "ref": {
+      "id": "865305",
+      "art": "3052",
+      "tech": "4717432"
+     },
+     "alts": [
+      {
+       "price": 0.61,
+       "pack": 1.22,
+       "article": "BONI gel douche noir 500ml",
+       "ref": {
+        "id": "1312177",
+        "art": "40435",
+        "tech": "4945193"
+       }
+      },
+      {
+       "price": 1.34,
+       "pack": 2.14,
+       "article": "SUNLIGHT gel douche 0% 400ml",
+       "ref": {
+        "id": "1287459",
+        "art": "4454",
+        "tech": "4917049"
+       }
+      },
+      {
+       "price": 1.71,
+       "pack": 2.15,
+       "article": "TAHITI gel douche coconut milk 315ml",
+       "deal": {
+        "k": "f",
+        "q": 4,
+        "d": 0.4884,
+        "m": 0,
+        "r": 0,
+        "end": null,
+        "txt": "1,10 € pièce dès 4"
+       },
+       "ref": {
+        "id": "1284778",
+        "art": "2351",
+        "tech": "4913591"
+       }
+      },
+      {
+       "price": 1.76,
+       "pack": 5.29,
+       "article": "PALMOLIVE gel douche lait & miel 750ml",
+       "ref": {
+        "id": "1190279",
+        "art": "23421",
+        "tech": "4834562"
+       }
+      }
+     ]
+    }
    },
    "delhaize": {
     "price": 1.71,
@@ -5510,16 +5515,7 @@
       "price": 4.99,
       "pack": 5.99,
       "article": "SEEPJE Gel Douche, bois de Chene et Neroli 30 cl",
-      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Douche/Gel-douche-femmes/Gel-Douche-Bois-de-Chene-et-Neroli/p/S2025022000825760000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.5,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "1+1 gratis"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-du-corps/Douche/Gel-douche-femmes/Gel-Douche-Bois-de-Chene-et-Neroli/p/S2025022000825760000"
      }
     ]
    },
@@ -5633,32 +5629,26 @@
     ]
    },
    "delhaize": {
-    "price": 2.31,
-    "article": "Syoss Shampoo | Color 44 cl",
-    "pack": 3.39,
-    "unitPrice": 7.705,
+    "price": 2.17,
+    "article": "Pantène Classic Clean | Shampoo | 400ml 40 cl",
+    "pack": 2.9,
+    "unitPrice": 7.25,
     "unit": "l",
-    "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Color/p/S2024120500809420000",
+    "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Classic-Clean-Shampoo-400ml/p/S2024073100783330000",
     "promo": "one_plus_one",
-    "until": "2027-01-01",
+    "until": "2027-01-13",
     "alts": [
      {
-      "price": 3.1,
-      "pack": 3.1,
-      "article": "Elsève Total Repair 5 | Shampoo |  Beschadigd haar 30 cl",
-      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Total-Repair-5-Shampoo-Beschadigd-haar/p/S2024111500799850000"
+      "price": 2.24,
+      "pack": 4.67,
+      "article": "Head & Shoulders Shampoo | Classic 62,5 cl",
+      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Classic/p/S2025121200912670000"
      },
      {
-      "price": 6.11,
-      "pack": 5.7,
-      "article": "Dessange Shampoo | doux Klei 28 cl",
-      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Zachte-Klei/p/S2025122300915160000"
-     },
-     {
-      "price": 9.99,
-      "pack": 6.66,
-      "article": "Elsève Shampoo | Anti-haaruitval 20 cl",
-      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Shampoo-Anti-haaruitval/p/S2025022400826450000"
+      "price": 2.26,
+      "pack": 1.88,
+      "article": "Head & Shoulders Classic | Shampoo 25 cl",
+      "url": "https://www.delhaize.be/nl/shop/Hygiene-en-verzorging/Haarverzorging/Shampoos/Vloeibare-shampoo/Classic-Shampoo/p/S2025121200912860000"
      }
     ],
     "regular": {
@@ -5679,31 +5669,13 @@
        "price": 9.16,
        "pack": 8.55,
        "article": "DESSANGE Shampoo, nutri Extrême 28 cl",
-       "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-des-cheveux/Shampoings/Shampooing-liquide/Shampoo-Nutri-Extreme/p/S2025122300915260000",
-       "deal": {
-        "k": "g",
-        "q": 3,
-        "d": 0.3333,
-        "m": 1,
-        "r": 1,
-        "end": "2027-01-01",
-        "txt": "2+1 Gratis"
-       }
+       "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-des-cheveux/Shampoings/Shampooing-liquide/Shampoo-Nutri-Extreme/p/S2025122300915260000"
       },
       {
        "price": 16.63,
        "pack": 11.09,
        "article": "ELSÈVE 200ml, shampoo, bond Repair 20 cl",
-       "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-des-cheveux/Shampoings/Shampooing-liquide/200ml-Shampoo-Bond-Repair/p/S2022122600669030000",
-       "deal": {
-        "k": "g",
-        "q": 3,
-        "d": 0.3333,
-        "m": 1,
-        "r": 1,
-        "end": "2027-01-01",
-        "txt": "2+1 Gratis"
-       }
+       "url": "https://www.delhaize.be/fr/shop/Hygiene-et-soins/Soins-des-cheveux/Shampoings/Shampooing-liquide/200ml-Shampoo-Bond-Repair/p/S2022122600669030000"
       }
      ]
     }
@@ -6000,17 +5972,6 @@
       "article": "Lessive liquide 32 wasbeurten"
      }
     ]
-   },
-   "delhaize": {
-    "price": 7.2,
-    "article": "Coral Vloeib wasmiddel| Optmal white| 1.17L | 26D 26 st",
-    "pack": 4.68,
-    "unitPrice": 0.18,
-    "unit": "dose",
-    "url": "https://www.delhaize.be/nl/shop/Onderhoud-en-huishouden/Wassen/Wasmiddel/Vloeibaar/Vloeib-wasmiddel-Optmal-white-1-17L-26D/p/S2024020200750030000",
-    "promo": "one_plus_one",
-    "until": "2027-01-01",
-    "promoOnly": true
    }
   },
   "vaisselle": {
@@ -6080,16 +6041,7 @@
       "price": 2.68,
       "pack": 5.09,
       "article": "ECOVER Liquide vaisselle, citron & aloe vera 95 cl",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Liquides-vaisselle/Liquide-vaisselle-Citron-and-aloe-vera/p/S2018010901375110000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.25,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "2ème à -50%"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Liquides-vaisselle/Liquide-vaisselle-Citron-and-aloe-vera/p/S2018010901375110000"
      },
      {
       "price": 3.8,
@@ -6107,16 +6059,7 @@
       "price": 4.1,
       "pack": 3.69,
       "article": "ECOVER Liquide vaisselle, citron & aloe vera 45 cl",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Liquides-vaisselle/Liquide-vaisselle-Citron-and-aloe-vera/p/S2018010901375130000",
-      "deal": {
-       "k": "g",
-       "q": 2,
-       "d": 0.25,
-       "m": 1,
-       "r": 1,
-       "end": "2027-01-01",
-       "txt": "2ème à -50%"
-      }
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Liquides-vaisselle/Liquide-vaisselle-Citron-and-aloe-vera/p/S2018010901375130000"
      }
     ]
    },
@@ -6139,31 +6082,41 @@
   },
   "tablettes-lv": {
    "colruyt": {
-    "price": 15.99,
-    "article": "FINISH QUANTUM vaatwas tabs regular 31st",
-    "pack": 12.39,
-    "unitPrice": 0.4,
+    "price": 9.02,
+    "article": "Dreft vaatwas tabs plat.citroen 39st",
+    "pack": 8.79,
+    "unitPrice": 0.225,
     "unit": "pc",
-    "walk": 9109,
-    "ref": {
-     "id": "1318648",
-     "art": "3922",
-     "tech": "4952556"
-    },
-    "promo": true,
-    "until": null,
-    "alts": [
-     {
-      "price": 18.04,
-      "pack": 17.59,
-      "article": "DREFT vaatwas tabs plat.citroen 39st",
-      "ref": {
-       "id": "1312301",
-       "art": "40450",
-       "tech": "4945328"
+    "url": "https://www.colruyt.be/nl/producten/40450",
+    "promo": "one_plus_one",
+    "until": "2027-01-12",
+    "regular": {
+     "price": 15.99,
+     "article": "FINISH QUANTUM vaatwas tabs regular 31st",
+     "pack": 12.39,
+     "unitPrice": 0.4,
+     "unit": "pc",
+     "walk": 9109,
+     "ref": {
+      "id": "1318648",
+      "art": "3922",
+      "tech": "4952556"
+     },
+     "promo": true,
+     "until": null,
+     "alts": [
+      {
+       "price": 18.04,
+       "pack": 17.59,
+       "article": "DREFT vaatwas tabs plat.citroen 39st",
+       "ref": {
+        "id": "1312301",
+        "art": "40450",
+        "tech": "4945328"
+       }
       }
-     }
-    ]
+     ]
+    }
    },
    "delhaize": {
     "price": 2.39,
@@ -6189,13 +6142,31 @@
       "price": 19.68,
       "pack": 19.19,
       "article": "DREFT Allin1, pastilles lave-vaisselle, citron 39 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Allin1-Pastilles-lave-vaisselle-Citron/p/S2026011500924430000"
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Allin1-Pastilles-lave-vaisselle-Citron/p/S2026011500924430000",
+      "deal": {
+       "k": "g",
+       "q": 2,
+       "d": 0.5,
+       "m": 1,
+       "r": 1,
+       "end": "2027-01-13",
+       "txt": "1+1 gratis"
+      }
      },
      {
       "price": 19.96,
       "pack": 25.45,
       "article": "DREFT Capsules lave-vaisselle, original 51 pc",
-      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Capsules-lave-vaisselle-Original/p/S2026011500924440000"
+      "url": "https://www.delhaize.be/fr/shop/Entretien-et-menage/Cuisine/Lave-vaisselle/Capsules-lave-vaisselle-Original/p/S2026011500924440000",
+      "deal": {
+       "k": "g",
+       "q": 2,
+       "d": 0.5,
+       "m": 1,
+       "r": 1,
+       "end": "2027-01-13",
+       "txt": "1+1 gratis"
+      }
      }
     ]
    },
@@ -6351,11 +6322,11 @@
    },
    "delhaize": {
     "price": 7.36,
-    "article": "WHISKAS Aliment chat, croquettes, boeuf 1,9 kg",
+    "article": "WHISKAS Aliment chat, croquettes, poulet 1,9 kg",
     "pack": 6.99,
     "unitPrice": 3.679,
     "unit": "kg",
-    "url": "https://www.delhaize.be/fr/shop/Animaux/Chats/Aliments-secs/Aliment-chat-Croquettes-Boeuf/p/S2017070604159580000",
+    "url": "https://www.delhaize.be/fr/shop/Animaux/Chats/Aliments-secs/Aliment-chat-Croquettes-Poulet/p/S2017070604159680000",
     "alts": [
      {
       "price": 7.45,
